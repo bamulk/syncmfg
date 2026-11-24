@@ -169,15 +169,28 @@ them.
 
 ## Logo
 
-`public/sync-logo.png` (800×240, transparent) comes from the artwork embedded
-in the client's `Canton Acquisition Announcement.docx` (1536×1024 source),
-swapped in 2026-10-12. `sync-logo-white.png` is the reversed version for the
-dark footer; `sync-mark.png` is the cube alone on a 512×512 canvas, used as the
-favicon.
+Done: the client supplied the vector logo `SYNC_Logo_Final.svg` on
+2026-11-24. It replaced the earlier raster logo (extracted 2026-10-12 from the
+artwork in `Canton Acquisition Announcement.docx`).
 
-This is sharp at every size the site uses. A true vector (`.ai`, `.eps` or
-`.svg`) from Sync's designer would still be the better long-term source,
-especially for print.
+| File | What it is | Used by |
+|---|---|---|
+| `public/sync-logo.svg` | the client's file as supplied (whitespace only minified) | header |
+| `public/sync-logo-white.svg` | same paths, every fill `#ffffff`, no gradients | navy footer |
+| `public/sync-mark.svg` | the hexagon mark alone (4 gradient paths), square viewBox `7.14 12.64 684.72 684.72` | favicon |
+| `public/sync-logo.png` | 800×258, transparent | schema.org Organization logo (must stay PNG) |
+| `public/sync-logo-white.png` | 800×258, transparent | not referenced; kept as a raster copy |
+| `public/sync-mark.png` | 256×256, transparent | PNG favicon fallback |
+| `public/sync-mark-apple.png` | 180×180 on white, mark at about 80% | apple-touch-icon (iOS turns transparency black) |
+
+The PNGs are generated from the SVGs. After changing an SVG, rebuild them with:
+
+```bash
+node scripts/build-logo-assets.mjs
+```
+
+and bump the `?v=` on the references (Header, Footer, `layout.tsx` icons,
+`src/lib/seo.ts`).
 
 ## Photography
 
