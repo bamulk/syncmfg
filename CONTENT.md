@@ -98,11 +98,10 @@ Locations cards.
 
 Not done, waiting on the client:
 
-1. ~~Canton press release~~ — added 2026-10-12. Note the announcement calls
-   Canton "the first business to operate under the new Sync Manufacturing
-   brand" with other operations to "transition" later, while the site (per the
-   earlier decks) already presents all four plants as SYNC. The client should
-   confirm that is intended.
+1. ~~Canton press release~~ — added 2026-10-12. Reworded 2026-12-07 at the
+   client's direction (Nov 24): Canton is the first acquisition completed
+   under the SYNC Manufacturing brand; all plants now operate under the
+   broader SYNC platform.
 2. **Plant photos / homepage photo ideas** — also SharePoint folders. The
    homepage rotation currently uses three existing photos; the list is
    `HOME_ROTATION` in `src/lib/heroes.ts`.
@@ -161,23 +160,19 @@ them.
 6. **"Two business days" RFQ response** and **"Ohio / Mexico"** descriptions.
 7. **Privacy policy.** Placeholder describing what the site actually does.
    Needs counsel review. → `src/app/privacy/page.tsx`
-8. **Glendora naming.** The deck says "Southwest Mold" on slide 10 but
-   "Southwest Plastics" everywhere else. Currently shown as
-   "Southwest Plastics / Southwest Mold" — pick one.
+8. ~~Glendora naming~~ — resolved 2026-12-07: the client confirmed it is
+   Southwest Plastics ("Southwest Mold" was the Tempe/MDI name).
 
 ---
 
 ## Logo
 
-`public/sync-logo.png` (800×240, transparent) comes from the artwork embedded
-in the client's `Canton Acquisition Announcement.docx` (1536×1024 source),
-swapped in 2026-10-12. `sync-logo-white.png` is the reversed version for the
-dark footer; `sync-mark.png` is the cube alone on a 512×512 canvas, used as the
-favicon.
-
-This is sharp at every size the site uses. A true vector (`.ai`, `.eps` or
-`.svg`) from Sync's designer would still be the better long-term source,
-especially for print.
+`public/sync-logo.svg` is the client's vector logo (`SYNC_Logo_Final.svg`,
+sent 2026-11-24), used in the header since 2026-12-07.
+`sync-logo-white.svg` is the same artwork in solid white for the dark footer.
+`sync-logo.png` (1600×516, used in structured data), `sync-logo-white.png` and
+`sync-mark.png` (the cube alone, 512×512, the favicon) are rendered from it.
+`og.jpg` still carries the earlier white logo, which is visually the same.
 
 ## Photography
 

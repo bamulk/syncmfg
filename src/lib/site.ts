@@ -157,7 +157,7 @@ export const locations: Location[] = [
   {
     slug: "glendora",
     name: "SYNC Glendora",
-    legacyName: "Southwest Plastics / Southwest Mold",
+    legacyName: "Southwest Plastics",
     formerly: "Southwest Plastics",
     city: "Glendora",
     stateName: "California",
@@ -261,8 +261,8 @@ export const acquisitionTimeline = [
     shortName: "SYNC",
     abbr: "SYNC",
     slug: null,
-    // Wording follows the Canton announcement (Oct 1, 2026), which describes
-    // the brand as being rolled out across Langdale's operations over time.
+    // All plants now operate under the SYNC platform; Canton (Oct 2026) was
+    // the first acquisition completed under the brand (client, 2026-11-24).
     note: "The Sync Manufacturing brand is established to bring Langdale’s manufacturing businesses together under one name.",
   },
   {

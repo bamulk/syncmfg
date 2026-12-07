@@ -21,10 +21,11 @@ export default function Footer() {
         <div className="grid gap-12 lg:grid-cols-[1.3fr_1fr_1fr_1fr]">
           <div>
             <Image
-              src="/sync-logo-white.png?v=2"
+              src="/sync-logo-white.svg"
               alt="SYNC Manufacturing"
-              width={800}
-              height={240}
+              width={2092}
+              height={675}
+              unoptimized
               className="h-10 w-auto"
             />
             <p className="mt-5 max-w-sm text-[15px] leading-relaxed">

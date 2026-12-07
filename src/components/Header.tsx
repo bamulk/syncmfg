@@ -65,10 +65,11 @@ export default function Header() {
               aria-label="SYNC Manufacturing home"
             >
               <Image
-                src="/sync-logo.png?v=2"
+                src="/sync-logo.svg"
                 alt="SYNC Manufacturing"
-                width={800}
-                height={240}
+                width={2092}
+                height={675}
+                unoptimized
                 priority
                 className="h-9 w-auto sm:h-10"
               />

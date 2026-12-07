@@ -30,8 +30,8 @@ export const metadata: Metadata = {
   },
   twitter: { card: "summary_large_image", images: [ogImage.url] },
   icons: {
-    icon: "/sync-mark.png?v=2",
-    apple: "/sync-mark.png?v=2",
+    icon: "/sync-mark.png?v=3",
+    apple: "/sync-mark.png?v=3",
   },
 };
 

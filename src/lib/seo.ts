@@ -98,7 +98,7 @@ export function organizationSchema(
     "@id": `${site.url}/#organization`,
     name: site.name,
     url: site.url,
-    logo: abs("/sync-logo.png?v=2"),
+    logo: abs("/sync-logo.png?v=3"),
     image: abs(ogImage.url),
     description: site.description,
     telephone: "+1-800-733-2648",
@@ -170,7 +170,7 @@ export function articleSchema(a: {
     "@type": "Organization",
     "@id": `${site.url}/#organization`,
     name: site.name,
-    logo: { "@type": "ImageObject", url: abs("/sync-logo.png?v=2") },
+    logo: { "@type": "ImageObject", url: abs("/sync-logo.png?v=3") },
   };
   return {
     "@context": "https://schema.org",
