@@ -98,11 +98,10 @@ Locations cards.
 
 Not done, waiting on the client:
 
-1. ~~Canton press release~~ — added 2026-10-12. Note the announcement calls
-   Canton "the first business to operate under the new Sync Manufacturing
-   brand" with other operations to "transition" later, while the site (per the
-   earlier decks) already presents all four plants as SYNC. The client should
-   confirm that is intended.
+1. ~~Canton press release~~ — added 2026-10-12. Reworded 2026-12-07 at the
+   client's direction (Nov 24): Canton is the first acquisition completed
+   under the SYNC Manufacturing brand; all plants now operate under the
+   broader SYNC platform.
 2. **Plant photos / homepage photo ideas** — also SharePoint folders. The
    homepage rotation currently uses three existing photos; the list is
    `HOME_ROTATION` in `src/lib/heroes.ts`.
@@ -161,9 +160,8 @@ them.
 6. **"Two business days" RFQ response** and **"Ohio / Mexico"** descriptions.
 7. **Privacy policy.** Placeholder describing what the site actually does.
    Needs counsel review. → `src/app/privacy/page.tsx`
-8. **Glendora naming.** The deck says "Southwest Mold" on slide 10 but
-   "Southwest Plastics" everywhere else. Currently shown as
-   "Southwest Plastics / Southwest Mold" — pick one.
+8. ~~Glendora naming~~ — resolved 2026-12-07: the client confirmed it is
+   Southwest Plastics ("Southwest Mold" was the Tempe/MDI name).
 
 ---
 
@@ -191,6 +189,8 @@ node scripts/build-logo-assets.mjs
 
 and bump the `?v=` on the references (Header, Footer, `layout.tsx` icons,
 `src/lib/seo.ts`).
+
+`public/og.jpg` still carries the earlier white logo, which is visually the same.
 
 ## Photography
 

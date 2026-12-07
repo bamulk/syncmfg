@@ -12,9 +12,12 @@
  *   Langdale_Holdings_REDCO_Santa_Fe_Rubber_Acquisition_FINAL.docx
  *   Langdale_Holdings_Verona_Rubber_Works_Acquisition_FINAL.docx
  *
- * The Canton release is the client's own text, verbatim from
+ * The Canton release is the client's own text from
  * "Canton Acquisition Announcement.docx" (only its `summary` was written
- * here). Do not edit its wording.
+ * here), with one change the client asked for on 2026-11-24: Canton is "the
+ * first acquisition completed under the SYNC Manufacturing brand", while all
+ * plants now operate under the broader SYNC platform. Edit only at the
+ * client's direction.
  */
 
 /** A paragraph, a pull quote, or an emphasised closing line. */
@@ -44,23 +47,23 @@ export const pressReleases: PressRelease[] = [
     slug: "canton-acquisition",
     kicker: "Acquisition announcement",
     title:
-      "Sync Manufacturing Launches with Acquisition of Canton, Ohio Operations",
+      "Sync Manufacturing Completes First Acquisition with Canton, Ohio Operations",
     date: "2026-10-01",
     dateLabel: "October 1, 2026",
     location: "Canton, Ohio",
     summary:
-      "Langdale Dip Moldings LLC, a subsidiary of Langdale Holdings, has acquired the MDI / Aptyx manufacturing operation in Canton, Ohio — the first business to operate under the new Sync Manufacturing brand.",
+      "Langdale Dip Moldings LLC, a subsidiary of Langdale Holdings, has acquired the MDI / Aptyx manufacturing operation in Canton, Ohio, the first acquisition completed under the Sync Manufacturing brand.",
     body: [
       "Langdale Holdings is pleased to announce that Langdale Dip Moldings LLC, a subsidiary of Langdale Holdings, has acquired the MDI / Aptyx manufacturing operation in Canton, Ohio.",
-      "The Canton operation will become the first business to operate under the new Sync Manufacturing brand, marking an important milestone in the continued growth and evolution of Langdale Holdings' U.S. manufacturing platform. Sync Manufacturing is being established to bring the organization's manufacturing businesses together under a unified customer-facing brand, connecting specialized capabilities, technical expertise, and resources across multiple U.S. locations.",
+      "Canton is the first acquisition completed under the Sync Manufacturing brand, marking an important milestone in the continued growth and evolution of Langdale Holdings' U.S. manufacturing platform. Sync Manufacturing brings the organization's manufacturing businesses together under a unified customer-facing brand, connecting specialized capabilities, technical expertise, and resources across multiple U.S. locations.",
       "Founded in 1976, the Canton operation brings nearly five decades of specialized manufacturing experience, including latex dip molding, in-house latex compounding, chlorination, custom mold development, and secondary finishing. The acquisition adds a highly specialized manufacturing process to Sync and expands the organization's ability to support customers requiring custom elastomer and dip-molded solutions.",
       "Rick Szekelyi has been named Chief Executive Officer of Langdale Dip Moldings LLC and will lead the Canton operation, working closely with the existing team to support customers, strengthen operations, and identify opportunities to grow the business and expand its capabilities.",
       {
         quote:
-          "We are very pleased to welcome the Canton team to our organization and equally excited for this operation to represent the first launch under the Sync Manufacturing brand. This business has a long history, unique technical capabilities, and an experienced team that understands a highly specialized manufacturing process. Sync Manufacturing is about bringing specialized manufacturing capabilities together and making it easier for our customers to access the resources they need. Canton is a great place to begin that next chapter.",
+          "We are very pleased to welcome the Canton team to our organization and equally excited for this operation to be the first acquisition completed under the Sync Manufacturing brand. This business has a long history, unique technical capabilities, and an experienced team that understands a highly specialized manufacturing process. Sync Manufacturing is about bringing specialized manufacturing capabilities together and making it easier for our customers to access the resources they need. Canton is a great place to begin that next chapter.",
         by: "Tobe Allenbrand, President & CEO of Langdale Holdings",
       },
-      "The Canton operation will continue to support its established customers and specialized dip-molding programs while gaining access to the broader resources and manufacturing capabilities of the Sync Manufacturing organization. As the Sync Manufacturing brand continues to develop, additional Langdale manufacturing operations will transition under the unified brand.",
+      "The Canton operation will continue to support its established customers and specialized dip-molding programs while gaining access to the broader resources and manufacturing capabilities of the Sync Manufacturing organization. All of our manufacturing locations now operate under the broader Sync Manufacturing platform.",
       {
         strong:
           "Langdale Dip Moldings LLC officially acquired the Canton operation from MDI / Aptyx effective October 1, 2026.",
