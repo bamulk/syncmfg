@@ -139,10 +139,10 @@ Choices made that the client may want to revisit:
 6. Cutting Solutions and Additional Capabilities have no documents yet and
    keep the short draft cards.
 
-## Technical Center — 6 articles imported 2026-12-10 (preview)
+## Technical Center — 6 articles imported 2026-12-10 (live)
 
 Six of the client's article packages (LEG-001, -006, -015, -016, -022, -023)
-are live on the branch at `/technical-center`, word for word from part A of
+are live at `/technical-center`, word for word from part A of
 each package (README, "Technical Center"). Before launch:
 
 1. **Engineering sign-off is pending** for all six (each brief says so).
@@ -156,11 +156,34 @@ each package (README, "Technical Center"). Before launch:
 4. **Legacy redirects are not set up.** The old articles live on
    southwestplastics.com and redco1.com, which are hosted elsewhere; each
    article's JSON keeps its legacy URL so a redirect map can be generated.
-5. Applications & Industries and Quality & Technical Standards have no
-   articles yet: their pages say "Coming soon", are noindex and are left out
-   of the sitemap.
+5. ~~Applications & Industries and Quality & Technical Standards have no
+   articles yet~~: batch 2 fills both (LEG-012, LEG-004), so they lose
+   noindex and join the sitemap automatically once batch 2 is live.
 6. DRAFT copy written for the build: the hub intro, the empty-topic text,
    the sidebar and CTA band wording.
+
+## Technical Center batch 2 — 6 articles imported 2026-12-10 (preview only)
+
+LEG-002 (ABS), -003 (Delrin/acetal), -004 (defense supplier qualification),
+-012 (medical device molding), -024 (transfer rubber molding) and -025
+(rubber compression molding), on branch `technical-center-batch2`, not live.
+These packages embed their header photo and a caption in part A; the importer
+publishes both (README, "Technical Center"; photo provenance in IMAGES.md).
+Before launch:
+
+1. **Client technical approval is pending** for all six (each brief:
+   "engineering sign-off and CMS release pending").
+2. **Dates are placeholders:** all six show December 10, 2026. Set the real
+   launch date in `ARTICLES` (scripts/import-tech-articles.py) and re-run.
+3. **Photos:** each brief asks to verify provenance/permissions (IMAGES.md
+   quotes the notes); four name a preferred replacement image.
+4. **Captions that read like internal notes — question out to the client.**
+   LEG-024: "Representative molded and bonded component geometries. Specific
+   molding process and publication permissions require confirmation." LEG-025:
+   "Representative molded component geometries. Specific molding process and
+   publication permissions require confirmation." They are published verbatim
+   as the photo captions; a revised package with final wording (or
+   confirmed permissions) fixes them on re-import.
 
 ## Things invented that need a decision before launch
 

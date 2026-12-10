@@ -1,0 +1,260 @@
+{
+  "id": "LEG-012",
+  "slug": "medical-device-custom-molding-manufacturing",
+  "title": "Custom Molding for Medical Devices: Material Selection, Tooling and Process Validation",
+  "category": "applications",
+  "seoTitle": "Medical Device Custom Molding & Manufacturing | SYNC",
+  "metaDescription": "Explore custom medical device molding, from material selection and existing tooling to process validation, traceability, change control and supply continuity.",
+  "keywords": [
+    "medical device custom molding",
+    "medical plastic injection molding",
+    "medical device component supplier",
+    "molding process validation",
+    "medical tooling transfer"
+  ],
+  "legacy": {
+    "title": "Medical Device Custom Molding and Manufacturing — Southwest Plastics",
+    "url": "https://www.southwestplastics.com/articles/medical-device-custom-molding-and-manufacturing"
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/medical-device-custom-molding-manufacturing.jpg",
+    "alt": "Gray molded tethered cap shapes arranged on a metal surface.",
+    "width": 1670,
+    "height": 941,
+    "caption": "Illustrative molded component geometries; no medical-grade, patient-contact or sterile status is represented."
+  },
+  "summary": "A molded component used in a medical device needs more than dimensional accuracy on the day it is produced. It may need to withstand repeated cleaning, contact with a specified fluid, a sterilization process or a carefully controlled assembly sequence. It also needs to remain available when the device manufacturer requires it, without uncontrolled material or process changes.",
+  "readingMinutes": 4,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A molded component used in a medical device needs more than dimensional accuracy on the day it is produced. It may need to withstand repeated cleaning, contact with a specified fluid, a sterilization process or a carefully controlled assembly sequence. It also needs to remain available when the device manufacturer requires it, without uncontrolled material or process changes."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Good "
+        },
+        {
+          "text": "medical manufacturing",
+          "href": "/markets/medical"
+        },
+        {
+          "text": " begins by connecting the component's function, material, tooling and production controls to the requirements of the finished device."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "start-with-the-intended-use",
+      "text": "Start with the intended use"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A protective equipment housing has different requirements from a patient-contact seal or fluid-path component. Define the expected contact type and duration, operating loads, temperature, chemicals, cleaning or sterilization methods and intended life. The finished-device manufacturer is responsible for establishing and evaluating the applicable safety and regulatory requirements."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For "
+        },
+        {
+          "text": "thermoplastic injection molding",
+          "href": "/solutions/molding/thermoplastic-injection-molding"
+        },
+        {
+          "text": ", material selection may involve polycarbonate, polypropylene, engineered nylon or other suitable grades. Elastomeric or silicone components may be considered for compliant interfaces, seals or flexible features. The right "
+        },
+        {
+          "text": "molding solutions",
+          "href": "/solutions/molding"
+        },
+        {
+          "text": " depend on the design and requirements, not merely the market label. A material marketed as medical grade is not, by itself, evidence that a finished device is biocompatible or suitable for a particular patient-contact application."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "tooling-transfer-and-design-control",
+      "text": "Tooling transfer and design control"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Existing molds can sometimes be transferred to a new supplier instead of being replaced. Before accepting a tool, review its condition, compatibility with the press, cavity identification, cooling and heating arrangements, maintenance history and current approved process. Obtain the applicable drawings and material specifications, and determine whether the change requires requalification or customer approval."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For a new design, review wall geometry, draft, gate position, molded-in inserts and critical sealing or assembly features before tool release. A design change that improves manufacturability may still affect the device's functional or regulatory evaluation. Document the proposal and obtain approval from the design authority before making it."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "qualification-validation-and-traceability",
+      "text": "Qualification, validation and traceability"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The FDA's Quality Management System Regulation (QMSR) became effective February 2, 2026, and incorporates ISO 13485:2016 by reference. The regulation applies to manufacturers within its scope; obligations for an individual component supplier depend on its activities and the OEM's supplier controls and contract. A supplier's general quality system is not interchangeable with a site-specific medical quality certification."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Establish the required process qualification and validation evidence, including critical dimensions, cavity variation, material identity, acceptance methods and relevant process parameters. Where output cannot be fully verified by subsequent inspection and testing, process validation may be required under applicable quality requirements. Define the records the customer needs and how material, tooling, process and location changes will be approved. Review "
+        },
+        {
+          "text": "quality and compliance",
+          "href": "/about/quality"
+        },
+        {
+          "text": " documentation as part of supplier qualification."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "a-legacy-example-an-orthotic-boot-program",
+      "text": "A legacy example: an orthotic boot program"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "In a previously published Southwest Plastics project, the manufacturer supplied molded components for an orthotic boot in multiple sizes and colors. The customer specified glass-reinforced nylon. Existing third-party tooling was adapted to the molding operation, and color was matched to the customer's requirements. The supplier also held material and selected finished inventory to respond more quickly to demand."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The lesson is that the commercial and technical decisions were connected. Tool transfer reduced the need to start over, material and color controls supported consistency, and inventory planning addressed demand variability. The historical example does not establish a current delivery guarantee or approval for other medical applications."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "supply-continuity-is-part-of-the-engineering-plan",
+      "text": "Supply continuity is part of the engineering plan"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A validated process is only useful if material and tooling remain available. Discuss forecast, minimum production quantities, lot traceability, tooling maintenance, approved alternative sources and the treatment of obsolete materials. Consider a planned inventory arrangement if demand is irregular and the customer's shelf-life and storage requirements permit it. Define who owns the inventory and how changes in demand or material availability are communicated."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For a medical program, a quotation should therefore address not only part price but also qualification, ongoing records, tooling support and continuity of supply."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Planning area",
+        "Key question",
+        "Evidence or input"
+      ],
+      "rows": [
+        [
+          "Intended use",
+          "What exposures and interfaces matter?",
+          "Device requirements and material specification"
+        ],
+        [
+          "Tooling",
+          "New mold or approved transfer?",
+          "Tool records and qualification plan"
+        ],
+        [
+          "Process",
+          "What must be validated or inspected?",
+          "Acceptance criteria and process evidence"
+        ],
+        [
+          "Supply continuity",
+          "How are changes and shortages managed?",
+          "Forecast, traceability and change-control plan"
+        ]
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does a medical-grade polymer make a finished device compliant?",
+      "a": [
+        {
+          "text": "No. Suitability depends on the intended use, finished-device evaluation and applicable requirements."
+        }
+      ]
+    },
+    {
+      "q": "Can an existing medical component mold be transferred?",
+      "a": [
+        {
+          "text": "Often, subject to condition, compatibility, customer approval and required qualification."
+        }
+      ]
+    },
+    {
+      "q": "Does every component supplier need ISO 13485 certification?",
+      "a": [
+        {
+          "text": "Requirements depend on the supplier’s activities, customer requirements and applicable regulations; confirm scope before award."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "Share the non-confidential component requirements, material specifications, tooling status, forecast and qualification expectations. SYNC can discuss the molding and manufacturing approach appropriate for your program."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Explore medical manufacturing",
+        "href": "/markets/medical"
+      },
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/molding/thermoplastic-injection-molding",
+    "/solutions/molding"
+  ]
+}

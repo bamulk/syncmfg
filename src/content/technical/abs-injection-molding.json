@@ -1,0 +1,245 @@
+{
+  "id": "LEG-002",
+  "slug": "abs-injection-molding",
+  "title": "ABS Injection Molding: Grade Selection, Part Design and Process Control",
+  "category": "materials",
+  "seoTitle": "ABS Injection Molding: Material & Design Guide | SYNC",
+  "metaDescription": "Learn when to specify ABS for injection molded parts, how to choose grades and manage moisture, shrinkage, appearance and production defects.",
+  "keywords": [
+    "ABS injection molding",
+    "ABS plastic material",
+    "ABS molded parts",
+    "ABS shrinkage",
+    "ABS design"
+  ],
+  "legacy": {
+    "title": "ABS Injection Molding — Southwest Plastics",
+    "url": "https://www.southwestplastics.com/articles/abs-injection-molding"
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/abs-injection-molding.jpg",
+    "alt": "Operator at a blue industrial molding machine.",
+    "width": 1844,
+    "height": 853,
+    "caption": "Illustrative molding equipment; the image does not identify a resin grade or establish an ABS production run."
+  },
+  "summary": "A molded housing must survive assembly, look consistent on the finished product and remain dimensionally stable in service. If the material is difficult to process or unnecessarily expensive, those requirements can quickly become a manufacturing problem. ABS is often a useful starting point for this kind of component because it balances toughness, stiffness, surface appearance and processing practicality.",
+  "readingMinutes": 4,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A molded housing must survive assembly, look consistent on the finished product and remain dimensionally stable in service. If the material is difficult to process or unnecessarily expensive, those requirements can quickly become a manufacturing problem. ABS is often a useful starting point for this kind of component because it balances toughness, stiffness, surface appearance and processing practicality."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The important word is starting point. ABS is a family of formulations, not a single set of properties. The right grade and the way it is molded determine whether the finished part meets its intended performance."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "what-is-abs-plastic",
+      "text": "What is ABS plastic?"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Acrylonitrile butadiene styrene (ABS) is an amorphous thermoplastic. Its composition combines a rigid styrenic phase with a rubber-containing phase that contributes toughness. Different formulations emphasize impact, flow, heat resistance, appearance or other properties. ABS is widely used for equipment housings, appliance parts, controls, covers and consumer products."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "In "
+        },
+        {
+          "text": "thermoplastic injection molding",
+          "href": "/solutions/molding/thermoplastic-injection-molding"
+        },
+        {
+          "text": ", ABS is melted, injected into a mold, packed and cooled before ejection. Unlike a thermoset, it does not need chemical curing in the mold. Resin selection, part geometry and process conditions influence both dimensions and performance."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "choose-the-grade-for-the-real-application",
+      "text": "Choose the grade for the real application"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A thin enclosure with long flow paths may need a high-flow grade. A protective housing exposed to occasional impact may require a tougher grade. An electrical enclosure may call for a specific flame rating at the actual wall thickness. Do not assume that a rating for one grade transfers to another color, thickness or formulation."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "ABS is not automatically the right material for outdoor exposure, repeated contact with aggressive cleaners or high-temperature service. UV-stabilized options, ASA, PC/ABS or another polymer may be better candidates depending on the duty. Compare actual supplier data and evaluate the part in its use environment. Heat-deflection results are test-specific and should not be treated as continuous service-temperature limits."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "design-for-appearance-and-repeatability",
+      "text": "Design for appearance and repeatability"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "ABS can produce attractive molded surfaces, but cosmetic performance depends on the mold finish, gate position, resin and processing. A thick boss behind a visible wall may produce sink; an abrupt thickness change can cause differential cooling or warp. Use relatively uniform wall sections, cored bosses, appropriate ribs and generous radii where function allows. Plan draft and ejection alongside the desired texture."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "If a weld line lies across a latch or impact-loaded feature, the strength of that location deserves testing. The same weld line in a hidden, lightly loaded wall may be primarily a cosmetic issue. Communicate which surfaces are visible and which features carry load rather than relying on a general instruction for a flawless part."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "moisture-temperature-and-pressure",
+      "text": "Moisture, temperature and pressure"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "ABS can absorb moisture during storage. Follow the grade supplier's drying guidance and control material handling after drying. Moisture may appear as splay or surface defects; overheating and prolonged residence can contribute to degradation and discoloration. Melt and mold temperatures, injection speed, packing pressure and cooling must be established together."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shrinkage is normally expressed as a ratio or percentage, not a fixed number of inches for every part. It is affected by the grade, flow orientation, geometry, packing and tooling. A published data-sheet value is a starting point for mold design, not a guaranteed dimensional result. Review critical dimensions with a process trial and agreed conditioning and inspection methods."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "evaluate-the-total-manufacturing-cost",
+      "text": "Evaluate the total manufacturing cost"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "An attractive resin price does not compensate for excessive rejects, painting, hardware or assembly labor. A design that integrates a mounting feature and eliminates a separate bracket may provide more value than a marginal reduction in resin cost. Compare the "
+        },
+        {
+          "text": "molding solutions",
+          "href": "/solutions/molding"
+        },
+        {
+          "text": " available against annual demand, surface requirements, tool life and approved inspection criteria. Define "
+        },
+        {
+          "text": "quality and compliance",
+          "href": "/about/quality"
+        },
+        {
+          "text": " documentation at the quotation stage so the approval process is clear before production."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Requirement",
+        "Grade or design consideration",
+        "Validation"
+      ],
+      "rows": [
+        [
+          "Thin walls",
+          "Flow and gate layout",
+          "Fill trial, weld-line strength"
+        ],
+        [
+          "Visible surface",
+          "Texture, wall uniformity and color",
+          "Approved cosmetic sample"
+        ],
+        [
+          "Impact",
+          "Toughness at service temperature",
+          "Part-level impact or assembly test"
+        ],
+        [
+          "Heat or cleaners",
+          "Grade-specific resistance",
+          "Aged and loaded part test"
+        ]
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does ABS need to be dried before molding?",
+      "a": [
+        {
+          "text": "Follow the supplier guidance for the actual grade and storage condition. Moisture can cause appearance and processing defects."
+        }
+      ]
+    },
+    {
+      "q": "Is ABS suitable for outdoor use?",
+      "a": [
+        {
+          "text": "Standard ABS can weather poorly; evaluate UV-stabilized grades or alternative polymers for the exposure."
+        }
+      ]
+    },
+    {
+      "q": "What shrinkage should I use for an ABS mold?",
+      "a": [
+        {
+          "text": "Use grade-specific data as a starting point, then account for geometry, packing and qualification measurements."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "Share the drawing, load and temperature requirements, appearance standards, target grade and forecast. SYNC can help review material and molding choices for your production program."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Explore thermoplastic injection molding",
+        "href": "/solutions/molding/thermoplastic-injection-molding"
+      },
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/molding/thermoplastic-injection-molding",
+    "/solutions/molding"
+  ]
+}

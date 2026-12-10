@@ -1,0 +1,253 @@
+{
+  "id": "LEG-024",
+  "slug": "transfer-rubber-molding",
+  "title": "Transfer Rubber Molding: When Geometry and Inserts Drive Process Selection",
+  "category": "processes",
+  "seoTitle": "Transfer Rubber Molding: Process & Design | SYNC",
+  "metaDescription": "Learn how rubber transfer molding works, when it suits complex parts and inserts, and what to review for tooling, material yield and quality.",
+  "keywords": [
+    "transfer rubber molding",
+    "rubber transfer molding process",
+    "insert molding",
+    "transfer vs compression molding"
+  ],
+  "legacy": {
+    "title": "Transfer Rubber Molding — REDCO",
+    "url": "https://www.redco1.com/resources/news/transfer-rubber-molding"
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/transfer-rubber-molding.jpg",
+    "alt": "Assortment of molded components with metal rings, sleeves and mounting plates.",
+    "width": 1024,
+    "height": 682,
+    "caption": "Representative molded and bonded component geometries. Specific molding process and publication permissions require confirmation."
+  },
+  "summary": "A rubber component with a thin lip, a deep pocket or several metal inserts may look straightforward in a finished assembly. Manufacturing it consistently is a different problem. If placing a rubber charge directly into the mold is difficult, or if the material must reach delicate features without disturbing inserts, transfer molding may offer a more practical route.",
+  "readingMinutes": 4,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A rubber component with a thin lip, a deep pocket or several metal inserts may look straightforward in a finished assembly. Manufacturing it consistently is a different problem. If placing a rubber charge directly into the mold is difficult, or if the material must reach delicate features without disturbing inserts, transfer molding may offer a more practical route."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The choice is not simply about production volume. It is about controlling material flow, cure, insert position and total cost for the particular component."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "how-rubber-transfer-molding-works",
+      "text": "How rubber transfer molding works"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "In "
+        },
+        {
+          "text": "transfer molding",
+          "href": "/solutions/molding/transfer-molding"
+        },
+        {
+          "text": ", a measured charge of uncured elastomer is placed in a transfer pot rather than directly in each cavity. The mold cavities are closed and a plunger applies pressure to move the compound through passages and gates into them. Heat and pressure then cure the material. After the mold opens, the part is removed, and the remaining material in the pot and feed system is separated from the finished components."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "This is different from "
+        },
+        {
+          "text": "compression molding",
+          "href": "/solutions/molding/compression-molding"
+        },
+        {
+          "text": ", where the charge is placed directly in the cavity. It also differs from rubber injection molding, where a machine prepares and meters material into the mold through an injection system. Transfer molding can be a useful intermediate choice when controlled filling and tooling economics matter, but the best process depends on the application."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "where-transfer-molding-adds-value",
+      "text": "Where transfer molding adds value"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A closed cavity can help establish part geometry and hold inserts before the rubber enters. Transfer molding is therefore worth evaluating for parts with intricate features, multiple cavities, molded-in metal hardware or configurations that are awkward to load individually. Examples include sealing elements, molded mounts, electrical insulation components and bonded assemblies. Actual suitability depends on compound flow, cure rate, geometry and tooling."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Transfer is not automatically more accurate than compression or injection. A poorly located gate can create air entrapment, an incomplete fill or a visible gate witness in the wrong area. If a part contains an insert, the incoming compound can exert force on it; the tool needs a reliable way to locate and retain that insert. The engineer should define which surfaces must remain free of flash and where trimming is acceptable."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "design-the-compound-and-mold-together",
+      "text": "Design the compound and mold together"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The elastomer must flow sufficiently to fill the most difficult cavity before significant cure occurs. Its viscosity and cure behavior are influenced by formulation, temperature and processing history. In-house "
+        },
+        {
+          "text": "rubber compounding",
+          "href": "/solutions/compounding-and-bonding/rubber-compounding"
+        },
+        {
+          "text": " can support discussion of those characteristics, but material changes should never be made outside the customer's approved specification or change-control process."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For "
+        },
+        {
+          "text": "rubber-to-metal bonding",
+          "href": "/solutions/compounding-and-bonding/rubber-to-metal-bonding"
+        },
+        {
+          "text": ", the substrate, surface preparation, adhesive system and insert cleanliness must be considered alongside mold design. A strong bond on a new sample does not establish durability under the actual fluid, temperature and cyclic loading conditions. Specify the required adhesion test and aging conditions before tooling release."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "compare-the-economics-not-only-the-tool-price",
+      "text": "Compare the economics, not only the tool price"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Transfer tooling adds a pot, plunger and material distribution system. This often increases tool complexity relative to a comparable compression tool. The feed-system material typically cures with the part and must be treated as process scrap unless a qualified reuse route exists. With expensive compounds, that difference can matter more than a small improvement in cycle time."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "On the other hand, consolidated loading, more consistent cavity filling or reduced finishing can make a transfer tool economical over its useful life. Compare annual demand, cavity count, yield, labor, cure time, inspection and trimming. A tool that is inexpensive to buy but difficult to run may cost more per accepted component."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "a-practical-application-example",
+      "text": "A practical application example"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Consider a molded rubber seal that surrounds a metal sleeve and includes narrow sealing ribs. The tool must support the sleeve without allowing rubber onto a critical metal surface. A transfer mold may allow the sleeve to be positioned in the closed cavity while the material flows through carefully placed gates. The evaluation should include insert movement, gate vestige, bond strength, flash location and sealing performance. A trial should establish whether transfer molding provides a better process window than the alternatives."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Decision factor",
+        "What to evaluate",
+        "Evidence to request"
+      ],
+      "rows": [
+        [
+          "Complex geometry",
+          "Flow path and venting",
+          "Complete fill and dimensional results"
+        ],
+        [
+          "Metal inserts",
+          "Location and bond system",
+          "Insert position and adhesion testing"
+        ],
+        [
+          "Expensive compound",
+          "Pot and runner scrap",
+          "Material yield per accepted part"
+        ],
+        [
+          "Multiple cavities",
+          "Balanced flow and cure",
+          "Cavity-specific inspection"
+        ]
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is transfer rubber molding only for high volume?",
+      "a": [
+        {
+          "text": "No. Geometry, insert handling, tooling cost and material yield can make it appropriate for different volumes."
+        }
+      ]
+    },
+    {
+      "q": "Does transfer molding eliminate flash?",
+      "a": [
+        {
+          "text": "No. Parting lines, vents and insert interfaces can still produce flash; specify allowable limits."
+        }
+      ]
+    },
+    {
+      "q": "Can transfer molding be used for bonded assemblies?",
+      "a": [
+        {
+          "text": "Yes, when the compound, substrate, bond system and tool are compatible and qualified."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "Share your drawing, approved compound or performance requirements, annual volumes, insert details and critical sealing or bonding surfaces. SYNC can help compare transfer and compression approaches before committing to tooling."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Explore transfer molding",
+        "href": "/solutions/molding/transfer-molding"
+      },
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/molding/transfer-molding",
+    "/solutions/molding/compression-molding",
+    "/solutions/compounding-and-bonding/rubber-compounding",
+    "/solutions/compounding-and-bonding/rubber-to-metal-bonding"
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "id": "LEG-003",
+  "slug": "delrin-acetal-injection-molding",
+  "title": "Delrin® Acetal Injection Molding: Designing for Wear, Strength and Dimensional Stability",
+  "category": "materials",
+  "seoTitle": "Delrin® Acetal Injection Molding Guide | SYNC",
+  "metaDescription": "Evaluate Delrin acetal homopolymer for molded gears, bushings and precision parts, with guidance on wear, shrinkage, grade selection and validation.",
+  "keywords": [
+    "Delrin injection molding",
+    "acetal homopolymer",
+    "POM injection molding",
+    "acetal wear resistance",
+    "molded gears"
+  ],
+  "legacy": {
+    "title": "Molding Parts with Delrin — Southwest Plastics",
+    "url": "https://www.southwestplastics.com/articles/molding-parts-with-delrin"
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/delrin-acetal-injection-molding.jpg",
+    "alt": "Industrial molding production floor with blue presses and operators.",
+    "width": 1448,
+    "height": 1086,
+    "caption": "Illustrative molding production environment; the image does not identify acetal or Delrin resin."
+  },
+  "summary": "A small gear, bushing or latch may experience thousands of cycles under load. Replacing a machined metal part with a molded polymer can reduce weight and assembly cost, but only if the material continues to perform after wear, heat and sustained stress. Acetal is often considered for these mechanical applications, and Delrin® is one well-known family of acetal homopolymer resins.",
+  "readingMinutes": 4,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A small gear, bushing or latch may experience thousands of cycles under load. Replacing a machined metal part with a molded polymer can reduce weight and assembly cost, but only if the material continues to perform after wear, heat and sustained stress. Acetal is often considered for these mechanical applications, and Delrin® is one well-known family of acetal homopolymer resins."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The engineering question is not whether acetal is better than metal in general. It is whether a particular grade, molded geometry and manufacturing process can satisfy the life and performance requirements of a specific component."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "delrin-and-acetal-are-not-interchangeable-names",
+      "text": "Delrin and acetal are not interchangeable names"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Acetal, also called polyoxymethylene (POM), is a semi-crystalline engineering thermoplastic. Delrin is a brand of acetal homopolymer. Acetal copolymers are a different POM family. Both offer combinations of stiffness, low friction and resistance to wear, but their grade-specific mechanical, thermal and chemical properties differ."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Homopolymer grades can offer attractive stiffness and fatigue performance; copolymer grades may be attractive where certain chemical or thermal-stability conditions dominate. Neither family wins every application. Review the actual product data, exposure and load conditions rather than substituting one resin based solely on the word acetal."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "where-acetal-can-deliver-value",
+      "text": "Where acetal can deliver value"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Common candidate components include gears, cams, sliding guides, bushings, clips, conveyor elements and other precision mechanisms. Low friction can reduce the force needed for motion, and wear resistance can help maintain performance over repeated cycles. A molded design may integrate features that would require multiple machining or assembly steps in metal."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "However, friction and wear depend on the mating surface, contact pressure, sliding velocity, lubrication, debris and operating temperature. A data-sheet coefficient of friction does not predict the life of every bearing or gear. Test the actual interface under representative conditions. For sustained loads, consider creep and stress relaxation rather than only room-temperature tensile strength."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "design-for-a-semi-crystalline-polymer",
+      "text": "Design for a semi-crystalline polymer"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Acetal undergoes crystallization during cooling. Its shrinkage can be more pronounced than that of amorphous polymers such as ABS, and can vary with wall thickness, flow direction, packing and cooling. A precise diameter or gear tooth profile needs a tooling strategy that accounts for these factors. Uniform sections and controlled cooling help reduce distortion; avoid designing tight fits based solely on the nominal CAD dimension."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "During "
+        },
+        {
+          "text": "thermoplastic injection molding",
+          "href": "/solutions/molding/thermoplastic-injection-molding"
+        },
+        {
+          "text": ", gate layout and packing must allow the material to fill and compensate for shrinkage. A thick section can develop internal voids if packing or geometry is unsuitable. Ejection and cooling must protect critical features. Use the resin supplier's grade-specific process guidance and validate dimensions after agreed conditioning rather than relying on a generic molding recipe."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "consider-the-operating-environment",
+      "text": "Consider the operating environment"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Acetal has useful resistance to many fuels, oils and other media, but it is not universally chemically resistant. Strong acids and oxidizers can be problematic. Temperature, exposure duration and stress affect the outcome. Do not assume an acetal grade is approved for potable water, food contact or a medical device simply because another grade is marketed for that application."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Thermal degradation of POM can release formaldehyde. Processing must follow supplier safety guidance, including temperature control, residence-time management and appropriate material-handling procedures. The production process should not be changed without evaluating effects on the finished component."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "a-practical-design-decision",
+      "text": "A practical design decision"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Consider a small molded guide that slides against a steel shaft. The drawing may specify a tight bore and a load, but the actual performance depends on clearance at operating temperature, shaft finish and wear after repeated movement. A resin change or different molding process can alter dimensions and service life. Before committing to a production tool, compare candidate grades, define a functional wear test and review the "
+        },
+        {
+          "text": "molding solutions",
+          "href": "/solutions/molding"
+        },
+        {
+          "text": " appropriate for the program. Agree on "
+        },
+        {
+          "text": "quality and compliance",
+          "href": "/about/quality"
+        },
+        {
+          "text": " requirements for resin identity, traceability and dimensional evidence."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Design concern",
+        "Acetal selection factor",
+        "Evidence"
+      ],
+      "rows": [
+        [
+          "Sliding wear",
+          "Mating material and lubrication",
+          "Application-specific wear test"
+        ],
+        [
+          "Sustained load",
+          "Creep and temperature",
+          "Loaded aging or retention test"
+        ],
+        [
+          "Critical dimensions",
+          "Shrinkage and conditioning",
+          "Cavity-specific dimensional results"
+        ],
+        [
+          "Chemical exposure",
+          "Grade and exposure conditions",
+          "Compatibility testing"
+        ]
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Delrin the same as all acetal?",
+      "a": [
+        {
+          "text": "No. Delrin is an acetal homopolymer brand; acetal copolymers and other homopolymer grades differ."
+        }
+      ]
+    },
+    {
+      "q": "Can acetal replace metal?",
+      "a": [
+        {
+          "text": "In selected designs, yes. Validate stiffness, creep, wear, temperature and load for the actual part."
+        }
+      ]
+    },
+    {
+      "q": "Is a low-friction acetal always self-lubricating?",
+      "a": [
+        {
+          "text": "No. Friction and wear depend on grade, mating surface, load, speed and environment."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "Send your drawing, grade specification, mating materials, loads, cycle requirements and critical tolerances. SYNC can evaluate the molding and qualification approach for your mechanical component."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Explore thermoplastic injection molding",
+        "href": "/solutions/molding/thermoplastic-injection-molding"
+      },
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/molding/thermoplastic-injection-molding",
+    "/solutions/molding"
+  ]
+}

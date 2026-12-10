@@ -81,7 +81,7 @@ python3 -I scripts/import-tech-articles.py "<folder with the LEG-*.docx files>"
 ```
 
 - **Only part "A / WEBSITE ARTICLE" is published:** the title (H1), the
-  byline's category, the intro, the Heading2 sections with their paragraphs,
+  byline's category, the header photo (if embedded), its caption, the intro, the Heading2 sections with their paragraphs,
   lists and tables (first row = header), "Frequently asked questions" (bold
   question + answer in one paragraph) and the closing section with its link
   row ("Explore …  |  Request a quote"; "Request a quote" goes to the RFQ
@@ -90,14 +90,26 @@ python3 -I scripts/import-tech-articles.py "<folder with the LEG-*.docx files>"
   last segment is the slug), the SEO title (used as the whole page title), the
   meta description, the search terms (keywords) and the legacy URL. The legacy
   URL is kept in the JSON for a future redirect map; no redirects are set up.
-- **Parts C and D (social copy) are ignored.** The script fails if any text
-  from B, C or D would reach the page.
+- **Header photo embedded in part A** (batch 2 onwards): a picture on its own
+  line directly under the byline becomes the hero. The script writes it to
+  `public/images/technical/<slug>.jpg` (JPEG quality 82, progressive, no
+  metadata, at most 2000px wide; rewritten only when the bytes change) and
+  uses Word's alt text (Edit Alt Text) as the alt text; it warns if the
+  brief's "Alt text" line differs. An all-italic line right under the photo is
+  its caption: published under the hero and checked word for word like the
+  rest. The script fails if the photo has no alt text, if its Word title names
+  another article ID (a stale photo from a copied package), or if part A has
+  any other picture (inline images aren't supported yet).
+- **Parts C and D (social copy) are ignored** (newer packages have only C).
+  The script fails if any text from B, C or D would reach the page.
 - **`ARTICLES` at the top of the script** gives each article ID its
-  `published` date (the real publication date; the first six launched
-  2026-12-10) and header photo plus alt text, since the packages have none.
-  LEG-006, -015 and -016 use the client's photo
+  `published` date and, optionally, a `hero` photo plus alt text, which
+  overrides an embedded photo (and drops its caption); with neither the script
+  fails. The first six launched 2026-12-10 with real dates and came without
+  photos: LEG-006, -015 and -016 use the client's photo
   (`public/images/technical/precision-molding.jpg`); the others reuse
-  existing site photos.
+  existing site photos. Batch 2 (LEG-002, -003, -004, -012, -024, -025) uses
+  its embedded photos and has placeholder dates until it launches.
 - The script refuses to write anything if a paragraph of part A would be lost
   or changed, a category isn't one of the five, a slug clashes with a category
   or another article, or an internal link points to a page that doesn't exist.

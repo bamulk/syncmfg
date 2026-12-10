@@ -1,0 +1,261 @@
+{
+  "id": "LEG-004",
+  "slug": "defense-plastic-molding-supplier-qualification",
+  "title": "Defense Plastic Molding: Supplier Qualification, Traceability and Technical Data Protection",
+  "category": "quality",
+  "seoTitle": "Defense Plastic Molding Supplier Qualification | SYNC",
+  "metaDescription": "Understand AS9100, ITAR, CMMC, material traceability and change control when qualifying a molded component supplier for defense programs.",
+  "keywords": [
+    "defense plastic injection molding",
+    "defense supplier qualification",
+    "AS9100",
+    "ITAR",
+    "CMMC",
+    "molded component traceability"
+  ],
+  "legacy": {
+    "title": "Plastic Injection Molding: DOD Certified — Southwest Plastics",
+    "url": "https://www.southwestplastics.com/articles/plastic-injection-molding-dod-certified"
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/defense-plastic-molding-supplier-qualification.jpg",
+    "alt": "Industrial automated equipment enclosed by yellow and black safety fencing.",
+    "width": 1086,
+    "height": 1448,
+    "caption": "Illustrative manufacturing cell; no defense program, certification or controlled-data status is represented."
+  },
+  "summary": "A molded component for a defense program may appear no different from one used in commercial equipment. The distinction often lies in the approved configuration, evidence of conformity, material traceability and rules governing the information needed to manufacture it. A technically capable supplier must also be qualified for the particular program.",
+  "readingMinutes": 4,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A molded component for a defense program may appear no different from one used in commercial equipment. The distinction often lies in the approved configuration, evidence of conformity, material traceability and rules governing the information needed to manufacture it. A technically capable supplier must also be qualified for the particular program."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The phrase “DoD certified” is sometimes used informally, but there is no single blanket certification that establishes eligibility for every defense molding contract. Engineers and buyers should identify the actual contractual requirements and verify the supplier's evidence against them."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "start-with-the-purchase-order-and-specification",
+      "text": "Start with the purchase order and specification"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Requirements may originate in drawings, material specifications, purchase order clauses, prime-contractor flowdowns or government contract provisions. Identify the revision, critical characteristics, required inspection records, approved materials and restrictions on subcontracting or source changes. An equivalent commercial material is not automatically an authorized replacement for a defense specification."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For "
+        },
+        {
+          "text": "defense manufacturing",
+          "href": "/markets/defense"
+        },
+        {
+          "text": ", the supplier should understand which requirements apply to the component, location and process. Establish who owns design authority and who can approve deviations, engineering changes or a substitute compound. Resolve those issues before tooling or material is committed."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "distinguish-quality-export-and-cybersecurity-obligations",
+      "text": "Distinguish quality, export and cybersecurity obligations"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "AS9100 is an aerospace quality management system standard. Certification can support supplier qualification, but it is not a guarantee that every part, facility or process is approved for every program. Review the current certificate, scope and applicable site. The supplier may also need to submit a first article inspection report or other records as required by the contract."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "ITAR (International Traffic in Arms Regulations) governs certain defense articles, defense services and related technical data. Registration with the Directorate of Defense Trade Controls is distinct from authorization to export or disclose controlled information. Determine the classification and permitted handling route before sharing data."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Cybersecurity Maturity Model Certification (CMMC) addresses specified cybersecurity requirements for defense contracting. Applicable requirements depend on the solicitation, contract clauses, information handled and assessment scope. A quality certificate or ITAR registration does not establish CMMC status. Request current evidence when CMMC applies; do not infer certification from a supplier's marketing language."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "traceability-and-process-discipline",
+      "text": "Traceability and process discipline"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For "
+        },
+        {
+          "text": "thermoplastic injection molding",
+          "href": "/solutions/molding/thermoplastic-injection-molding"
+        },
+        {
+          "text": " and other molding processes, evidence may include resin or compound lot identity, manufacturing work orders, tool and cavity identification, inspection records and certificates of conformity. The required level of traceability should be defined by the purchase order and program. Where additional tests are required, establish specimen geometry, conditioning, acceptance limits and record-retention expectations."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A material formulation change, tool repair, production-site change or new source may require customer approval. Even if a replacement produces parts that appear identical, its effect on the approved configuration and performance must be assessed. For a long-life defense program, this discipline is especially important when materials become obsolete or tooling must be transferred."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "protect-technical-information-from-the-first-inquiry",
+      "text": "Protect technical information from the first inquiry"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Before transmitting drawings or specifications, determine whether they contain export-controlled information, federal contract information or controlled unclassified information. Ask the supplier for an approved communication channel and verify that the proposed handling method meets applicable obligations. Do not submit controlled data through an ordinary contact form or unsecured email merely to request a price."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A useful initial inquiry can describe the manufacturing process, approximate volume, general material family and required qualifications without disclosing controlled technical details. The detailed engineering review can follow through the approved channel."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "qualifying-a-manufacturing-partner",
+      "text": "Qualifying a manufacturing partner"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A good qualification process connects "
+        },
+        {
+          "text": "quality and compliance",
+          "href": "/about/quality"
+        },
+        {
+          "text": " evidence with the actual manufacturing plan. Evaluate the supplier's "
+        },
+        {
+          "text": "molding solutions",
+          "href": "/solutions/molding"
+        },
+        {
+          "text": ", tool maintenance, material controls and inspection capability, alongside current contract-specific certifications and registrations. Ask how the supplier will manage obsolescence and changes throughout the life of the program. Confirm the records required at first article and at recurring deliveries before approving production."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Requirement",
+        "What it addresses",
+        "Evidence to review"
+      ],
+      "rows": [
+        [
+          "AS9100",
+          "Quality management system",
+          "Current certificate and scope"
+        ],
+        [
+          "ITAR",
+          "Export-controlled articles and data",
+          "Registration and applicable permissions/controls"
+        ],
+        [
+          "CMMC",
+          "Contract-specific cybersecurity",
+          "Current required status and relevant scope"
+        ],
+        [
+          "Part conformity",
+          "Approved component configuration",
+          "Inspection, lot and change-control records"
+        ]
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is there a universal DoD-certified molder designation?",
+      "a": [
+        {
+          "text": "No. Verify the specific contract, quality, export, cybersecurity and part-approval requirements."
+        }
+      ]
+    },
+    {
+      "q": "Does ITAR registration prove CMMC compliance?",
+      "a": [
+        {
+          "text": "No. These are distinct regulatory and contractual obligations."
+        }
+      ]
+    },
+    {
+      "q": "Can I send a controlled drawing through the RFQ form?",
+      "a": [
+        {
+          "text": "Do not send controlled information until the supplier confirms an approved communication channel."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "Contact SYNC to discuss your program at a non-controlled level and request current qualification documentation. We can then establish the appropriate communication and review process for your application."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Explore defense manufacturing",
+        "href": "/markets/defense"
+      },
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/molding/thermoplastic-injection-molding",
+    "/solutions/molding"
+  ]
+}

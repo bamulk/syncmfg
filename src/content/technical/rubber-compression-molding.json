@@ -1,0 +1,261 @@
+{
+  "id": "LEG-025",
+  "slug": "rubber-compression-molding",
+  "title": "Rubber Compression Molding: Design, Tooling and Production Economics",
+  "category": "processes",
+  "seoTitle": "Rubber Compression Molding Guide | SYNC Manufacturing",
+  "metaDescription": "Understand rubber compression molding, material charge, cure, flash control and tooling choices for custom industrial elastomer components.",
+  "keywords": [
+    "rubber compression molding",
+    "compression molded rubber parts",
+    "rubber molding tooling",
+    "rubber flash control"
+  ],
+  "legacy": {
+    "title": "Compression Molding from REDCO — REDCO",
+    "url": "https://www.redco1.com/resources/news/compression-molding"
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/rubber-compression-molding.jpg",
+    "alt": "Assorted molded components including perimeter seals, rings, a diaphragm and molded hardware.",
+    "width": 2000,
+    "height": 1500,
+    "caption": "Representative molded component geometries. Specific molding process and publication permissions require confirmation."
+  },
+  "summary": "A large gasket, a thick bumper and a precision diaphragm may all be candidates for rubber compression molding. What they share is not necessarily size or shape. They need a molded elastomer to reproduce a defined geometry, meet a material specification and perform consistently in service.",
+  "readingMinutes": 4,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A large gasket, a thick bumper and a precision diaphragm may all be candidates for rubber compression molding. What they share is not necessarily size or shape. They need a molded elastomer to reproduce a defined geometry, meet a material specification and perform consistently in service."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Compression molding remains an important manufacturing process because it can combine practical tooling with excellent material utilization on suitable designs. Its simplicity is an advantage, but it does not eliminate the need for disciplined process engineering."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "what-is-rubber-compression-molding",
+      "text": "What is rubber compression molding?"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "In "
+        },
+        {
+          "text": "compression molding",
+          "href": "/solutions/molding/compression-molding"
+        },
+        {
+          "text": ", a prepared charge of uncured rubber is placed directly in a heated mold cavity. As the press closes, the compound flows into the cavity and excess material moves toward the parting line or designed overflow regions. The part cures under controlled heat and pressure before removal, trimming and inspection."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The charge must contain enough material for complete fill, but excess increases waste and finishing effort. Compound preparation, placement and charge consistency are therefore critical. The process does not rely on a separate transfer pot or an injection unit to deliver material to the cavity."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "why-the-process-remains-competitive",
+      "text": "Why the process remains competitive"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Compression can be a sound choice for larger parts, thick sections, relatively accessible cavities and applications where a direct charge avoids a large runner system. It is used at both lower and higher volumes when the tool and handling sequence are appropriate. Multiple cavities, optimized preforms and organized loading can improve throughput, but the time required to cure the thickest section may still dominate the cycle."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The tooling is often simpler than an equivalent transfer or injection tool, although cavity complexity, size, heating uniformity and insert arrangements can change that comparison. An engineering review should consider tooling investment and total unit cost over the expected program life, not merely the initial quotation."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "material-selection-and-cure-control",
+      "text": "Material selection and cure control"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Rubber does not merely solidify as it cools; conventional thermoset elastomers develop their final network through curing. Compound viscosity, cure chemistry and part thickness influence the pressure and time needed to fill and cure the part. A formulation that performs well in one geometry may require a different process window in another."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Discuss operating temperature, media, deflection, compression set and environmental exposure with the supplier. "
+        },
+        {
+          "text": "Rubber compounding",
+          "href": "/solutions/compounding-and-bonding/rubber-compounding"
+        },
+        {
+          "text": " can help tailor properties, subject to the required specification. Post-cure may be specified for some materials and applications, but it is not a universal step. The approved formulation and process determine whether it is needed."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "design-around-flash-venting-and-tolerances",
+      "text": "Design around flash, venting and tolerances"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Parting-line location is important because even a well-designed mold may leave a small amount of flash. Define which sealing faces, grooves, ports and assembly interfaces require tighter flash limits. Trimming methods should be selected with the geometry and allowable surface damage in mind. Venting must allow displaced air to escape without creating unacceptable flash."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Rubber dimensions can change with compound shrinkage, temperature and measurement conditions. Specify critical features and a repeatable inspection method rather than applying unnecessarily tight tolerances everywhere. Flexible parts can deform under a measuring instrument; fixtures and agreed inspection conditions may be more meaningful than a nominal tolerance alone."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "when-another-process-may-be-better",
+      "text": "When another process may be better"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "If the cavity is difficult to load directly, "
+        },
+        {
+          "text": "transfer molding",
+          "href": "/solutions/molding/transfer-molding"
+        },
+        {
+          "text": " may provide a more controlled filling route. If demand supports greater automation and the geometry and compound are compatible, rubber injection molding may provide a better cost per part. Where "
+        },
+        {
+          "text": "rubber-to-metal bonding",
+          "href": "/solutions/compounding-and-bonding/rubber-to-metal-bonding"
+        },
+        {
+          "text": " is involved, the choice must also account for insert placement, adhesion and clean metal surfaces."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Imagine a large flat industrial seal with multiple bolt openings. A direct charge can be attractive because it avoids a large distribution system, but the design still requires balanced flow around the openings and control of cure across the full cavity. A trial should verify sealing faces, dimensions, flash and material properties before volume release."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Review item",
+        "Why it matters",
+        "Qualification focus"
+      ],
+      "rows": [
+        [
+          "Charge weight and shape",
+          "Fill and material yield",
+          "Consistent preform and complete fill"
+        ],
+        [
+          "Thickness variation",
+          "Cure uniformity",
+          "Properties and dimensional stability"
+        ],
+        [
+          "Parting line",
+          "Flash on functional surfaces",
+          "Defined trim and acceptance limits"
+        ],
+        [
+          "Press and mold size",
+          "Pressure and temperature distribution",
+          "Trial and cavity-specific results"
+        ]
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is compression molding suitable for high volumes?",
+      "a": [
+        {
+          "text": "Yes, when cavity count, handling, cure time and economics support the demand."
+        }
+      ]
+    },
+    {
+      "q": "Is compression molding always cheaper than transfer molding?",
+      "a": [
+        {
+          "text": "No. Lower tool complexity may be offset by loading, cure, labor or finishing costs."
+        }
+      ]
+    },
+    {
+      "q": "Can silicone be compression molded?",
+      "a": [
+        {
+          "text": "Yes. Suitable silicone compounds can be compression molded using a qualified tool and process."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "Provide your component drawings, material specification, critical dimensions, flash requirements and forecast. SYNC can review the compression molding route and compare alternatives for your program."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Explore compression molding",
+        "href": "/solutions/molding/compression-molding"
+      },
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/molding/compression-molding",
+    "/solutions/compounding-and-bonding/rubber-compounding",
+    "/solutions/molding/transfer-molding",
+    "/solutions/compounding-and-bonding/rubber-to-metal-bonding"
+  ]
+}
