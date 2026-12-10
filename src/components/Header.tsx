@@ -85,7 +85,7 @@ export default function Header() {
                   <li key={item.href} className="group relative">
                     <Link
                       href={item.href}
-                      className={`flex items-center gap-1 whitespace-nowrap px-1.5 py-6 text-[14px] font-semibold transition-colors xl:px-4 xl:text-[15px] ${
+                      className={`flex items-center gap-1 whitespace-nowrap px-1.5 py-6 text-[14px] font-semibold transition-colors xl:px-3 min-[1440px]:px-4 xl:text-[15px] ${
                         isActive(item.href)
                           ? "text-blue"
                           : "text-navy hover:text-blue"
