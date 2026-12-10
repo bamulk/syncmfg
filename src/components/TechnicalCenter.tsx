@@ -10,6 +10,7 @@ import {
   type TechBlock,
 } from "@/lib/technical";
 import { ArrowIcon } from "./Icons";
+import ShowMoreList from "./ShowMoreList";
 import { Card } from "./ui";
 
 /**
@@ -199,15 +200,25 @@ export function ArticleCard({ article }: { article: TechArticle }) {
   );
 }
 
-export function ArticleGrid({ items }: { items: TechArticle[] }) {
+/** `initial`: show that many cards, with a "Show all" button for the rest. */
+export function ArticleGrid({
+  items,
+  initial,
+}: {
+  items: TechArticle[];
+  initial?: number;
+}) {
+  const className = "grid gap-5 sm:grid-cols-2 lg:grid-cols-3";
+  const cards = items.map((a) => (
+    <li key={a.slug}>
+      <ArticleCard article={a} />
+    </li>
+  ));
+  if (initial === undefined) return <ul className={className}>{cards}</ul>;
   return (
-    <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-      {items.map((a) => (
-        <li key={a.slug}>
-          <ArticleCard article={a} />
-        </li>
-      ))}
-    </ul>
+    <ShowMoreList initial={initial} noun="articles" className={className}>
+      {cards}
+    </ShowMoreList>
   );
 }
 

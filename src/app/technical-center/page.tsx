@@ -50,7 +50,7 @@ export default function TechnicalCenterPage() {
         <Container>
           <SectionHeading eyebrow="Latest guides" title="All technical articles" />
           <div className="mt-10">
-            <ArticleGrid items={articles} />
+            <ArticleGrid items={articles} initial={6} />
           </div>
         </Container>
       </section>
