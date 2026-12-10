@@ -58,7 +58,10 @@ export default function Header() {
         </div>
 
         <Container>
-          <div className="flex h-[72px] items-center justify-between gap-6">
+          {/* Seven menu items: from lg to xl the logo, gaps and links are
+              trimmed so the row fits on one line at 1024px, even with a
+              classic scrollbar. xl keeps the full sizes. */}
+          <div className="flex h-[72px] items-center justify-between gap-6 lg:gap-4 xl:gap-6">
             <Link
               href="/"
               className="flex shrink-0 items-center"
@@ -71,7 +74,7 @@ export default function Header() {
                 height={675}
                 priority
                 unoptimized
-                className="h-9 w-auto sm:h-10"
+                className="h-9 w-auto sm:h-10 lg:h-9 xl:h-10"
               />
             </Link>
 
@@ -82,7 +85,7 @@ export default function Header() {
                   <li key={item.href} className="group relative">
                     <Link
                       href={item.href}
-                      className={`flex items-center gap-1 px-4 py-6 text-[15px] font-semibold transition-colors ${
+                      className={`flex items-center gap-1 whitespace-nowrap px-1.5 py-6 text-[14px] font-semibold transition-colors xl:px-4 xl:text-[15px] ${
                         isActive(item.href)
                           ? "text-blue"
                           : "text-navy hover:text-blue"
@@ -122,7 +125,7 @@ export default function Header() {
             <div className="hidden shrink-0 lg:block">
               <Link
                 href="/contact#quote"
-                className="inline-flex items-center rounded-md bg-blue px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#0060bb]"
+                className="inline-flex items-center rounded-md bg-blue px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#0060bb] xl:px-5"
               >
                 Request a Quote
               </Link>

@@ -1,0 +1,230 @@
+{
+  "id": "LEG-015",
+  "slug": "reshoring-plastic-tooling-transfer-guide",
+  "title": "Reshoring Plastic Injection Molding: A Practical Guide to Transferring Tooling",
+  "category": "tooling",
+  "seoTitle": "Reshoring Plastic Tooling: Mold Transfer Guide | SYNC",
+  "metaDescription": "Learn how to evaluate and transfer injection molds to domestic production, manage qualification risks and plan for a reliable manufacturing transition.",
+  "keywords": [
+    "reshoring plastic tooling",
+    "injection mold transfer",
+    "domestic injection molding",
+    "tooling qualification",
+    "reverse engineering"
+  ],
+  "legacy": {
+    "title": "Reshoring Plastic Tooling – Get It Back to the USA — Southwest Plastics",
+    "url": "https://www.southwestplastics.com/articles/reshoring-plastic-tooling-get-it-back-to-the-usa"
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/heroes/solutions-molding.jpg",
+    "alt": "Open multi-cavity mold seated on the platen of a molding press",
+    "width": 1536,
+    "height": 1024
+  },
+  "summary": "A company decides to bring a molded component back to domestic production. The existing mold is available, the parts are already in the market and the annual demand is understood. On paper, the transition looks simple. In practice, the biggest risk may be what the company does not know about its own tool.",
+  "readingMinutes": 4,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A company decides to bring a molded component back to domestic production. The existing mold is available, the parts are already in the market and the annual demand is understood. On paper, the transition looks simple. In practice, the biggest risk may be what the company does not know about its own tool."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Reshoring plastic injection molding is the relocation of production to a domestic manufacturing source. It can involve transferring an existing mold, modifying it for a different facility or building replacement tooling. Success depends on the condition of the assets, access to technical information, equipment compatibility and a disciplined qualification plan."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "why-companies-consider-reshoring",
+      "text": "Why companies consider reshoring"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A shorter supply chain can improve responsiveness, make engineering changes easier to coordinate and reduce inventory in transit. Domestic production can also support certain customer sourcing requirements. None of these benefits is automatic: a qualified supplier, documented quality controls and realistic capacity planning matter more than geography alone."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The commercial evaluation should compare total landed cost rather than just piece price. Include freight, duties where applicable, packaging, inventory carrying costs, expediting, quality losses, tooling repair and the cost of interruptions. A domestic supplier may or may not offer the lowest unit price; the relevant question is whether the overall program meets cost, continuity and performance objectives."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "step-1-establish-what-is-actually-being-transferred",
+      "text": "Step 1: establish what is actually being transferred"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Confirm ownership of the mold, inserts, hot-runner components and spare parts. Review contracts, export or transfer restrictions, intellectual property rights and the authority to release technical files. Where controlled technical data is involved, coordinate access and transfer with the appropriate compliance personnel."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Collect the current part revision, CAD, drawings, material grade, approved samples, dimensional reports and historical quality records. Request the mold drawings, cavity layout, maintenance history, cycle count, water diagrams and previous processing records. Verify that documents match the tool and the component currently being shipped."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "step-2-evaluate-tool-condition-and-press-compatibility",
+      "text": "Step 2: evaluate tool condition and press compatibility"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A usable mold is not necessarily compatible with the receiving press. Check mold dimensions, weight, platen and tie-bar clearances, opening stroke, daylight, ejector interface, locating ring, nozzle interface, clamp requirements, shot capacity and available utilities. Hot-runner controllers, hydraulic cores and water connections may require adapters or changes."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Inspect parting surfaces, cavity and core wear, shutoffs, slides, lifters, cooling circuits, ejector components and any evidence of previous repairs. Where possible, obtain a running sample and baseline process data before shipment. Agree on the required repairs, responsibilities and cost exposure before moving the tool."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "step-3-resolve-missing-documentation",
+      "text": "Step 3: resolve missing documentation"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Legacy programs sometimes have a working part but incomplete drawings. A physical sample can provide a useful starting point for dimensional measurement or 3D scanning. However, a scan captures the existing shape, not automatically the intended nominal geometry, tolerances or material specification. A worn sample may contain deviations that should not be copied."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Combine measurement with functional interfaces, assembly requirements and material evaluation to establish a manufacturable model. Agree on drawings, critical characteristics and acceptance criteria with the customer before replacement tooling is released."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "step-4-qualify-the-new-manufacturing-process",
+      "text": "Step 4: qualify the new manufacturing process"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Set an agreed acceptance plan before the first trial. Develop a suitable process window at the receiving facility rather than assuming settings from another press will transfer unchanged. Inspect samples from every relevant cavity, verify functional interfaces and perform required material, dimensional or performance tests. First article inspection, PPAP or other validation may apply depending on the customer and program."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Transfer decision",
+        "When it may make sense",
+        "Principal risk"
+      ],
+      "rows": [
+        [
+          "Move existing tool",
+          "Condition and compatibility are favorable",
+          "Hidden wear or missing process knowledge"
+        ],
+        [
+          "Modify existing tool",
+          "Core assets remain viable",
+          "Repair cost and qualification scope"
+        ],
+        [
+          "Build replacement tool",
+          "Tool life or documentation is inadequate",
+          "Lead time and capital investment"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "step-5-protect-continuity-of-supply",
+      "text": "Step 5: protect continuity of supply"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Build the transition plan around the customer's actual consumption and the time required for inspection, corrective work, trials and approval. Establish an inventory buffer based on risk, maintain the existing supply path if feasible until the receiving process is approved, and define the conditions for releasing production orders. Do not assume the first molded samples will be immediately acceptable."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can any overseas mold be moved to a U.S. facility?",
+      "a": [
+        {
+          "text": "No. Equipment compatibility, ownership, condition and the part specification must be evaluated first."
+        }
+      ]
+    },
+    {
+      "q": "Can parts be reproduced without original drawings?",
+      "a": [
+        {
+          "text": "Potentially. Scanning and reverse engineering can help establish geometry, but material requirements, critical dimensions, rights and validation still need to be resolved."
+        }
+      ]
+    },
+    {
+      "q": "Is reshoring always less expensive?",
+      "a": [
+        {
+          "text": "No. Compare landed cost, quality, inventory, tooling and disruption risk over the expected program life."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Plan your tooling transfer with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "Whether you have existing molds or only legacy parts, SYNC can evaluate the available assets, material requirements and production objectives. Share your tool information, current part requirements, annual demand and desired transition schedule to begin a manufacturing review."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Explore thermoplastic injection molding",
+        "href": "/solutions/molding/thermoplastic-injection-molding"
+      },
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/molding/thermoplastic-injection-molding"
+  ]
+}

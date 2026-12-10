@@ -22,6 +22,7 @@ src/
     solutions/                  index + [slug] (4 families) + [slug]/[capability]
                                 (one page per capability that has a client document)
     about/                      overview, langdale, history, quality, press/[slug]
+    technical-center/           hub + [slug] (the 5 category pages and the articles)
     locations/  careers/  contact/  privacy/
     api/contact/route.ts        RFQ handler
     sitemap.ts  robots.ts  not-found.tsx
@@ -31,14 +32,19 @@ src/
     Icons.tsx                   inline SVG set
     QuoteForm.tsx               RFQ form (client); reads ?process= / ?market=
     LandingPage.tsx             renders a client landing page document
+    TechnicalCenter.tsx         article body, article and topic cards
   content/landing/*.json        generated from the client's Word documents
+  content/technical/            generated from the client's article packages
   lib/
     site.ts                     company facts, nav, locations, timeline
     markets.ts  solutions.ts  press.ts
     landing.ts  capabilities.ts landing page content + capability page helpers
+    technical.ts                Technical Center articles + helpers
+    technical-categories.ts     its 5 categories (also used by the menu)
 scripts/
   deploy.py                     production deploy (see Deploying)
   import-landing-pages.py       Word documents → src/content/landing
+  import-tech-articles.py       article packages → src/content/technical
 ```
 
 **All copy lives in `src/lib/`.** Pages read from those files, so updating a
@@ -63,6 +69,43 @@ the document decide the structure (title, sections, sub-sections), bold lines
 become card titles and buttons. To change a page, edit the document and re-run
 the script; don't edit the JSON by hand. A capability gets its page by setting
 `page:` in `solutions.ts`; a market by setting `page:` in `markets.ts`.
+
+### Technical Center (Word article packages)
+
+`/technical-center` publishes the client's technical articles. Each one
+arrives as a Word "package" whose file name contains its article ID
+(`LEG-006…docx`), and is converted, word for word, by:
+
+```
+python3 -I scripts/import-tech-articles.py "<folder with the LEG-*.docx files>"
+```
+
+- **Only part "A / WEBSITE ARTICLE" is published:** the title (H1), the
+  byline's category, the intro, the Heading2 sections with their paragraphs,
+  lists and tables (first row = header), "Frequently asked questions" (bold
+  question + answer in one paragraph) and the closing section with its link
+  row ("Explore …  |  Request a quote"; "Request a quote" goes to the RFQ
+  form). Links to syncmfg.com become site paths; other links open in a new tab.
+- **Part "B / PUBLICATION BRIEF" supplies the metadata:** the article URL (its
+  last segment is the slug), the SEO title (used as the whole page title), the
+  meta description, the search terms (keywords) and the legacy URL. The legacy
+  URL is kept in the JSON for a future redirect map; no redirects are set up.
+- **Parts C and D (social copy) are ignored.** The script fails if any text
+  from B, C or D would reach the page.
+- **`ARTICLES` at the top of the script** gives each article ID its
+  `published` date and header photo (an existing site photo plus alt text,
+  since the packages have none). The dates are placeholders until the client
+  confirms go-live dates.
+- The script refuses to write anything if a paragraph of part A would be lost
+  or changed, a category isn't one of the five, a slug clashes with a category
+  or another article, or an internal link points to a page that doesn't exist.
+
+Output is `src/content/technical/<slug>.json` plus the generated import list
+`src/content/technical/index.ts`, read by `src/lib/technical.ts`. Both are
+generated: don't edit them by hand, change the document and re-run. To add an
+article, put its package in the folder, add an `ARTICLES` entry and re-run;
+its page, topic listing, hub card and sitemap row follow. The five categories
+live in `src/lib/technical-categories.ts` (and the script's `CATEGORIES`).
 
 ## Brand tokens
 

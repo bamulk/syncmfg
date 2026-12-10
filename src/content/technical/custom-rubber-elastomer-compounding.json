@@ -1,0 +1,227 @@
+{
+  "id": "LEG-023",
+  "slug": "custom-rubber-elastomer-compounding",
+  "title": "Custom Rubber Compounding: Engineering Elastomers for Real-World Performance",
+  "category": "materials",
+  "seoTitle": "Custom Rubber Compounding: Engineering Guide | SYNC",
+  "metaDescription": "Learn how elastomer compounds are formulated, mixed, cured and qualified for specific mechanical, thermal, chemical and manufacturing requirements.",
+  "keywords": [
+    "custom rubber compounding",
+    "elastomer formulation",
+    "rubber mixing",
+    "cure systems",
+    "compound qualification"
+  ],
+  "legacy": {
+    "title": "Custom Rubber & Elastomer Compounding — REDCO",
+    "url": "https://www.redco1.com/resources/custom-rubber-elastomer-compounding"
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/landing/rubber-compounding/hero.jpg",
+    "alt": "SYNC operator milling a sheet of rubber compound on a two-roll mill",
+    "width": 1432,
+    "height": 1078
+  },
+  "summary": "A standard rubber compound may meet the hardness on a drawing and still fall short in service. A seal can swell in an unexpected fluid, a roller can wear prematurely or a bonded component can lose adhesion under repeated loading. Often the solution is not simply a different polymer. It is a formulation engineered around the application and the manufacturing process.",
+  "readingMinutes": 4,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A standard rubber compound may meet the hardness on a drawing and still fall short in service. A seal can swell in an unexpected fluid, a roller can wear prematurely or a bonded component can lose adhesion under repeated loading. Often the solution is not simply a different polymer. It is a formulation engineered around the application and the manufacturing process."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Custom rubber compounding is the selection and controlled blending of elastomers, fillers, processing aids, cure systems and other ingredients to achieve targeted properties in a finished rubber component. The compound must satisfy service requirements while remaining practical to mix, mold, cure and inspect consistently."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "start-with-the-application-rather-than-the-formula",
+      "text": "Start with the application rather than the formula"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A compound development project should begin with the customer's actual operating conditions. Define continuous and peak temperature, chemicals and their concentrations, static and dynamic loads, compression, abrasion, exposure to ozone or UV, electrical performance and expected service life. For a bonded part, identify the substrate, surface condition and loading at the interface."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Separate required properties from preferences. An existing specification may contain limits that must be maintained, even if a new formulation improves another characteristic. If the reason for a change is a field failure, provide failed samples, operating history and the original material information where available."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "how-formulation-ingredients-influence-performance",
+      "text": "How formulation ingredients influence performance"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Ingredient family",
+        "Primary role",
+        "Typical tradeoff to evaluate"
+      ],
+      "rows": [
+        [
+          "Base elastomer",
+          "Fundamental chemical and mechanical behavior",
+          "Temperature and fluid compatibility"
+        ],
+        [
+          "Reinforcing fillers",
+          "Strength, stiffness and wear behavior",
+          "Viscosity, elongation and heat buildup"
+        ],
+        [
+          "Processing aids or plasticizers",
+          "Flow, flexibility and processability",
+          "Extraction, migration or aging"
+        ],
+        [
+          "Cure system",
+          "Crosslink formation and cured properties",
+          "Scorch safety, cure rate and set"
+        ],
+        [
+          "Protective additives",
+          "Resistance to aging or environmental attack",
+          "Compatibility and regulatory constraints"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Formulators commonly express ingredient quantities in parts per hundred rubber (phr), using 100 parts by weight of total base elastomer as the reference. Even a change in filler loading or cure system can alter multiple properties at once. Increasing stiffness, for example, may reduce flexibility or change compression set. The best formulation is a balance of requirements rather than a maximum value for every property."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "match-the-compound-to-the-manufacturing-process",
+      "text": "Match the compound to the manufacturing process"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A laboratory compound that meets a physical property target is not automatically a successful production material. It must fill the intended mold, retain adequate processing time before premature cure, develop the required cure state and release consistently. The compound must also be compatible with any inserts, adhesives and post-cure requirements."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Mixing controls influence dispersion and consistency. Depending on the formulation and equipment, ingredients may be incorporated in stages to manage temperature and avoid premature crosslinking. Batch identification, raw-material control and recorded mixing conditions help preserve repeatability. Uncured viscosity and cure characteristics can be useful production checks when required."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "validate-properties-under-the-right-conditions",
+      "text": "Validate properties under the right conditions"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Begin with the specification and agreed acceptance methods. Common tests include durometer hardness (ASTM D2240), tensile properties (ASTM D412), compression set (ASTM D395) and changes after liquid exposure (ASTM D471). Use the customer-required edition, specimen geometry and conditions. Additional tests may address abrasion, tear, aging, adhesion or dynamic response."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Test coupons allow comparison of formulations; finished-part evaluation establishes whether the material and process meet functional requirements. For example, a compound intended for a fluid-control seal may require immersion testing followed by a functional leak test at representative pressure and temperature. A roller compound may require evaluation of wear, traction, deformation and bond strength."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "manage-material-substitutions-and-compliance",
+      "text": "Manage material substitutions and compliance"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Material availability and changing customer requirements can drive reformulation. Substituting a polymer or additive can change cure behavior, tooling dimensions or field performance. Define what must be requalified before making the change. Where RoHS, REACH, food-contact or other requirements apply, review the exact scope and documented ingredient information for the intended use. A generic polymer designation is not proof of conformity."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For applications seeking PFAS-free alternatives to fluorinated materials, establish a precise definition of the restriction and a baseline for performance. Candidate replacements may require compromises in fluid resistance or temperature capability; validation must be application-specific."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is custom compounding always necessary?",
+      "a": [
+        {
+          "text": "No. An established formulation may already meet the requirements and offer faster qualification. Custom development makes sense when performance, availability or manufacturing constraints justify it."
+        }
+      ]
+    },
+    {
+      "q": "Can a compound be matched to an existing rubber sample?",
+      "a": [
+        {
+          "text": "Analysis and testing can help characterize the sample. A functional equivalent must still be validated against service requirements and any specified composition."
+        }
+      ]
+    },
+    {
+      "q": "How do you maintain consistency?",
+      "a": [
+        {
+          "text": "Control formulation revisions, ingredients, mixing conditions, batch traceability and agreed acceptance tests. Establish notification and approval requirements for material changes."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Develop an elastomer solution with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "SYNC's rubber compounding and molding capabilities support application-specific material evaluation. Share your drawings, current compound specification, service environment and production requirements so we can discuss established formulations, development options and qualification needs."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Explore rubber compounding",
+        "href": "/solutions/compounding-and-bonding/rubber-compounding"
+      },
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/compounding-and-bonding/rubber-compounding"
+  ]
+}

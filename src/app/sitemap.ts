@@ -3,6 +3,7 @@ import { markets } from "@/lib/markets";
 import { solutions } from "@/lib/solutions";
 import { capabilityPages } from "@/lib/capabilities";
 import { pressReleases } from "@/lib/press";
+import { articles, articlesIn, CATEGORIES } from "@/lib/technical";
 import { site } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -16,6 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/about/history", priority: 0.6 },
     { path: "/about/quality", priority: 0.7 },
     { path: "/about/press", priority: 0.5 },
+    { path: "/technical-center", priority: 0.7 },
     { path: "/careers", priority: 0.7 },
     { path: "/contact", priority: 0.8 },
     { path: "/privacy", priority: 0.2 },
@@ -47,6 +49,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date(p.date),
       changeFrequency: "yearly" as const,
       priority: 0.4,
+    })),
+    // Topics with no articles yet are noindex placeholders: left out.
+    ...CATEGORIES.filter((c) => articlesIn(c.slug).length > 0).map((c) => ({
+      url: `${site.url}${c.path}`,
+      changeFrequency: "monthly" as const,
+      priority: 0.6,
+    })),
+    ...articles.map((a) => ({
+      url: `${site.url}/technical-center/${a.slug}`,
+      lastModified: new Date(a.published),
+      changeFrequency: "yearly" as const,
+      priority: 0.6,
     })),
   ];
 }

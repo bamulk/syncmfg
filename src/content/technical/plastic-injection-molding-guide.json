@@ -1,0 +1,241 @@
+{
+  "id": "LEG-016",
+  "slug": "plastic-injection-molding-guide",
+  "title": "Plastic Injection Molding Guide: From Part Design and Material Selection to Production",
+  "category": "processes",
+  "seoTitle": "Plastic Injection Molding Guide: Design to Production | SYNC",
+  "metaDescription": "Understand the thermoplastic injection molding process, resin selection, tooling, cycle times, quality validation and production economics.",
+  "keywords": [
+    "plastic injection molding guide",
+    "thermoplastic injection molding process",
+    "engineering plastics",
+    "mold design",
+    "cycle time",
+    "DFM"
+  ],
+  "legacy": {
+    "title": "Plastic Injection Molding Guide - From Design to Materials — Southwest Plastics",
+    "url": "https://www.southwestplastics.com/articles/plastic-injection-molding-guide-from-design-to-materials"
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/heroes/capabilities-thermoplastic-injection-molding.jpg",
+    "alt": "Injection molding machine with the mold open and white and blue molded plastic parts on the runner",
+    "width": 1536,
+    "height": 1024
+  },
+  "summary": "The most important decisions in an injection molding program often happen before a mold is built. A resin chosen for stiffness can change dimensional behavior. A wall added for strength can increase cycle time. A tolerance that appears harmless on a drawing can require more complex tooling or additional inspection.",
+  "readingMinutes": 4,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The most important decisions in an injection molding program often happen before a mold is built. A resin chosen for stiffness can change dimensional behavior. A wall added for strength can increase cycle time. A tolerance that appears harmless on a drawing can require more complex tooling or additional inspection."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Plastic injection molding is a process in which molten polymer is introduced into a mold cavity, cooled into a solid component and ejected. This guide focuses on thermoplastics, which generally soften again when reheated. Thermoset molding uses a different mechanism: a chemical cure produces an irreversible crosslinked structure."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "how-thermoplastic-injection-molding-works",
+      "text": "How thermoplastic injection molding works"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A molding machine feeds resin into a heated barrel, where a rotating screw conveys, melts and mixes it. Moisture-sensitive grades require appropriate drying and material handling. Once the shot is prepared, the machine injects the melt into a closed mold. Packing and holding pressure compensate for shrinkage while the gate remains open. The part cools sufficiently for ejection, and the mold opens for removal. The cycle repeats."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Every stage affects quality. An unstable melt temperature, inadequate drying, premature gate freeze or uneven mold cooling can produce defects that may not be apparent from the drawing alone. A robust process balances fill, packing, cooling and ejection within a validated operating window."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "select-material-for-service-and-processing",
+      "text": "Select material for service and processing"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Begin with the part's intended environment: operating temperature, sustained and impact loads, chemicals, electrical requirements, moisture, friction, UV exposure and any customer or regulatory specifications. Then consider resin flow, shrinkage, drying, tool wear and processing temperatures. Material grade and reinforcement are as important as polymer family."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Material family",
+        "Typical reasons to evaluate",
+        "Important consideration"
+      ],
+      "rows": [
+        [
+          "ABS",
+          "Housings and surface appearance",
+          "Temperature and chemical exposure"
+        ],
+        [
+          "Polypropylene (PP)",
+          "Low density and flexing applications",
+          "Creep and dimensional behavior"
+        ],
+        [
+          "Nylon (PA)",
+          "Strength and wear performance",
+          "Moisture absorption and dimensional change"
+        ],
+        [
+          "Acetal (POM)",
+          "Low friction and mechanical parts",
+          "Thermal processing stability"
+        ],
+        [
+          "Polycarbonate (PC)",
+          "Impact toughness",
+          "Chemical stress cracking in some environments"
+        ],
+        [
+          "PPS, PEI, PEEK",
+          "Demanding thermal or electrical service",
+          "Grade-specific properties and processing cost"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Glass or mineral fillers can change stiffness, shrinkage and thermal behavior. Reinforcement may also introduce directional properties or surface appearance changes. Use supplier data for the exact grade and verify the molded part under relevant service conditions."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "design-the-part-and-tool-together",
+      "text": "Design the part and tool together"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Uniform wall sections and gradual transitions help control differential cooling. Ribs and gussets can supply stiffness without introducing excessive mass. Draft allows the part to release cleanly. The parting line, ejection features and undercuts determine how complicated the mold must be."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The gate controls how the polymer enters the cavity and influences flow orientation, weld lines and appearance. Vents let displaced air escape. Cooling channels help control temperature distribution. Discuss these features during DFM and use simulation when justified by part complexity or program risk."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "tooling-strategy-and-cycle-economics",
+      "text": "Tooling strategy and cycle economics"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Tool construction depends on expected demand, resin abrasiveness, geometry, maintenance expectations and required tool life. A multi-cavity mold can increase output per cycle but costs more initially and requires balanced filling, consistent cooling and cavity-specific quality controls. A simpler tool may be appropriate for lower demand or an early development phase."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Cycle time includes filling, packing, cooling and mechanical movements. Cooling often represents a substantial share. Thick sections can disproportionately extend it, while insufficient cooling may cause deformation during ejection. The lowest theoretical cycle time is not the target; the target is the lowest sustainable cost per acceptable part."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For example, consider a molded housing with a thick base. A design change that cores out the base and adds ribs might reduce material consumption and cooling time while maintaining stiffness. The savings depend on validated strength, dimensional stability and production performance, not a CAD volume reduction alone."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "move-from-trial-to-production",
+      "text": "Move from trial to production"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Define critical characteristics, inspection methods and acceptance criteria before sampling. Check dimensional and functional performance under agreed conditioning and environmental conditions. For multi-cavity molds, evaluate cavity variation rather than relying on a single representative part. Record the approved grade, process settings and permitted changes. Customer-specific first article or production approval requirements should be resolved up front."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is injection molding economical for low-volume parts?",
+      "a": [
+        {
+          "text": "It can be. Compare tooling investment, part price, expected lifetime demand and alternatives such as machining or additive manufacturing."
+        }
+      ]
+    },
+    {
+      "q": "What information is required for a quote?",
+      "a": [
+        {
+          "text": "Provide CAD or drawings, material grade or performance requirements, annual and lifetime volumes, critical tolerances, finishing requirements and the intended use."
+        }
+      ]
+    },
+    {
+      "q": "Can high-temperature plastics be injection molded?",
+      "a": [
+        {
+          "text": "Yes, suitable grades of PPS, PEI, PEEK and other engineering polymers can be injection molded using appropriate equipment and processing controls. Confirm performance and manufacturing feasibility for the grade and part."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Develop your next component with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "SYNC provides thermoplastic and thermoset molding capabilities, engineering support and tooling resources. Bring your requirements to our team so we can evaluate the material, geometry, tool strategy and production approach together."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Explore thermoplastic injection molding",
+        "href": "/solutions/molding/thermoplastic-injection-molding"
+      },
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/molding/thermoplastic-injection-molding"
+  ]
+}

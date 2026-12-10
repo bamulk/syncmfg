@@ -1,0 +1,361 @@
+{
+  "id": "LEG-001",
+  "slug": "thermoset-injection-molding-guide",
+  "title": "Thermoset Injection Molding: Process, Materials and Design Considerations",
+  "category": "processes",
+  "seoTitle": "Thermoset Injection Molding: Process & Materials | SYNC",
+  "metaDescription": "Learn how thermoset injection molding works, compare materials and molding processes, and review design considerations for demanding OEM components.",
+  "keywords": [
+    "thermoset injection molding",
+    "thermoset plastic molding",
+    "phenolic injection molding",
+    "thermoset vs thermoplastic",
+    "BMC molding",
+    "thermoset mold design",
+    "injection vs compression vs transfer molding"
+  ],
+  "legacy": {
+    "title": "A Guide to Thermoset Plastic Injection Molding — Southwest Plastics, April 22, 2025.",
+    "url": "https://www.southwestplastics.com/articles/guide-to-thermoset-plastic-injection-molding"
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/landing/thermoset-molding/hero.jpg",
+    "alt": "Orange and green molded thermoset plastic components with ribbed walls on a steel surface",
+    "width": 1430,
+    "height": 806
+  },
+  "summary": "A plastic component may perform perfectly during assembly yet lose dimensional stability after months of exposure to heat, sustained load or electrical stress. The problem is not necessarily the geometry. It may be the material and the way it was molded.",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A plastic component may perform perfectly during assembly yet lose dimensional stability after months of exposure to heat, sustained load or electrical stress. The problem is not necessarily the geometry. It may be the material and the way it was molded."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Thermoset injection molding offers engineers another option when designing components for demanding service conditions. Its defining advantage is not that every thermoset is stronger or more heat-resistant than every thermoplastic. It is that curing creates a permanent polymer network, giving properly selected compounds a different combination of mechanical, thermal and electrical properties."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "what-is-thermoset-injection-molding",
+      "text": "What is thermoset injection molding?"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Thermoset injection molding is a manufacturing process in which an uncured, reactive polymer compound is injected into a heated mold and chemically cured into its final shape. During cure, the polymer forms a cross-linked network that cannot simply be melted and reshaped. This differs from conventional thermoplastic injection molding, where a molten resin solidifies primarily by cooling."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "how-does-the-process-work",
+      "text": "How does the process work?"
+    },
+    {
+      "type": "ol",
+      "items": [
+        [
+          {
+            "text": "Prepare the compound. ",
+            "bold": true
+          },
+          {
+            "text": "An injection-compatible formulation is selected for the application. Feedstock may be granular or a paste-like bulk molding compound (BMC), depending on the material and equipment."
+          }
+        ],
+        [
+          {
+            "text": "Meter and condition the material. ",
+            "bold": true
+          },
+          {
+            "text": "The injection unit controls temperature and residence time so the compound can flow without curing prematurely."
+          }
+        ],
+        [
+          {
+            "text": "Fill the heated mold. ",
+            "bold": true
+          },
+          {
+            "text": "The material is driven into the closed cavity. Gate design, pressure, injection speed and venting influence filling and the distribution of reinforcement."
+          }
+        ],
+        [
+          {
+            "text": "Cure under controlled conditions. ",
+            "bold": true
+          },
+          {
+            "text": "Heat drives the chemical reaction. Mold temperature and cure time must be sufficient to achieve the specified properties and allow safe removal."
+          }
+        ],
+        [
+          {
+            "text": "Eject, finish and inspect. ",
+            "bold": true
+          },
+          {
+            "text": "Depending on the part, deflashing, machining or post-curing may be required before dimensional and performance checks."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "why-choose-a-thermoset-plastic",
+      "text": "Why choose a thermoset plastic?"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The best reason is a measurable performance requirement. Selected formulations can provide high stiffness, resistance to creep under load, electrical insulation, chemical compatibility and useful properties at elevated temperatures. Reinforced compounds can also offer an attractive strength-to-weight ratio. These benefits must be confirmed against the actual grade, environment and design rather than inferred from the material family alone."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "common-thermoset-molding-materials",
+      "text": "Common thermoset molding materials"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Material selection begins with the finished component’s function, not a generic ranking of resin families. The following materials are useful starting points for engineering evaluation."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Material family",
+        "Why engineers consider it"
+      ],
+      "rows": [
+        [
+          "Phenolic",
+          "Heat resistance, stiffness and electrical insulation; often evaluated for electrical supports and heat-exposed parts."
+        ],
+        [
+          "Epoxy",
+          "Adhesion, electrical insulation and dimensional control in suitable formulations; useful for selected encapsulation applications."
+        ],
+        [
+          "Polyester BMC",
+          "Reinforced, moldable compounds with useful stiffness and dimensional stability; commonly evaluated for electrical or structural parts."
+        ],
+        [
+          "Diallyl phthalate (DAP)",
+          "Electrical insulation and dimensional stability in suitable molding grades."
+        ]
+      ],
+      "rowHeader": true
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Sheet molding compound (SMC) is a different feedstock form, most commonly associated with compression molding. It should not be treated as interchangeable with injection-grade BMC. Silicone is also a cross-linking material, but its elastomeric behavior and processing requirements differ from rigid thermoset plastics; liquid silicone rubber (LSR) injection molding is a separate process."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "thermoset-vs-thermoplastic-injection-molding",
+      "text": "Thermoset vs. thermoplastic injection molding"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Factor",
+        "Thermoset plastics",
+        "Thermoplastics"
+      ],
+      "rows": [
+        [
+          "How the part sets",
+          "Permanent chemical cure",
+          "Cooling of molten resin"
+        ],
+        [
+          "Reheating",
+          "Cannot remelt into the original processable state",
+          "Generally softens or remelts; degradation limits reuse"
+        ],
+        [
+          "Tool temperature",
+          "Heated to promote cure",
+          "Controlled to solidify resin"
+        ],
+        [
+          "Typical selection drivers",
+          "Creep, insulation, heat and stiffness",
+          "Impact, toughness, design flexibility and grade-specific performance"
+        ],
+        [
+          "Cycle drivers",
+          "Fill, cure and ejection",
+          "Fill, packing, cooling and ejection"
+        ]
+      ],
+      "rowHeader": true
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "High-performance thermoplastics such as PEEK, PPS and PEI can also meet demanding temperature and structural requirements. Conversely, some thermosets have limited impact toughness. Compare candidate grades against continuous and peak temperatures, mechanical loads, exposure to fluids, aging and qualification data. Do not select a material simply because it is categorized as a thermoset."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "when-is-injection-molding-the-right-process",
+      "text": "When is injection molding the right process?"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Injection molding can offer repeatability and automation for recurring production, particularly when the compound can fill the required features within its processing window. However, cure time, tool cost, material behavior and expected demand all affect the economics. A viable injection-molded design is not automatically the lowest-cost design."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "injection-compression-or-transfer-molding",
+      "text": "Injection, compression or transfer molding?"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The same performance requirement may be achievable through more than one molding process. Compare the complete manufacturing route before committing to a tool."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Process",
+        "Consider when…"
+      ],
+      "rows": [
+        [
+          "Injection molding",
+          "Recurring demand, intricate features and automation justify the tooling and process investment."
+        ],
+        [
+          "Compression molding",
+          "Direct loading into a cavity is practical; geometry, reinforcement or tooling economics favor the process."
+        ],
+        [
+          "Transfer molding",
+          "Controlled flow into a closed cavity or molded-in inserts are important; assess runner waste and cure behavior."
+        ]
+      ],
+      "rowHeader": true
+    },
+    {
+      "type": "h2",
+      "id": "design-considerations-that-affect-quality-and-cost",
+      "text": "Design considerations that affect quality and cost"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Review wall thickness transitions, generous radii, draft, parting lines and critical dimensions before the tool is built. Abrupt section changes can produce uneven cure, stress or distortion. Gate placement and venting affect fill quality; in reinforced materials, flow direction can influence strength and shrinkage. Molded-in metal inserts also require consideration of thermal expansion, retention, electrical isolation and residual stress."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For example, an electrical connector support exposed to heat and sustained fastener loads may benefit from a phenolic or reinforced polyester compound. But the material choice is only part of the solution: insert geometry, moisture conditioning, dielectric requirements and load retention must be evaluated. For an impact-loaded housing, a toughened thermoplastic may be the better starting point. These are illustrative engineering scenarios, not universal material recommendations."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "where-are-thermoset-molded-parts-used",
+      "text": "Where are thermoset molded parts used?"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Applications include electrical insulators and connector supports, heat-exposed industrial components and specialized parts for aerospace, defense, automotive, marine, construction and medical equipment. Suitability depends on the component’s specific functional and qualification requirements; material selection alone does not establish compliance."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can thermoset plastics be recycled?",
+      "a": [
+        {
+          "text": "They cannot be remelted like conventional thermoplastics. Grinding, filler recovery or other specialized recovery routes may be possible, depending on the material and available infrastructure."
+        }
+      ]
+    },
+    {
+      "q": "Is thermoset injection molding suitable for high-volume production?",
+      "a": [
+        {
+          "text": "Yes, for suitable parts and compounds. Compare cycle time, cavity count, tooling investment, scrap and expected production volumes."
+        }
+      ]
+    },
+    {
+      "q": "What information is needed to select a process?",
+      "a": [
+        {
+          "text": "Provide drawings or CAD, the material specification if available, operating loads and temperatures, fluid exposure, critical tolerances, annual volumes and qualification requirements."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "Whether you are developing a new component or transferring existing tooling, SYNC can help evaluate material selection, geometry and manufacturing options. Explore our "
+        },
+        {
+          "text": "thermoset molding capabilities",
+          "href": "/solutions/molding/thermoset-molding"
+        },
+        {
+          "text": " or "
+        },
+        {
+          "text": "submit an RFQ",
+          "href": "/contact"
+        },
+        {
+          "text": " to discuss your requirements."
+        }
+      ]
+    ],
+    "links": []
+  },
+  "relatedCapabilities": [
+    "/solutions/molding/thermoset-molding"
+  ]
+}

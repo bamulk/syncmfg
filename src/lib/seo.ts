@@ -35,7 +35,9 @@ type PageMeta = {
   path: string;
   /** Use the title exactly as given, without " | SYNC Manufacturing" */
   absolute?: boolean;
-  article?: { publishedTime: string };
+  article?: { publishedTime: string; modifiedTime?: string };
+  /** Link-preview image for this page; defaults to the site-wide og.jpg */
+  image?: { url: string; width: number; height: number; alt: string };
 };
 
 export function pageMetadata({
@@ -44,6 +46,7 @@ export function pageMetadata({
   path,
   absolute,
   article,
+  image = ogImage,
 }: PageMeta): Metadata {
   // Drop the brand suffix when it would push the title past what search
   // results display.
@@ -58,7 +61,7 @@ export function pageMetadata({
     title: fullTitle,
     description: desc,
     locale: "en_US",
-    images: [ogImage],
+    images: [image],
   };
 
   return {
@@ -66,13 +69,18 @@ export function pageMetadata({
     description: desc,
     alternates: { canonical: path },
     openGraph: article
-      ? { ...shared, type: "article", publishedTime: article.publishedTime }
+      ? {
+          ...shared,
+          type: "article",
+          publishedTime: article.publishedTime,
+          modifiedTime: article.modifiedTime,
+        }
       : { ...shared, type: "website" },
     twitter: {
       card: "summary_large_image",
       title: fullTitle,
       description: desc,
-      images: [ogImage.url],
+      images: [image.url],
     },
   };
 }
@@ -165,6 +173,14 @@ export function articleSchema(a: {
   summary: string;
   date: string;
   path: string;
+  /** Press releases are NewsArticle (the default); guides are Article */
+  type?: "NewsArticle" | "Article";
+  /** Image path on the site; defaults to og.jpg */
+  image?: string;
+  dateModified?: string;
+  /** Category name */
+  section?: string;
+  keywords?: string[];
 }) {
   const publisher = {
     "@type": "Organization",
@@ -174,11 +190,14 @@ export function articleSchema(a: {
   };
   return {
     "@context": "https://schema.org",
-    "@type": "NewsArticle",
+    "@type": a.type ?? "NewsArticle",
     headline: clip(a.title, 110),
     description: a.summary,
     datePublished: a.date,
-    image: [abs(ogImage.url)],
+    ...(a.dateModified && { dateModified: a.dateModified }),
+    image: [abs(a.image ?? ogImage.url)],
+    ...(a.section && { articleSection: a.section }),
+    ...(a.keywords?.length && { keywords: a.keywords.join(", ") }),
     mainEntityOfPage: abs(a.path),
     author: publisher,
     publisher,

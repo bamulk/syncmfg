@@ -11,6 +11,7 @@ const companyLinks = [
   { label: "Our History", href: "/about/history" },
   { label: "Quality & Compliance", href: "/about/quality" },
   { label: "Press Releases", href: "/about/press" },
+  { label: "Technical Center", href: "/technical-center" },
   { label: "Careers", href: "/careers" },
 ];
 

@@ -139,6 +139,28 @@ Choices made that the client may want to revisit:
 6. Cutting Solutions and Additional Capabilities have no documents yet and
    keep the short draft cards.
 
+## Technical Center — 6 articles imported 2026-12-10 (preview)
+
+Six of the client's article packages (LEG-001, -006, -015, -016, -022, -023)
+are live on the branch at `/technical-center`, word for word from part A of
+each package (README, "Technical Center"). Before launch:
+
+1. **Engineering sign-off is pending** for all six (each brief says so).
+2. **Dates:** all six show December 10, 2026 as a placeholder. Set the real
+   go-live dates in `ARTICLES` (scripts/import-tech-articles.py) and re-run.
+3. **Images are reused site photos** pending the client's own approved
+   photography (the briefs ask for specific shots). Several are AI-generated
+   (IMAGES.md): `contact`, `solutions-molding`,
+   `capabilities-thermoplastic-injection-molding`, and `about` on the hub.
+4. **Legacy redirects are not set up.** The old articles live on
+   southwestplastics.com and redco1.com, which are hosted elsewhere; each
+   article's JSON keeps its legacy URL so a redirect map can be generated.
+5. Applications & Industries and Quality & Technical Standards have no
+   articles yet: their pages say "Coming soon", are noindex and are left out
+   of the sitemap.
+6. DRAFT copy written for the build: the hub intro, the empty-topic text,
+   the sidebar and CTA band wording.
+
 ## Things invented that need a decision before launch
 
 These are placeholders that look real and will ship as fact if nobody checks

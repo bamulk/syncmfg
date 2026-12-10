@@ -6,6 +6,8 @@
  * replaced with the approved text from the corresponding Web Developer Brief.
  */
 
+import { CATEGORIES } from "./technical-categories";
+
 export const site = {
   name: "SYNC Manufacturing",
   shortName: "SYNC",
@@ -53,6 +55,15 @@ export const nav: NavItem[] = [
         href: "/solutions/compounding-and-bonding",
       },
       { label: "Additional Solutions", href: "/solutions/additional" },
+    ],
+  },
+  {
+    // Menu from the client's tracker ("Brett Website Brief")
+    label: "Technical Center",
+    href: "/technical-center",
+    children: [
+      ...CATEGORIES.map((c) => ({ label: c.name, href: c.path })),
+      { label: "View All Technical Articles", href: "/technical-center" },
     ],
   },
   {

@@ -1,0 +1,273 @@
+{
+  "id": "LEG-022",
+  "slug": "properties-of-rubber-elastomer-selection",
+  "title": "Properties of Rubber: An Engineering Guide to Elastomer Selection",
+  "category": "materials",
+  "seoTitle": "Properties of Rubber: Elastomer Selection Guide | SYNC",
+  "metaDescription": "Understand rubber hardness, tensile strength, compression set, resilience, abrasion and chemical resistance when selecting an elastomer for your application.",
+  "keywords": [
+    "properties of rubber",
+    "elastomer selection",
+    "compression set",
+    "rubber hardness",
+    "tensile strength",
+    "rubber chemical resistance"
+  ],
+  "legacy": {
+    "title": "Properties of Rubber — REDCO",
+    "url": "https://www.redco1.com/resources/properties"
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/landing/rubber-molding/hero.jpg",
+    "alt": "Molded rubber seals, gaskets, a diaphragm and bellows in black, orange, green and yellow",
+    "width": 1431,
+    "height": 806
+  },
+  "summary": "Two rubber components can have the same color and Shore A hardness yet behave very differently in service. One may retain sealing performance after months of compression, while another takes a permanent set. One may resist an oil, while another swells or softens in contact with it. Selecting rubber by appearance, hardness or polymer name alone can lead to costly failures.",
+  "readingMinutes": 4,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Two rubber components can have the same color and Shore A hardness yet behave very differently in service. One may retain sealing performance after months of compression, while another takes a permanent set. One may resist an oil, while another swells or softens in contact with it. Selecting rubber by appearance, hardness or polymer name alone can lead to costly failures."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The properties of rubber describe how an elastomer responds to mechanical loads, temperature, chemicals and its environment. These properties depend on the base polymer, formulation, cure and test conditions. Understanding them helps engineers translate a component's function into a useful material specification."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "mechanical-properties-what-the-numbers-mean",
+      "text": "Mechanical properties: what the numbers mean"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Property",
+        "What it measures",
+        "Why it matters"
+      ],
+      "rows": [
+        [
+          "Durometer hardness",
+          "Resistance to indentation",
+          "Contact, feel and deformation"
+        ],
+        [
+          "Tensile strength",
+          "Maximum tensile stress in a specified test",
+          "Resistance to tensile loading"
+        ],
+        [
+          "Elongation at break",
+          "Extension relative to original gauge length at rupture",
+          "Deformation capacity"
+        ],
+        [
+          "Tear strength",
+          "Resistance to propagation of a tear under a defined test",
+          "Edges, notches and assembly damage"
+        ],
+        [
+          "Resilience",
+          "Energy returned after deformation",
+          "Rebound and dynamic behavior"
+        ],
+        [
+          "Abrasion resistance",
+          "Resistance to wear under a defined rubbing test",
+          "Rollers and moving interfaces"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Hardness is not the same as stiffness under every loading condition, and tensile strength is not a direct measure of tear or fatigue resistance. A compound's stress at a specified elongation can help characterize deformation resistance. For a repeated-motion application, dynamic response, fatigue and heat buildup may matter more than an ultimate tensile value."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "compression-set-and-long-term-sealing",
+      "text": "Compression set and long-term sealing"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Compression set measures the residual deformation after a specimen has been compressed under specified conditions and allowed to recover. A lower result generally indicates better recovery in that test. Report the method, temperature, exposure time and recovery conditions when comparing compounds."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For seals and gaskets, maintaining contact pressure over time is essential. Compression set is useful but does not directly quantify retained sealing force. Stress relaxation, seal geometry, squeeze, fluid exposure and temperature cycling also influence leakage. Test representative parts where long-term sealing is critical."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "temperature-and-environmental-resistance",
+      "text": "Temperature and environmental resistance"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "At elevated temperatures, rubber can undergo chemical aging that changes hardness, strength and elasticity. At low temperatures, it can stiffen enough to lose its ability to conform or flex. Establish continuous and transient temperatures, exposure time and whether the component must operate while cold or merely survive storage."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Oxygen and ozone can also degrade susceptible materials, particularly strained surfaces. Evaluate weathering, UV, ozone and oxidation separately when the application is outdoors. A material that resists heat may not have the right balance of low-temperature flexibility and chemical compatibility."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "chemical-resistance-permeability-and-electrical-properties",
+      "text": "Chemical resistance, permeability and electrical properties"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Fluid compatibility depends on the exact chemical, concentration, temperature and duration. A change in volume, mass, hardness or tensile properties after immersion can indicate swelling, extraction or degradation. Acids and oxygenated solvents such as ketones or alcohols should be evaluated individually; no generic resistance rating covers all mixtures."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Permeability describes transport of a substance through the material itself, which is different from leakage at a seal interface. It matters for gas barriers, diaphragms and containment components. Electrical insulation requirements may involve dielectric strength, volume resistivity and other properties; conductive fillers can substantially change electrical behavior. Flame resistance should be assessed using the test and rating required by the end application."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Specific gravity is the ratio of material density to a reference water density. It can support weight estimates, material identification and batch consistency checks, but it does not uniquely establish composition."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "common-elastomer-families-and-selection-tradeoffs",
+      "text": "Common elastomer families and selection tradeoffs"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Family",
+        "Typical starting point",
+        "Check carefully"
+      ],
+      "rows": [
+        [
+          "EPDM",
+          "Weathering and many water-based environments",
+          "Petroleum oils and fuels"
+        ],
+        [
+          "NBR",
+          "Many petroleum oil applications",
+          "Ozone and elevated temperature"
+        ],
+        [
+          "FKM",
+          "Selected high-temperature and chemical environments",
+          "Low-temperature and fluid-specific limits"
+        ],
+        [
+          "Silicone",
+          "Broad temperature flexibility and insulation",
+          "Tear, abrasion and permeability"
+        ],
+        [
+          "Natural rubber",
+          "Resilience and dynamic mechanical duty",
+          "Oil, ozone and aging resistance"
+        ],
+        [
+          "Butyl",
+          "Low gas permeability",
+          "Fluid compatibility and dynamic demands"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "These are screening considerations, not qualification results. Different formulations within the same polymer family can differ substantially."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "What does Shore A hardness tell us?",
+      "a": [
+        {
+          "text": "It measures indentation resistance on the Shore A scale under defined test conditions, not overall durability or chemical resistance."
+        }
+      ]
+    },
+    {
+      "q": "Is low compression set always better?",
+      "a": [
+        {
+          "text": "For comparable tests it generally indicates better recovery. Evaluate it with stress relaxation, geometry and actual service conditions."
+        }
+      ]
+    },
+    {
+      "q": "Which rubber is best for a specific chemical?",
+      "a": [
+        {
+          "text": "Select candidates using compatibility data for the exact fluid, then validate the formulation at relevant concentration, temperature and exposure time."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Translate application requirements into a rubber specification",
+    "body": [
+      [
+        {
+          "text": "Share your component drawing, current material specification, operating conditions and failure mode with SYNC. Our rubber molding and compounding resources can help identify candidate formulations and appropriate validation criteria for your application."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Explore rubber molding",
+        "href": "/solutions/molding/rubber-molding"
+      },
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/molding/rubber-molding"
+  ]
+}

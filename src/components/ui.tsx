@@ -131,7 +131,8 @@ export function PageHero({
   image,
   imageLayout = "split",
 }: {
-  eyebrow?: string;
+  /** Text, or e.g. a link to the page's category */
+  eyebrow?: React.ReactNode;
   title: string;
   intro?: string;
   breadcrumb?: { label: string; href: string }[];
