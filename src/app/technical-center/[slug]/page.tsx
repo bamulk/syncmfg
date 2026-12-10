@@ -283,7 +283,7 @@ function ArticleView({ article: a }: { article: TechArticle }) {
 
               <section
                 aria-labelledby="closing"
-                className="mt-14 rounded-lg border border-line border-l-4 border-l-blue bg-surface p-7 sm:p-9"
+                className="mt-14 rounded-lg border border-line bg-surface p-7 sm:p-9"
               >
                 <h2
                   id="closing"
