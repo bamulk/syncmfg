@@ -185,6 +185,30 @@ Before launch:
    as the photo captions; a revised package with final wording (or
    confirmed permissions) fixes them on re-import.
 
+## Technical Center batch 3 — 6 articles imported 2026-12-10 (preview only)
+
+LEG-009 (Ryton/PPS), -010 (Ultem/PEI), -019 (replacing metal with engineered
+plastics), -026 (rubber material selection), NEW-002 (rubber-to-metal
+bonding design guidelines) and NEW-009 (rubber roller covering and
+refurbishment), on branch `technical-center-batch2`, not live. Same layout as
+batch 2 (embedded header photo + caption; photo provenance in IMAGES.md).
+Before launch:
+
+1. **Client technical approval is pending** for all six (each brief:
+   "engineering sign-off and CMS release pending").
+2. **Dates are placeholders:** all six show December 10, 2026. Set the real
+   launch date in `ARTICLES` (scripts/import-tech-articles.py) and re-run.
+3. **Photos:** each brief asks to verify provenance/permissions (IMAGES.md
+   quotes the notes); LEG-009, -010 and -019 name a preferred replacement.
+   Four repeat a batch 2 photo (LEG-009/-003, LEG-010/-002, LEG-019/-004,
+   NEW-002/LEG-024), so each pair shares a header photo (listings show none).
+4. **NEW-002 and NEW-009 are new articles with no legacy URL to redirect.**
+   Their brief's "Legacy source" is the REDCO service page they draw on
+   (redco1.com/services/rubber-to-metal-bonding,
+   redco1.com/refurbishing-rubber-rollers); it is stored in the JSON like a
+   legacy URL, so leave NEW-xxx out of any redirect map. LEG-019 and LEG-026
+   are rewrites as usual (southwestplastics.com, redco1.com).
+
 ## Things invented that need a decision before launch
 
 These are placeholders that look real and will ship as fact if nobody checks

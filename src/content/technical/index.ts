@@ -10,10 +10,16 @@ import delrinAcetalInjectionMolding from "./delrin-acetal-injection-molding.json
 import medicalDeviceCustomMoldingManufacturing from "./medical-device-custom-molding-manufacturing.json";
 import plasticInjectionMoldingGuide from "./plastic-injection-molding-guide.json";
 import propertiesOfRubberElastomerSelection from "./properties-of-rubber-elastomer-selection.json";
+import replacingMetalWithEngineeredPlastics from "./replacing-metal-with-engineered-plastics.json";
 import reshoringPlasticToolingTransferGuide from "./reshoring-plastic-tooling-transfer-guide.json";
 import rubberCompressionMolding from "./rubber-compression-molding.json";
+import rubberMaterialSelectionGuide from "./rubber-material-selection-guide.json";
+import rubberRollerCoveringAndRefurbishment from "./rubber-roller-covering-and-refurbishment.json";
+import rubberToMetalBondingDesignGuidelines from "./rubber-to-metal-bonding-design-guidelines.json";
+import rytonPpsInjectionMolding from "./ryton-pps-injection-molding.json";
 import thermosetInjectionMoldingGuide from "./thermoset-injection-molding-guide.json";
 import transferRubberMolding from "./transfer-rubber-molding.json";
+import ultemPeiInjectionMolding from "./ultem-pei-injection-molding.json";
 
 export const articleData = [
   absInjectionMolding,
@@ -24,8 +30,14 @@ export const articleData = [
   medicalDeviceCustomMoldingManufacturing,
   plasticInjectionMoldingGuide,
   propertiesOfRubberElastomerSelection,
+  replacingMetalWithEngineeredPlastics,
   reshoringPlasticToolingTransferGuide,
   rubberCompressionMolding,
+  rubberMaterialSelectionGuide,
+  rubberRollerCoveringAndRefurbishment,
+  rubberToMetalBondingDesignGuidelines,
+  rytonPpsInjectionMolding,
   thermosetInjectionMoldingGuide,
   transferRubberMolding,
+  ultemPeiInjectionMolding,
 ];

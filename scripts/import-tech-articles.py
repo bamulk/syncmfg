@@ -2,7 +2,7 @@
 """
 Turn the client's Technical Center article packages (Word) into site content.
 
-    python3 -I scripts/import-tech-articles.py "<folder with the LEG-*.docx files>"
+    python3 -I scripts/import-tech-articles.py "<folder with the LEG-*.docx / NEW-*.docx files>"
 
 Each package has three or four parts; only part A is published:
 
@@ -68,13 +68,14 @@ CATEGORIES = {
 
 # One entry per article package. `published` is the date shown on the page
 # and in search results: the first six articles launched 2026-12-10 with their
-# real dates; batch 2's dates are placeholders until it launches.
+# real dates; batch 2's and batch 3's dates are placeholders until they launch.
 # `hero` (optional) is a photo (path under public/) and alt text describing
 # that photo. It overrides the header photo embedded in the package; without
 # it the embedded photo is used (written to public/images/technical/<slug>.jpg),
 # and a package with neither fails. The first six came without photos, so
 # LEG-006, -015 and -016 use the client's supplied photo and the others reuse
-# existing site photos; batch 2 has its photos embedded.
+# existing site photos; batches 2 and 3 have their photos embedded.
+# IDs are LEG-nnn (rewrites of legacy pages) or NEW-nnn (new articles).
 ARTICLES = {
     "LEG-001": dict(
         published="2026-12-10",
@@ -118,6 +119,18 @@ ARTICLES = {
     "LEG-024": dict(published="2026-12-10"),
     # batch 2: preview only — set the real date at launch
     "LEG-025": dict(published="2026-12-10"),
+    # batch 3: preview only — set the real date at launch
+    "LEG-009": dict(published="2026-12-10"),
+    # batch 3: preview only — set the real date at launch
+    "LEG-010": dict(published="2026-12-10"),
+    # batch 3: preview only — set the real date at launch
+    "LEG-019": dict(published="2026-12-10"),
+    # batch 3: preview only — set the real date at launch
+    "LEG-026": dict(published="2026-12-10"),
+    # batch 3: preview only — set the real date at launch
+    "NEW-002": dict(published="2026-12-10"),
+    # batch 3: preview only — set the real date at launch
+    "NEW-009": dict(published="2026-12-10"),
 }
 
 QUOTE_HREF = "/contact#quote"
@@ -552,7 +565,7 @@ def build(art_id, cfg, parts, routes, capabilities, article_paths):
     category_name = m.group(1).strip()
     if category_name not in CATEGORIES:
         fail(f"{art_id}: category {category_name!r} is not one of {list(CATEGORIES)}")
-    m = re.match(r"^(LEG-\d+)\s*/\s*(.+?)\s*(\(P\d\))?$", brief["Article ID / category"])
+    m = re.match(r"^((?:LEG|NEW)-\d+)\s*/\s*(.+?)\s*(\(P\d\))?$", brief["Article ID / category"])
     if not m or m.group(1) != art_id:
         fail(f"{art_id}: brief's Article ID is {brief['Article ID / category']!r}")
     if m.group(2) != category_name:
@@ -572,7 +585,7 @@ def build(art_id, cfg, parts, routes, capabilities, article_paths):
         img = items[2][1]
         if not img["descr"]:
             fail(f"{art_id}: the header photo has no alt text (in Word: Edit Alt Text)")
-        others = sorted(set(re.findall(r"LEG-\d+", img["title"])) - {art_id})
+        others = sorted(set(re.findall(r"(?:LEG|NEW)-\d+", img["title"] or "")) - {art_id})
         if others:
             fail(f"{art_id}: the header photo's title {img['title']!r} names {', '.join(others)}; "
                  f"a stale photo from a copied package?")
@@ -899,7 +912,7 @@ def main(src):
 
     files = {}
     for fn in sorted(os.listdir(src)):
-        m = re.search(r"LEG-\d+", fn)
+        m = re.search(r"(?:LEG|NEW)-\d+", fn)
         if not fn.lower().endswith(".docx") or fn.startswith("~$") or not m:
             continue
         if m.group(0) in files:

@@ -1,0 +1,244 @@
+{
+  "id": "NEW-002",
+  "slug": "rubber-to-metal-bonding-design-guidelines",
+  "title": "Rubber-to-Metal Bonding: Design Guidelines for Durable Molded Assemblies",
+  "category": "processes",
+  "seoTitle": "Rubber-to-Metal Bonding: Design Guidelines | SYNC",
+  "metaDescription": "Learn how to design rubber-to-metal bonded assemblies, select substrates and adhesion systems, control molding and qualify bond strength.",
+  "keywords": [
+    "rubber to metal bonding",
+    "bonded rubber design",
+    "rubber insert molding",
+    "rubber metal adhesion",
+    "ASTM D429"
+  ],
+  "legacy": {
+    "title": "New article — supported by REDCO Rubber to Metal Bonding service page",
+    "url": "https://www.redco1.com/services/rubber-to-metal-bonding"
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/rubber-to-metal-bonding-design-guidelines.jpg",
+    "alt": "Assortment of molded elastomer components with metal inserts, flanges and sleeves.",
+    "width": 1024,
+    "height": 682,
+    "caption": "Examples of molded component geometries combining elastomer and metal."
+  },
+  "summary": "A vibration isolator needs a flexible element to absorb movement and a rigid attachment to transfer load. A seal may need a steel ring to hold its shape, while a valve component may need an elastomer surface over a metal core. In each case the interface between materials is often the critical design feature.",
+  "readingMinutes": 4,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A vibration isolator needs a flexible element to absorb movement and a rigid attachment to transfer load. A seal may need a steel ring to hold its shape, while a valve component may need an elastomer surface over a metal core. In each case the interface between materials is often the critical design feature."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Rubber-to-metal bonding combines an elastomer and a rigid substrate into a functional assembly. Chemical adhesion, mechanical retention or a combination of both can be used to keep the materials together. Reliable performance depends on specifying the interface, not just choosing a rubber and a metal."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "choose-the-attachment-method-for-the-load",
+      "text": "Choose the attachment method for the load"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "In "
+        },
+        {
+          "text": "rubber-to-metal bonding",
+          "href": "/solutions/compounding-and-bonding/rubber-to-metal-bonding"
+        },
+        {
+          "text": ", an adhesion system may be applied to a prepared substrate before molding and cured with the rubber. A separately cured rubber component can also be attached using a qualified adhesive. Mechanical encapsulation around a flange, hole or undercut provides another retention option, but does not automatically establish chemical adhesion or a sealed interface. Determine whether the design needs load transfer, leak resistance, vibration isolation or simple retention."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "specify-substrate-and-surface-preparation",
+      "text": "Specify substrate and surface preparation"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Steel, stainless steel, aluminum and other metals may require different cleaning, surface activation and adhesion systems. Machining oils, rust, incompatible plating or handling residues can cause inconsistent bonding. Define the substrate alloy, coating, areas to be bonded and areas that must remain clean. The manufacturing plan should control preparation, adhesive coverage, drying, handling time and storage before molding. The correct procedure depends on the compound and adhesive supplier's requirements."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "design-the-interface-around-the-load-path",
+      "text": "Design the interface around the load path"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Where possible, avoid concentrating stress at an abrupt bond edge. A bonded assembly under compression or distributed shear may behave differently from one loaded in peel or tension. Provide smooth transitions in the elastomer, locate inserts securely and allow adequate clearance for rubber flow. Mechanical interlocks can provide additional retention where appropriate, but account for stresses around holes and sharp edges. Differential thermal expansion and cyclic movement can concentrate stress at the interface."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Design input",
+        "Common concern",
+        "Qualification evidence"
+      ],
+      "rows": [
+        [
+          "Substrate / coating",
+          "Contamination or incompatible finish",
+          "Specified surface treatment and controls"
+        ],
+        [
+          "Bond geometry",
+          "Localized peel or edge stress",
+          "Load-path review and representative testing"
+        ],
+        [
+          "Compound / adhesive",
+          "Incompatible cure or service chemistry",
+          "Bond after thermal and fluid aging"
+        ],
+        [
+          "Insert location",
+          "Shift during molding, unwanted flash",
+          "Critical dimensions and visual limits"
+        ],
+        [
+          "Service loading",
+          "Fatigue, creep or corrosion",
+          "Finished assembly duty-cycle testing"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "select-compound-and-process-together",
+      "text": "Select compound and process together"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Rubber compounding",
+          "href": "/solutions/compounding-and-bonding/rubber-compounding"
+        },
+        {
+          "text": " can address stiffness, fluid resistance, fatigue and cure behavior, while the bonding system must be compatible with that formulation. "
+        },
+        {
+          "text": "Transfer molding",
+          "href": "/solutions/molding/transfer-molding"
+        },
+        {
+          "text": " can help fill around fixed inserts and complex features; "
+        },
+        {
+          "text": "compression molding",
+          "href": "/solutions/molding/compression-molding"
+        },
+        {
+          "text": " may suit simpler geometries and certain production economics. Gate, vent and charge placement should avoid displacing inserts or trapping air at the interface. Specify whether any flash is acceptable on bonded or unbonded surfaces."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "validate-bond-strength-and-failure-mode",
+      "text": "Validate bond strength and failure mode"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "ASTM D429 provides methods for evaluating adhesion between rubber and rigid substrates. Choose a method, specimen geometry, conditioning and acceptance criteria that represent the application; the standard is not a universal minimum bond strength. Note whether the failure is cohesive in the rubber, within the adhesive system or at the substrate. Rubber tearing can indicate a strong interface in that test, but does not establish fatigue life or resistance after environmental exposure. The "
+        },
+        {
+          "text": "quality and compliance",
+          "href": "/about/quality"
+        },
+        {
+          "text": " review should define periodic testing, lot traceability and changes that require requalification."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "a-practical-application-example",
+      "text": "A practical application example"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A bonded isolator with threaded mounting plates must survive repeated shear and occasional tensile loads. Simply increasing rubber hardness might reduce motion but increase transmitted vibration and stress at the bond edge. Reviewing rubber thickness, compound modulus, plate geometry and the load distribution together may provide a more durable design. Test complete assemblies under representative cycles and temperature rather than relying only on an initial pull test."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is rubber-to-metal bonding stronger than rubber itself?",
+      "a": [
+        {
+          "text": "Some qualified systems exhibit cohesive rubber failure in a given test, but bond performance depends on the compound, substrate, load and environment."
+        }
+      ]
+    },
+    {
+      "q": "Can stainless steel or aluminum be bonded?",
+      "a": [
+        {
+          "text": "Yes, with a compatible surface preparation and adhesion system validated for the alloy and application."
+        }
+      ]
+    },
+    {
+      "q": "What test measures rubber-to-metal adhesion?",
+      "a": [
+        {
+          "text": "ASTM D429 includes several adhesion test methods. The appropriate method and acceptance limit must be defined for the component."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "Share the substrate alloy and coating, elastomer specification, drawing, expected loads and environmental conditions. SYNC can help review the bond interface, molding process and qualification requirements."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Explore rubber-to-metal bonding",
+        "href": "/solutions/compounding-and-bonding/rubber-to-metal-bonding"
+      },
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/compounding-and-bonding/rubber-to-metal-bonding",
+    "/solutions/compounding-and-bonding/rubber-compounding",
+    "/solutions/molding/transfer-molding",
+    "/solutions/molding/compression-molding"
+  ]
+}

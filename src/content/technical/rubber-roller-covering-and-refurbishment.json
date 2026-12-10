@@ -1,0 +1,237 @@
+{
+  "id": "NEW-009",
+  "slug": "rubber-roller-covering-and-refurbishment",
+  "title": "Rubber Roller Manufacturing and Recovering: Regrind, Recover or Replace?",
+  "category": "applications",
+  "seoTitle": "Rubber Roller Recovering & Manufacturing Guide | SYNC",
+  "metaDescription": "Learn when to regrind, recover or replace rubber-covered rollers, how to specify a roller covering and what dimensional and performance checks matter.",
+  "keywords": [
+    "rubber roller recovering",
+    "custom rubber rollers",
+    "rubber roller refurbishment",
+    "roller regrinding",
+    "industrial roller coverings"
+  ],
+  "legacy": {
+    "title": "New article — supported by REDCO Refurbishing Rubber Rollers service page",
+    "url": "https://www.redco1.com/refurbishing-rubber-rollers"
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/rubber-roller-covering-and-refurbishment.jpg",
+    "alt": "Four rubber-covered industrial rollers with different diameters, profiles and metal shafts.",
+    "width": 1024,
+    "height": 682,
+    "caption": "Examples of industrial roller configurations and surface profiles."
+  },
+  "summary": "When a rubber-covered roller develops flat spots, grooves or uneven traction, the cost of the roller may be small compared with the downtime it creates. The question is whether the existing core can be restored to service or whether a new roller is required.",
+  "readingMinutes": 4,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "When a rubber-covered roller develops flat spots, grooves or uneven traction, the cost of the roller may be small compared with the downtime it creates. The question is whether the existing core can be restored to service or whether a new roller is required."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Rubber roller manufacturing combines a rigid core with a tailored elastomer covering and finished surface. Recovering reuses a suitable core, while regrinding removes a limited amount of existing covering to restore geometry or finish. Choosing the right route requires understanding the failure mode, dimensional limits and application."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "start-by-diagnosing-the-wear-pattern",
+      "text": "Start by diagnosing the wear pattern"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Inspect the roller for cuts, flat spots, hardening, glazing, swelling, cracking, delamination and uneven diameter. Review shaft condition, journals, bearing fits, corrosion and runout. A worn surface can indicate normal abrasion, but it may also reflect misalignment, excessive nip pressure, incompatible cleaning chemistry or an unsuitable compound. Recovering a roller with the same material without understanding why it failed can repeat the problem."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "decide-whether-to-regrind-recover-or-replace",
+      "text": "Decide whether to regrind, recover or replace"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A shallow surface defect may be removed by a precision regrind if the remaining cover thickness and final diameter meet specifications. A "
+        },
+        {
+          "text": "roller refurbishment",
+          "href": "/solutions/compounding-and-bonding/refurbished-rubber-rollers"
+        },
+        {
+          "text": " project can reuse a sound core when the old cover is worn beyond the allowable grinding allowance. Cracks, bends, severe corrosion or damaged journals may require core repair or replacement, subject to engineering assessment. A damaged cover alone does not automatically require a new core."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Condition",
+        "Route to evaluate",
+        "Critical acceptance check"
+      ],
+      "rows": [
+        [
+          "Minor glazing or shallow wear",
+          "Regrind",
+          "Final diameter, cover thickness and finish"
+        ],
+        [
+          "Worn covering; sound core",
+          "Strip and recover",
+          "Core integrity, adhesion and new geometry"
+        ],
+        [
+          "Delamination or fluid swelling",
+          "Recover after root-cause review",
+          "Compatible compound and bond after exposure"
+        ],
+        [
+          "Damaged shaft or core",
+          "Repair if qualified, otherwise replace",
+          "Structural integrity and journal dimensions"
+        ],
+        [
+          "Changed operating requirement",
+          "New roller or redesigned covering",
+          "Load, traction, temperature and life"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "specify-the-rubber-covering-for-the-duty-cycle",
+      "text": "Specify the rubber covering for the duty cycle"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Custom rubber rollers",
+          "href": "/solutions/compounding-and-bonding/custom-rubber-rollers"
+        },
+        {
+          "text": " can be designed around friction, chemical contact, wear, operating temperature and allowable deflection. Hardness is a useful input, but it does not establish traction or wear life. Nitrile may be considered for oil contact, EPDM for selected water and weather exposure, and polyurethane for certain abrasion and load requirements. Use "
+        },
+        {
+          "text": "rubber compounding",
+          "href": "/solutions/compounding-and-bonding/rubber-compounding"
+        },
+        {
+          "text": " to assess trade-offs among hardness, resilience, friction, tear and heat buildup. Validate the exact grade against the application rather than identifying compound chemistry from color."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "control-the-core-bond-and-finished-geometry",
+      "text": "Control the core, bond and finished geometry"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For recovering, the old cover is removed as needed and the substrate evaluated and prepared. The new cover and "
+        },
+        {
+          "text": "rubber-to-metal bonding",
+          "href": "/solutions/compounding-and-bonding/rubber-to-metal-bonding"
+        },
+        {
+          "text": " system must be compatible with the core and operating environment. After cure, the roller may be ground to the required diameter, crown, taper, grooves or surface finish. Agree on measurement locations and datum definitions for runout, shaft straightness and diameter. Dynamic balancing may be necessary for higher-speed applications; specify the relevant operating conditions and acceptance criteria."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "compare-lifecycle-cost-and-downtime",
+      "text": "Compare lifecycle cost and downtime"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Recovering can avoid buying a new core and may be economical where the substrate remains sound. Compare quotation cost, lead time, shipping, qualification, expected service interval and available spares. A regrind is not economical if it leaves insufficient cover for reliable operation. A new roller may be appropriate when the original core cannot be restored or the machine duty has changed significantly. For recurring programs, a controlled spare-and-recovery rotation can reduce unplanned downtime."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "a-practical-application-example",
+      "text": "A practical application example"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A packaging line roller begins to slip after repeated cleaning. Regrinding might restore traction temporarily, but if the covering has hardened from incompatible chemicals, the improvement may be short-lived. Evaluate cleaning agents, load, speed and target surface finish; then qualify a compatible covering and verify actual traction in the equipment. A small change in material or cleaning procedure can be more valuable than repeatedly restoring the same surface."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can all rubber rollers be recovered?",
+      "a": [
+        {
+          "text": "No. The core, journals and structural condition must be evaluated, and the new cover must meet functional requirements."
+        }
+      ]
+    },
+    {
+      "q": "Does regrinding change roller diameter?",
+      "a": [
+        {
+          "text": "Yes. Material removal reduces diameter, so the available grinding allowance and final dimensional requirements must be checked."
+        }
+      ]
+    },
+    {
+      "q": "What information is needed to quote a roller?",
+      "a": [
+        {
+          "text": "Provide core and shaft drawings, finished diameter, length, profile, hardness, finish, runout, speed, load and exposure conditions, plus photos of the worn roller if available."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "Send the roller drawing or sample, service conditions, current covering specification and a description of the wear or failure. SYNC can help evaluate a new roller, regrind or recovery route."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Explore custom rubber rollers",
+        "href": "/solutions/compounding-and-bonding/custom-rubber-rollers"
+      },
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/compounding-and-bonding/refurbished-rubber-rollers",
+    "/solutions/compounding-and-bonding/custom-rubber-rollers",
+    "/solutions/compounding-and-bonding/rubber-compounding",
+    "/solutions/compounding-and-bonding/rubber-to-metal-bonding"
+  ]
+}

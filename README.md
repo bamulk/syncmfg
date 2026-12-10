@@ -74,10 +74,11 @@ the script; don't edit the JSON by hand. A capability gets its page by setting
 
 `/technical-center` publishes the client's technical articles. Each one
 arrives as a Word "package" whose file name contains its article ID
-(`LEG-006…docx`), and is converted, word for word, by:
+(`LEG-006…docx` for a rewrite of a legacy article, `NEW-002…docx` for a new
+one), and is converted, word for word, by:
 
 ```
-python3 -I scripts/import-tech-articles.py "<folder with the LEG-*.docx files>"
+python3 -I scripts/import-tech-articles.py "<folder with the LEG-*.docx / NEW-*.docx files>"
 ```
 
 - **Only part "A / WEBSITE ARTICLE" is published:** the title (H1), the
@@ -90,6 +91,9 @@ python3 -I scripts/import-tech-articles.py "<folder with the LEG-*.docx files>"
   last segment is the slug), the SEO title (used as the whole page title), the
   meta description, the search terms (keywords) and the legacy URL. The legacy
   URL is kept in the JSON for a future redirect map; no redirects are set up.
+  NEW-xxx articles have no legacy article: their brief's "Legacy source" names
+  the REDCO service page the article draws on, which is stored the same way
+  but must not be redirected.
 - **Header photo embedded in part A** (batch 2 onwards): a picture on its own
   line directly under the byline becomes the hero. The script writes it to
   `public/images/technical/<slug>.jpg` (JPEG quality 82, progressive, no
@@ -108,8 +112,9 @@ python3 -I scripts/import-tech-articles.py "<folder with the LEG-*.docx files>"
   fails. The first six launched 2026-12-10 with real dates and came without
   photos: LEG-006, -015 and -016 use the client's photo
   (`public/images/technical/precision-molding.jpg`); the others reuse
-  existing site photos. Batch 2 (LEG-002, -003, -004, -012, -024, -025) uses
-  its embedded photos and has placeholder dates until it launches.
+  existing site photos. Batch 2 (LEG-002, -003, -004, -012, -024, -025) and
+  batch 3 (LEG-009, -010, -019, -026, NEW-002, NEW-009) use their embedded
+  photos and have placeholder dates until they launch.
 - The script refuses to write anything if a paragraph of part A would be lost
   or changed, a category isn't one of the five, a slug clashes with a category
   or another article, or an internal link points to a page that doesn't exist.

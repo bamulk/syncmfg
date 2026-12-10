@@ -1,0 +1,264 @@
+{
+  "id": "LEG-026",
+  "slug": "rubber-material-selection-guide",
+  "title": "Rubber Material Selection: An Engineering Guide to Choosing the Right Elastomer",
+  "category": "materials",
+  "seoTitle": "Rubber Material Selection Guide | SYNC Manufacturing",
+  "metaDescription": "Compare rubber material families and learn how temperature, chemical exposure, compression set, wear and qualification guide elastomer selection.",
+  "keywords": [
+    "rubber material selection",
+    "elastomer selection guide",
+    "EPDM vs NBR",
+    "silicone vs FKM",
+    "rubber compound selection"
+  ],
+  "legacy": {
+    "title": "Rubber Materials — REDCO (material-hub companion)",
+    "url": "https://www.redco1.com/rubber-materials"
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/rubber-material-selection-guide.jpg",
+    "alt": "Assorted molded seals, gaskets and elastomer component shapes.",
+    "width": 1672,
+    "height": 941,
+    "caption": "Illustrative examples of molded elastomer component geometries."
+  },
+  "summary": "A seal that works well in an outdoor water valve may swell in a petroleum-based hydraulic fluid. A compound that survives the fluid may lose flexibility when the equipment starts on a cold morning. Selecting rubber is an exercise in balancing competing requirements, not finding a universally superior polymer.",
+  "readingMinutes": 4,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A seal that works well in an outdoor water valve may swell in a petroleum-based hydraulic fluid. A compound that survives the fluid may lose flexibility when the equipment starts on a cold morning. Selecting rubber is an exercise in balancing competing requirements, not finding a universally superior polymer."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The best starting point is the actual service environment. An elastomer family narrows the search; a qualified compound and a validated component finish the job. This guide compares the major rubber families and explains how to turn operating conditions into a practical specification."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "start-with-the-conditions-not-the-catalog",
+      "text": "Start with the conditions, not the catalog"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Document continuous and peak temperature, the exact fluid and concentration, pressure, exposure duration, movement, weathering and expected service life. Consider installation as well: a seal can be damaged during assembly even if it performs well in operation. An elastomer selected only by hardness or a generic chemical compatibility chart may fail under combined exposure and load. "
+        },
+        {
+          "text": "Custom rubber compounding",
+          "href": "/solutions/compounding-and-bonding/rubber-compounding"
+        },
+        {
+          "text": " makes it possible to adjust a formulation around the dominant failure mode rather than accepting a standard recipe."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "compare-rubber-families-by-function",
+      "text": "Compare rubber families by function"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The following comparison is a screening tool, not an approval table. Grade, filler, plasticizer, cure system and test conditions influence every property. A trade name is not a compound specification; for example, Viton is a brand of fluoroelastomer, not a separate polymer family."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Family",
+        "Typical reason to evaluate",
+        "Important limitation to check"
+      ],
+      "rows": [
+        [
+          "NR / IR (natural / synthetic polyisoprene)",
+          "Resilience, dynamic fatigue",
+          "Ozone, petroleum oils"
+        ],
+        [
+          "SBR (styrene-butadiene)",
+          "Wear resistance, economical compounds",
+          "Weathering and oil exposure"
+        ],
+        [
+          "NBR / XNBR (nitrile / carboxylated nitrile)",
+          "Oil resistance; XNBR for wear",
+          "Ozone, cold flexibility, fluid chemistry"
+        ],
+        [
+          "EPDM",
+          "Water, weather, ozone; selected steam service",
+          "Petroleum oil and fuel"
+        ],
+        [
+          "CR (polychloroprene)",
+          "Balanced weathering and moderate oil resistance",
+          "Specific solvents and low-temperature behavior"
+        ],
+        [
+          "IIR (butyl)",
+          "Low gas permeability",
+          "Petroleum hydrocarbons, dynamic response"
+        ],
+        [
+          "ACM (acrylic)",
+          "Hot oil service",
+          "Water exposure and cold flexibility"
+        ],
+        [
+          "VMQ (silicone)",
+          "Broad temperature flexibility",
+          "Tear, abrasion and specific fluids"
+        ],
+        [
+          "FKM / FFKM",
+          "Demanding heat and chemical exposure",
+          "Cost, cold response and grade-specific fluids"
+        ],
+        [
+          "AU / EU (polyurethane)",
+          "Abrasion, load-bearing and rollers",
+          "Hydrolysis and heat by chemistry"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "separate-hardness-from-functional-performance",
+      "text": "Separate hardness from functional performance"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shore A hardness describes resistance to indentation under defined conditions. It does not establish tensile strength, tear resistance, friction, fatigue life or compression set. Two 70 Shore A compounds can behave quite differently in a seal or roller. Compression set is particularly relevant to parts held under compression, while stress relaxation may better describe declining sealing force over time. In dynamic service, test cyclic loading, hysteresis and heat buildup as well as static properties."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "match-the-material-to-the-manufacturing-process",
+      "text": "Match the material to the manufacturing process"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The formulation must be manufacturable in the selected process. Viscosity, scorch time, cure rate, shrinkage and release behavior affect cavity filling and dimensional consistency. A compound optimized for "
+        },
+        {
+          "text": "rubber molding",
+          "href": "/solutions/molding/rubber-molding"
+        },
+        {
+          "text": " may require a different flow and cure balance than one used for a bonded assembly. For "
+        },
+        {
+          "text": "rubber-to-metal bonding",
+          "href": "/solutions/compounding-and-bonding/rubber-to-metal-bonding"
+        },
+        {
+          "text": ", also qualify the metal finish and adhesion system with the selected compound. An attractive laboratory property is of little value if the part cannot be produced reliably."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "validate-the-compound-in-the-actual-application",
+      "text": "Validate the compound in the actual application"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Start with supplier data and agreed screening tests, then expose representative samples to the actual fluid, temperature and duration. Compare changes in mass or volume, hardness and mechanical properties against defined limits. Use finished-part leak, fatigue, abrasion or load tests as applicable. Define lot identification, acceptance criteria and change controls through the "
+        },
+        {
+          "text": "quality and compliance",
+          "href": "/about/quality"
+        },
+        {
+          "text": " review. The approved compound designation should be recorded on the drawing or controlled specification, including any limits on substitutions."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "a-practical-example",
+      "text": "A practical example"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For a weather-exposed water seal, EPDM is a logical first candidate. If the same seal will also contact a petroleum lubricant during assembly, that assumption needs review. Nitrile may improve oil compatibility but introduce weathering limitations. The solution might be a different lubricant, a shielded design or a qualified alternate compound—not simply switching to the most expensive rubber. Compare the entire service cycle before committing to tooling."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which rubber is best for oil resistance?",
+      "a": [
+        {
+          "text": "NBR and FKM are common starting points; choose the exact grade after reviewing the oil formulation, temperature and service conditions."
+        }
+      ]
+    },
+    {
+      "q": "Can hardness identify a rubber material?",
+      "a": [
+        {
+          "text": "No. Different elastomer families and formulations can have the same hardness."
+        }
+      ]
+    },
+    {
+      "q": "Can I replace a specified compound with a similar polymer?",
+      "a": [
+        {
+          "text": "Only after the relevant design authority approves the substitution and functional and processing requirements are verified."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "Send your operating conditions, drawing, current compound specification and failure history. SYNC can help screen materials and identify the process and validation approach appropriate to your component."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Explore rubber compounding",
+        "href": "/solutions/compounding-and-bonding/rubber-compounding"
+      },
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/compounding-and-bonding/rubber-compounding",
+    "/solutions/molding/rubber-molding",
+    "/solutions/compounding-and-bonding/rubber-to-metal-bonding"
+  ]
+}

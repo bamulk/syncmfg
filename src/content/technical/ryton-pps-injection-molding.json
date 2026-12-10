@@ -1,0 +1,231 @@
+{
+  "id": "LEG-009",
+  "slug": "ryton-pps-injection-molding",
+  "title": "Ryton® PPS Injection Molding: Designing for Heat, Chemicals and Dimensional Stability",
+  "category": "materials",
+  "seoTitle": "Ryton® PPS Injection Molding: Design Guide | SYNC",
+  "metaDescription": "Learn where Ryton PPS fits, how reinforcement and crystallinity affect molding, and how to qualify high-temperature and chemical-resistant parts.",
+  "keywords": [
+    "Ryton PPS injection molding",
+    "polyphenylene sulfide molding",
+    "PPS design",
+    "glass filled PPS",
+    "high temperature plastic"
+  ],
+  "legacy": {
+    "title": "Injection Molding with Ryton — Southwest Plastics",
+    "url": "https://www.southwestplastics.com/articles/injection-molding-with-ryton"
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/ryton-pps-injection-molding.jpg",
+    "alt": "Illustrative industrial molding production floor with blue presses.",
+    "width": 1448,
+    "height": 1086,
+    "caption": "Illustrative molding production environment; not a depiction of a specific PPS molding operation."
+  },
+  "summary": "When an electrical housing must hold a precise dimension near a heat source, or a pump component must remain stable in contact with an aggressive fluid, ordinary engineering plastics may no longer offer the necessary margin. Polyphenylene sulfide (PPS) is one of the materials worth evaluating.",
+  "readingMinutes": 4,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "When an electrical housing must hold a precise dimension near a heat source, or a pump component must remain stable in contact with an aggressive fluid, ordinary engineering plastics may no longer offer the necessary margin. Polyphenylene sulfide (PPS) is one of the materials worth evaluating."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Ryton® is a commercial family of PPS compounds from Syensqo. PPS is a semi-crystalline thermoplastic that combines useful thermal, chemical and dimensional characteristics. The key is selecting a specific grade and designing the mold and component around its behavior, rather than assuming the polymer family alone guarantees performance."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "why-pps-is-considered-for-demanding-applications",
+      "text": "Why PPS is considered for demanding applications"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "PPS is used in applications where chemical exposure, elevated temperature, electrical insulation or structural stability matters. Glass-fiber and mineral-filled grades can increase stiffness and reduce shrinkage or thermal expansion in particular directions. Other formulations are designed for specific processing, toughness or electrical properties. The original material selection should account for long-term load, impact, fluid exposure and the intended electrical performance—not just the highest temperature on a data sheet."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "understand-crystallinity-and-tooling",
+      "text": "Understand crystallinity and tooling"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "PPS develops crystalline regions as it solidifies. The thermal history of the molded part influences crystallinity, shrinkage and subsequent dimensional changes. In "
+        },
+        {
+          "text": "thermoplastic injection molding",
+          "href": "/solutions/molding/thermoplastic-injection-molding"
+        },
+        {
+          "text": ", mold temperature, fill pattern, packing and cooling must be controlled to produce the required structure consistently. Use the resin supplier's grade-specific process guidance and a mold temperature system capable of maintaining a repeatable thermal profile. Glass and mineral reinforcement may increase abrasive wear on flow-path surfaces; the tool material and maintenance plan should reflect this."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Design concern",
+        "Why it matters",
+        "Qualification focus"
+      ],
+      "rows": [
+        [
+          "Thermal exposure",
+          "Properties change with temperature and load",
+          "Creep and dimensional change at service conditions"
+        ],
+        [
+          "Crystallinity",
+          "Cooling history influences shrinkage",
+          "Stable dimensions after thermal conditioning"
+        ],
+        [
+          "Reinforcement",
+          "Fiber orientation creates anisotropy",
+          "Warpage, direction-specific strength"
+        ],
+        [
+          "Chemical exposure",
+          "Resistance depends on chemical and duration",
+          "Exposure of stressed samples and finished part"
+        ],
+        [
+          "Flame / electrical",
+          "Rating depends on specific grade and thickness",
+          "Applicable rating and part-level tests"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "design-for-strength-where-it-is-needed",
+      "text": "Design for strength where it is needed"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Filled PPS can be stiff yet comparatively sensitive to notches or impact depending on grade. Rounded transitions and uniform walls help reduce localized stress and avoid uneven cooling. Place gates to manage fiber alignment, weld lines and trapped air at functional features. A connector housing with a weld line at a loaded latch can behave differently from a standard tensile specimen. Work with the molder to review the actual flow path, gate location and tolerances before tool release."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "compare-pps-with-other-high-performance-polymers",
+      "text": "Compare PPS with other high-performance polymers"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "PPS is not an automatic replacement for metal or for every high-temperature plastic. PEI may be appropriate when an amorphous material or specific flame and smoke characteristics are desired. PEEK may be considered where elevated-temperature mechanical performance or specific chemical resistance is especially demanding. "
+        },
+        {
+          "text": "Thermoset molding",
+          "href": "/solutions/molding/thermoset-molding"
+        },
+        {
+          "text": " may be attractive for particular electrical or thermal applications where remelting is undesirable. Evaluate all options at the load, temperature and chemical exposure of the application, including cost and qualification effort."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "specify-a-grade-and-validate-the-component",
+      "text": "Specify a grade and validate the component"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Identify the complete commercial grade and reinforcement level on the controlled specification. Confirm the required flame rating at the relevant thickness, electrical properties, fluid compatibility, temperature exposure and any regulatory requirements. Request dimensional results by cavity, including post-conditioning measurements if appropriate. The "
+        },
+        {
+          "text": "quality review",
+          "href": "/about/quality"
+        },
+        {
+          "text": " should also define what constitutes a material change and how it is approved. Do not treat heat deflection temperature, melting point or a short-term maximum as a continuous-use rating."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "a-practical-application-example",
+      "text": "A practical application example"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Consider an electrical enclosure near a heated assembly. Filled PPS may reduce dimensional change compared with an unreinforced general-purpose resin, but the mounting bosses and thin snap features may have different strength requirements. Compare weld-line location, fastener torque retention, thermal cycling and dielectric performance. A small design change may be more valuable than switching to a higher-priced grade."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Ryton the same as PPS?",
+      "a": [
+        {
+          "text": "Ryton is a branded family of PPS compounds. Other manufacturers offer PPS grades with different formulations and properties."
+        }
+      ]
+    },
+    {
+      "q": "Can PPS be used continuously above 200°C?",
+      "a": [
+        {
+          "text": "Some grades may be suitable for demanding heat exposure, but continuous service depends on grade, load, environment and relevant long-term data. There is no universal rating."
+        }
+      ]
+    },
+    {
+      "q": "Does glass-filled PPS always shrink uniformly?",
+      "a": [
+        {
+          "text": "No. Fiber orientation and crystallinity can cause different shrinkage parallel and perpendicular to flow."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "Share the specified PPS grade, temperature profile, chemical exposures, drawing and electrical or mechanical acceptance criteria. SYNC can help evaluate the molding process and tooling requirements for the application."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Explore thermoplastic injection molding",
+        "href": "/solutions/molding/thermoplastic-injection-molding"
+      },
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/molding/thermoplastic-injection-molding",
+    "/solutions/molding/thermoset-molding"
+  ]
+}

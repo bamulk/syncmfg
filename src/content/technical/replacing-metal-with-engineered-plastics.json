@@ -1,0 +1,228 @@
+{
+  "id": "LEG-019",
+  "slug": "replacing-metal-with-engineered-plastics",
+  "title": "Replacing Metal with Engineered Plastics: When Material Conversion Makes Sense",
+  "category": "materials",
+  "seoTitle": "Replacing Metal with Engineered Plastics | SYNC",
+  "metaDescription": "Learn how to evaluate metal-to-plastic conversion, including creep, stiffness, conductive compounds, tooling economics and a documented industrial example.",
+  "keywords": [
+    "metal to plastic conversion",
+    "engineered plastics replace metal",
+    "conductive plastic molding",
+    "PPA injection molding",
+    "plastic part consolidation"
+  ],
+  "legacy": {
+    "title": "Southwest Plastics - New Plastics Replace Metal — Southwest Plastics",
+    "url": "https://www.southwestplastics.com/articles/southwest-plastics-new-plastics-replace-metal"
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/replacing-metal-with-engineered-plastics.jpg",
+    "alt": "Illustrative guarded industrial manufacturing cell.",
+    "width": 1050,
+    "height": 1400,
+    "caption": "Illustrative manufacturing cell; not the equipment or component from the historical case study."
+  },
+  "summary": "A metal component may work perfectly yet still be expensive to make because it requires casting, machining, corrosion protection and assembly. An engineered polymer can sometimes consolidate those operations into a single molded part. But a direct copy of the metal geometry is rarely the best approach.",
+  "readingMinutes": 4,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A metal component may work perfectly yet still be expensive to make because it requires casting, machining, corrosion protection and assembly. An engineered polymer can sometimes consolidate those operations into a single molded part. But a direct copy of the metal geometry is rarely the best approach."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Metal-to-plastic conversion is the redesign of a component or assembly to take advantage of polymer properties and manufacturing processes. The goal is not to replace metal everywhere. It is to preserve the required function while improving weight, corrosion behavior, manufacturability or total cost."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "identify-the-function-before-changing-the-material",
+      "text": "Identify the function before changing the material"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Start with the loads, temperature, contact pressure, wear, chemicals, electrical and thermal requirements, and expected life. A steel bracket designed around stiffness may require a different section geometry when molded in polymer. A threaded connection may need a metal insert, or the entire joint may need redesign. A conductive component may need a filled compound rather than standard insulating plastic. Identify the dominant failure mode before deciding what can be eliminated."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "use-the-design-freedom-of-molding",
+      "text": "Use the design freedom of molding"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Thermoplastic injection molding",
+          "href": "/solutions/molding/thermoplastic-injection-molding"
+        },
+        {
+          "text": " allows ribs, bosses, locating features and other geometry to be integrated in one component. Fiber reinforcement may improve stiffness in particular directions. Inserts can preserve a durable fastening or bearing surface. For selected applications, "
+        },
+        {
+          "text": "thermoset molding",
+          "href": "/solutions/molding/thermoset-molding"
+        },
+        {
+          "text": " offers another pathway to electrical or thermal performance. Use the process to simplify the assembly rather than reproducing every machined metal feature."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Conversion opportunity",
+        "Potential benefit",
+        "Required check"
+      ],
+      "rows": [
+        [
+          "Multiple machined parts",
+          "Part consolidation",
+          "Assembly load path, serviceability"
+        ],
+        [
+          "Metal exposed to corrosion",
+          "Corrosion-resistant polymer",
+          "Fluid compatibility and permeation"
+        ],
+        [
+          "Conductive metal insert",
+          "Conductive polymer compound",
+          "Resistance through finished part and contact interfaces"
+        ],
+        [
+          "Weight-sensitive bracket",
+          "Reduced mass",
+          "Creep, impact, stiffness and temperature"
+        ],
+        [
+          "High-wear feature",
+          "Tailored friction or wear behavior",
+          "Counterface, debris, load and speed"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "a-documented-example-conductive-gas-cylinder-hooks",
+      "text": "A documented example: conductive gas-cylinder hooks"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A historical Southwest Plastics case, also documented by RTP Company, involved hooks used to suspend aluminum gas cylinders during washing, powder coating and curing. An earlier PPA molded design incorporated a machined aluminum insert to establish electrical continuity. A conductive PPA compound enabled the insert and associated machining to be eliminated. The published case estimated a cost reduction of approximately 40% and reported a lead-time improvement from 16 weeks to a few days. These are historical, application-specific results—not typical savings or guaranteed outcomes for other programs."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "why-that-conversion-worked",
+      "text": "Why that conversion worked"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The compound was selected around more than structural strength. The component had to provide a grounding path, tolerate coating and cleaning exposures, and carry the mechanical load during handling. In a conductive polymer, filler distribution and molding orientation can affect the electrical path. Conductivity must therefore be measured on the finished part, including the contacts and realistic contamination or wear conditions. Any change to a load-bearing handling component must be approved and validated against the actual safety requirements."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "compare-total-lifecycle-economics",
+      "text": "Compare total lifecycle economics"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A molded part may require more upfront tooling investment but eliminate recurring machining, assembly and finishing. Compare accepted-part cost at realistic volumes, including resin, scrap, tool maintenance, qualification, inventory and lead time. For a small or frequently changing program, machining may remain the more economical approach. For a stable higher-volume program, part consolidation can change the economics substantially. Do not assume lower material density automatically means a cheaper part."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "validate-the-design-before-conversion",
+      "text": "Validate the design before conversion"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Test representative molded parts against the original functional requirements. For a loaded part, include creep at operating temperature, fatigue, impact and joint performance. For a conductive design, verify resistance at the required interfaces throughout service. A "
+        },
+        {
+          "text": "quality and compliance",
+          "href": "/about/quality"
+        },
+        {
+          "text": " plan should define acceptance criteria, qualification evidence and change approval. Maintain the existing metal design as a reference until the replacement is proven; a hybrid polymer-and-metal design may deliver the best balance."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can plastic be as strong as metal?",
+      "a": [
+        {
+          "text": "Some reinforced grades provide high strength or stiffness relative to weight, but their time-dependent and temperature-dependent behavior differs from metal."
+        }
+      ]
+    },
+    {
+      "q": "Can molded plastic conduct electricity?",
+      "a": [
+        {
+          "text": "Yes. Conductive compounds can be designed for specific resistance targets, but geometry, contacts and molding conditions affect actual performance."
+        }
+      ]
+    },
+    {
+      "q": "When is a metal-to-plastic conversion not worthwhile?",
+      "a": [
+        {
+          "text": "When critical loads, heat, wear, conductive requirements, low volume or qualification costs make the polymer alternative unsuitable."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "Bring your current metal component, drawings, annual quantities, costs and functional requirements. SYNC can help evaluate whether molded polymer, a hybrid assembly or the existing material is the appropriate solution."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Explore thermoplastic injection molding",
+        "href": "/solutions/molding/thermoplastic-injection-molding"
+      },
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/molding/thermoplastic-injection-molding",
+    "/solutions/molding/thermoset-molding"
+  ]
+}

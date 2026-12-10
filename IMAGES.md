@@ -43,12 +43,21 @@ notes are quoted because they are still open with the client.
 | `medical-device-custom-molding-manufacturing.jpg` | embedded in the LEG-012 package (IMG-064). Brief: "illustrative component geometries, not verified medical components … Verify provenance and application; no medical-grade or sterile claim." | LEG-012 | 1670×941 |
 | `transfer-rubber-molding.jpg` | embedded in the LEG-024 package (IMG-009). Brief: "confirm bonding/process and customer permission. Do not imply every part was transfer molded." | LEG-024 | 1024×682 |
 | `rubber-compression-molding.jpg` | embedded in the LEG-025 package (IMG-077). Brief: "original component assortment; verify process and permissions; illustrates geometry only." | LEG-025 | 2000×1500 (downscaled from 2048×1536) |
+| `ryton-pps-injection-molding.jpg` | embedded in the LEG-009 package (IMG-004, the same picture as LEG-003's). Brief: "Representative image only, not verified PPS equipment or actual facility photography. Prefer an approved PPS part or thermoplastic press image when available." | LEG-009 | 1448×1086 |
+| `ultem-pei-injection-molding.jpg` | embedded in the LEG-010 package (IMG-001, the same picture as LEG-002's, slightly smaller). Brief: "Representative image only; verify provenance. Replace with approved thermoplastic injection molding or PEI component imagery if available." | LEG-010 | 1800×833 |
+| `replacing-metal-with-engineered-plastics.jpg` | embedded in the LEG-019 package (IMG-007, the same picture as LEG-004's, slightly smaller). Brief: "General manufacturing illustration; prefer legacy case photo with confirmed permission … Verify before publication." Portrait: the hero crops its middle | LEG-019 | 1050×1400 |
+| `rubber-material-selection-guide.jpg` | embedded in the LEG-026 package (IMG-061). Brief: "Enhanced marketing image; verify geometry and permissions. Individual compounds are not identified." | LEG-026 | 1672×941 |
+| `rubber-to-metal-bonding-design-guidelines.jpg` | embedded in the NEW-002 package (IMG-009, the same picture as LEG-024's). Brief: "Apparent source photograph; verify publication permissions and actual bonding mechanism. No geometry changes." | NEW-002 | 1024×682 |
+| `rubber-roller-covering-and-refurbishment.jpg` | embedded in the NEW-009 package (IMG-044). Brief: "Apparent original component photograph; confirm material and customer permissions. Supporting before/after comparison available as IMG-022, subject to provenance and verification." | NEW-009 | 1024×682 |
 
-The six embedded photos are written by `scripts/import-tech-articles.py`
+The twelve embedded photos (batches 2 and 3) are written by `scripts/import-tech-articles.py`
 (re-encoded: JPEG quality 82, progressive, no metadata, at most 2000px wide);
 replace them by sending a revised package, not by editing the files. The
 LEG-002, -003, -004 and -012 briefs name a preferred replacement image if one
-is approved.
+is approved, as do LEG-009, -010 and -019. Four batch 3 photos repeat a batch 2
+picture (LEG-009/LEG-003, LEG-010/LEG-002, LEG-019/LEG-004, NEW-002/LEG-024),
+so each pair has the same header photo (and social-share image); the hub
+and topic listings show no photos.
 
 Image URLs carry a `?v=<hash>` of the file, so replacing a photo under the same
 name shows up immediately.

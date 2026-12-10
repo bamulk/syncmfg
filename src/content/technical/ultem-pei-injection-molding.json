@@ -1,0 +1,231 @@
+{
+  "id": "LEG-010",
+  "slug": "ultem-pei-injection-molding",
+  "title": "ULTEM™ PEI Injection Molding: High-Temperature Plastic Design and Grade Selection",
+  "category": "materials",
+  "seoTitle": "ULTEM™ PEI Injection Molding: Design Guide | SYNC",
+  "metaDescription": "Explore ULTEM PEI material selection, high-temperature molding, flame ratings, moisture control and component qualification for demanding applications.",
+  "keywords": [
+    "ULTEM injection molding",
+    "PEI injection molding",
+    "polyetherimide resin",
+    "high temperature plastic molding",
+    "PEI vs PPS"
+  ],
+  "legacy": {
+    "title": "Ultem High Temperature Resin for Plastic Injection Molding — Southwest Plastics",
+    "url": "https://www.southwestplastics.com/articles/ultem-high-temperature-resin-for-plastic-injection-molding"
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/ultem-pei-injection-molding.jpg",
+    "alt": "Illustrative operator working at a blue industrial molding machine.",
+    "width": 1800,
+    "height": 833,
+    "caption": "Illustrative molding equipment; not a depiction of a specific PEI processing operation."
+  },
+  "summary": "A high-temperature plastic part rarely fails because its melting point was too low. More often, it loses stiffness, creeps under load, cracks under a chemical exposure or no longer maintains the fit required by the assembly. ULTEM™ polyetherimide (PEI) is a candidate when these thermal and dimensional requirements exceed what conventional materials can provide.",
+  "readingMinutes": 4,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A high-temperature plastic part rarely fails because its melting point was too low. More often, it loses stiffness, creeps under load, cracks under a chemical exposure or no longer maintains the fit required by the assembly. ULTEM™ polyetherimide (PEI) is a candidate when these thermal and dimensional requirements exceed what conventional materials can provide."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "ULTEM is SABIC's branded family of amorphous PEI resins. Its combination of stiffness, heat resistance and grade-specific flame and electrical performance has made it useful in demanding engineered components. The challenge is to distinguish a material's headline properties from the operating limits of a finished part."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "what-makes-pei-different",
+      "text": "What makes PEI different?"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Unlike semi-crystalline PPS, standard PEI is amorphous. It does not have a crystalline melting transition; it softens as temperature approaches its glass transition. For example, SABIC lists a glass transition temperature around 217°C (423°F) for ULTEM 1010. That value is not an approved continuous-use temperature. Design limits must be based on the chosen grade, sustained stress, time, environmental exposure and functional acceptance criteria. Do not confuse resin processing temperatures with allowable service temperatures."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "select-the-grade-for-the-actual-application",
+      "text": "Select the grade for the actual application"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Unfilled PEI can be considered when dimensional stability, dielectric properties or transparency are useful. Reinforced grades may provide higher stiffness, lower thermal expansion in particular directions and better load-bearing performance, with trade-offs in anisotropy, toughness and surface appearance. A selected grade may have a documented UL flame classification or aerospace test performance; the grade, specimen thickness and relevant test conditions must match the program. Flame, smoke and toxicity requirements are distinct from basic flammability."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Requirement",
+        "What to review",
+        "Why it matters"
+      ],
+      "rows": [
+        [
+          "Continuous heat and load",
+          "Creep data, RTI where relevant",
+          "A short thermal test does not establish life"
+        ],
+        [
+          "Flame performance",
+          "Grade, thickness, test method",
+          "UL rating is not a universal part approval"
+        ],
+        [
+          "Chemical contact",
+          "Exact fluid, stress, time",
+          "Amorphous resins may stress crack"
+        ],
+        [
+          "Reinforcement",
+          "Orientation and strength direction",
+          "Warpage and local stiffness can vary"
+        ],
+        [
+          "Electrical function",
+          "Dielectric properties after conditioning",
+          "Moisture, heat and geometry affect performance"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "control-moisture-and-the-molding-process",
+      "text": "Control moisture and the molding process"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "PEI requires careful drying in accordance with the grade supplier's instructions. Moisture and excessive residence at elevated processing temperature can contribute to degradation or surface defects. In "
+        },
+        {
+          "text": "thermoplastic injection molding",
+          "href": "/solutions/molding/thermoplastic-injection-molding"
+        },
+        {
+          "text": ", barrel and mold thermal control, fill strategy, venting and residence time all matter. Review the machine's temperature capability and the tool's thermal management before selecting the resin. A well-designed process window is more useful than copying settings from another tool."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "design-for-assembly-and-long-term-use",
+      "text": "Design for assembly and long-term use"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Use smooth transitions, appropriate wall thickness, carefully designed bosses and suitable fastener engagement. Avoid unnecessary residual stress from an uneven fill or forced assembly. Review knit lines at load-bearing features, tolerance stack-ups and contact with cleaners, lubricants or solvents. PEI's strength at room temperature is only one part of the story; a clip that remains deflected near a hot enclosure must be assessed for creep and stress relaxation."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "compare-pei-with-pps-and-pbt",
+      "text": "Compare PEI with PPS and PBT"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The original application discussion also highlighted VALOX™ PBT grades for electrical components. PBT can offer a different balance of processability, electrical properties and cost where the heat and load requirements permit it. PPS provides another option for chemical-intensive and high-temperature applications. A suitable "
+        },
+        {
+          "text": "thermoset molding",
+          "href": "/solutions/molding/thermoset-molding"
+        },
+        {
+          "text": " compound may be preferable for some electrical insulators. Compare specific grades against the same service conditions rather than assuming the highest-priced resin is the best option."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "qualify-the-application-not-just-the-resin",
+      "text": "Qualify the application, not just the resin"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For an aerospace electrical housing or a heat-exposed industrial bracket, start with the exact grade, maximum steady and transient temperatures, mechanical loading and applicable test standards. Verify dimensional stability after thermal cycling and assembly, inspect critical weld lines and confirm traceability through the "
+        },
+        {
+          "text": "quality and compliance",
+          "href": "/about/quality"
+        },
+        {
+          "text": " process. Where flame, smoke or regulatory requirements apply, request the documentation for the exact formulation and validate the finished component as required."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can ULTEM withstand 700°F in continuous service?",
+      "a": [
+        {
+          "text": "Do not use that as a service rating. Processing temperatures are much higher than many allowable service temperatures; use the grade-specific long-term performance data and validate the part."
+        }
+      ]
+    },
+    {
+      "q": "Is every ULTEM grade flame rated?",
+      "a": [
+        {
+          "text": "No single rating applies to all grades and thicknesses. Check the exact supplier listing and application standard."
+        }
+      ]
+    },
+    {
+      "q": "Can PEI replace metal in a high-temperature part?",
+      "a": [
+        {
+          "text": "Potentially, when creep, strength, stiffness, thermal expansion and the complete operating environment are validated."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "Send your component drawing, resin specification, temperature and load history, and required electrical or flame-performance documentation. SYNC can help evaluate material and tooling feasibility."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Explore thermoplastic injection molding",
+        "href": "/solutions/molding/thermoplastic-injection-molding"
+      },
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/molding/thermoplastic-injection-molding",
+    "/solutions/molding/thermoset-molding"
+  ]
+}
