@@ -236,7 +236,12 @@ function ArticleView({ article: a }: { article: TechArticle }) {
           </Link>
         }
         title={a.title}
-        image={{ src: a.hero.src, alt: a.hero.alt, position: "70% 50%" }}
+        image={{
+          src: a.hero.src,
+          alt: a.hero.alt,
+          position: "70% 50%",
+          describedBy: a.hero.caption ? "hero-caption" : undefined,
+        }}
         breadcrumb={[
           { label: "Home", href: "/" },
           HUB,
@@ -244,7 +249,20 @@ function ArticleView({ article: a }: { article: TechArticle }) {
         ]}
       />
 
-      <section className="py-14 sm:py-16">
+      {/* The package's photo caption, under the hero, in line with the
+          article text column. */}
+      {a.hero.caption && (
+        <Container>
+          <p
+            id="hero-caption"
+            className="max-w-3xl pt-3 text-[13px] italic leading-snug text-muted sm:text-sm"
+          >
+            {a.hero.caption}
+          </p>
+        </Container>
+      )}
+
+      <section className={a.hero.caption ? "pb-14 pt-10 sm:pb-16 sm:pt-12" : "py-14 sm:py-16"}>
         <Container>
           <div className="grid gap-12 lg:grid-cols-[minmax(0,1fr)_300px] lg:gap-16">
             <article className="min-w-0 max-w-3xl">

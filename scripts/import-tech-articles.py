@@ -4,26 +4,35 @@ Turn the client's Technical Center article packages (Word) into site content.
 
     python3 -I scripts/import-tech-articles.py "<folder with the LEG-*.docx files>"
 
-Each package has four parts; only part A is published:
+Each package has three or four parts; only part A is published:
 
     A / WEBSITE ARTICLE      the article: Title, byline "By SYNC Manufacturing
-                             |  <Category>", intro, Heading2 sections with
+                             |  <Category>", optionally the header photo on its
+                             own line (embedded picture; its Word alt text is
+                             the alt text) and an all-italic caption line under
+                             it, then the intro, Heading2 sections with
                              paragraphs, ListNumber/ListBullet items and tables,
                              "Frequently asked questions" (bold question + answer
                              in one paragraph), and a closing section whose last
                              line may be a link row ("Explore …  |  Request a quote")
     B / PUBLICATION BRIEF    label/value lines: article URL, SEO title, meta
-                             description, search terms, legacy URL
-    C / SOCIAL, D / LINKEDIN never used
+                             description, search terms, legacy URL (and, in
+                             packages with a photo, "Hero image" / "Alt text")
+    C / SOCIAL DISTRIBUTION  never used (older packages also have D / LINKEDIN)
 
-Writes src/content/technical/<slug>.json (one per article) and the generated
-import list src/content/technical/index.ts. The client's wording is kept
-exactly: the script refuses to write anything if a paragraph or run of part A
-would be lost or changed, or if text from parts B-D would end up on the page.
+Writes src/content/technical/<slug>.json (one per article), the generated
+import list src/content/technical/index.ts and, for packages with an embedded
+header photo, public/images/technical/<slug>.jpg (only rewritten when its
+bytes change). The client's wording is kept exactly: the script refuses to
+write anything if a paragraph or run of part A would be lost or changed
+(the photo caption included), or if text from parts B-D would end up on the
+page. Any other picture in part A is refused: inline images aren't supported.
 
-ARTICLES below maps each article ID to its publication date and header photo.
+ARTICLES below maps each article ID to its publication date and, optionally,
+a header photo that overrides the one embedded in the package.
 Re-run the script whenever the client sends revised packages.
 """
+import io
 import json
 import math
 import os
@@ -35,15 +44,17 @@ import xml.etree.ElementTree as ET
 from urllib.parse import urlsplit
 
 try:
-    from PIL import Image
+    from PIL import Image, ImageOps
 except ImportError:  # running with -I hides the user site-packages
     sys.path.append(site.getusersitepackages())
-    from PIL import Image
+    from PIL import Image, ImageOps
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 W = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
 R = "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}"
 PR = "{http://schemas.openxmlformats.org/package/2006/relationships}"
+DML = "{http://schemas.openxmlformats.org/drawingml/2006/main}"
+WP = "{http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing}"
 
 # The Technical Center categories, from the client's tracker ("Knowledge
 # Center Map"). Keep in step with src/lib/technical-categories.ts.
@@ -56,11 +67,14 @@ CATEGORIES = {
 }
 
 # One entry per article package. `published` is the date shown on the page
-# and in search results: these are the real publication dates (the first six
-# articles launched 2026-12-10). `hero` is a photo (path under public/) and alt
-# text describing that photo; the packages came without photos, so LEG-006,
-# -015 and -016 use the client's supplied photo and the others reuse existing
-# site photos.
+# and in search results: the first six articles launched 2026-12-10 with their
+# real dates; batch 2's dates are placeholders until it launches.
+# `hero` (optional) is a photo (path under public/) and alt text describing
+# that photo. It overrides the header photo embedded in the package; without
+# it the embedded photo is used (written to public/images/technical/<slug>.jpg),
+# and a package with neither fails. The first six came without photos, so
+# LEG-006, -015 and -016 use the client's supplied photo and the others reuse
+# existing site photos; batch 2 has its photos embedded.
 ARTICLES = {
     "LEG-001": dict(
         published="2026-12-10",
@@ -92,6 +106,18 @@ ARTICLES = {
         hero=("/images/landing/rubber-compounding/hero.jpg",
               "SYNC operator milling a sheet of rubber compound on a two-roll mill"),
     ),
+    # batch 2: preview only — set the real date at launch
+    "LEG-002": dict(published="2026-12-10"),
+    # batch 2: preview only — set the real date at launch
+    "LEG-003": dict(published="2026-12-10"),
+    # batch 2: preview only — set the real date at launch
+    "LEG-004": dict(published="2026-12-10"),
+    # batch 2: preview only — set the real date at launch
+    "LEG-012": dict(published="2026-12-10"),
+    # batch 2: preview only — set the real date at launch
+    "LEG-024": dict(published="2026-12-10"),
+    # batch 2: preview only — set the real date at launch
+    "LEG-025": dict(published="2026-12-10"),
 }
 
 QUOTE_HREF = "/contact#quote"
@@ -102,6 +128,12 @@ FAQ_HEADING = "frequently asked questions"
 BODY_STYLES = {"", "Normal", "BodyText", "ListParagraph"}
 # Elements inside a paragraph that carry no text and can be skipped.
 SKIP_IN_P = {"pPr", "bookmarkStart", "bookmarkEnd", "proofErr", "permStart", "permEnd"}
+# Pictures (DrawingML, VML, embedded objects).
+MEDIA_TAGS = {W + "drawing", W + "pict", W + "object"}
+# Header photos written from the packages: public/images/technical/<slug>.jpg
+HERO_DIR = ("images", "technical")
+HERO_MAX_W = 2000
+HERO_QUALITY = 82
 
 
 def fail(msg):
@@ -249,12 +281,50 @@ def numbering_formats(z):
     return out
 
 
+def has_media(el):
+    return any(x.tag in MEDIA_TAGS for x in el.iter())
+
+
+def embedded_image(p, z, rels_root, name):
+    """The picture in a picture-only paragraph of part A: its bytes, the
+    zip member they came from, and Word's alt text (docPr descr) and title."""
+    media = [x for x in p.iter() if x.tag in MEDIA_TAGS]
+    blips = list(p.iter(DML + "blip"))
+    if len(media) != 1 or media[0].tag != W + "drawing" or len(blips) != 1:
+        fail(f"{name}: the picture line in part A must hold exactly one inserted picture")
+    rid = blips[0].get(R + "embed")
+    if not rid or blips[0].get(R + "link"):
+        fail(f"{name}: the picture in part A is linked, not embedded in the document")
+    # Resolve only this id: the packages carry stale relationships.
+    rel = next((r for r in rels_root.iter(PR + "Relationship") if r.get("Id") == rid), None)
+    if rel is None:
+        fail(f"{name}: picture {rid} has no target in document.xml.rels")
+    target = rel.get("Target") or ""
+    if rel.get("TargetMode") == "External" or not rel.get("Type", "").endswith("/image"):
+        fail(f"{name}: picture {rid} is not an image stored in the document ({target!r})")
+    if (not target or target.startswith(("/", "\\")) or ".." in re.split(r"[\\/]", target)
+            or re.match(r"^[A-Za-z][A-Za-z0-9+.-]*:", target)):
+        fail(f"{name}: picture {rid} has an unsafe target {target!r}")
+    member = f"word/{target}"
+    if member not in z.namelist():
+        fail(f"{name}: picture {rid} points at {member}, which is not in the file")
+    doc_pr = next(p.iter(WP + "docPr"), None)
+    return {
+        "member": member,
+        "data": z.read(member),
+        "descr": norm(doc_pr.get("descr") or "") if doc_pr is not None else "",
+        "title": norm(doc_pr.get("title") or "") if doc_pr is not None else "",
+    }
+
+
 def read_package(path):
     """Split the document into parts A, B and C/D, as lists of items.
 
-    Items: ("p", style, runs, listkind) or ("table", rows) where rows is a
-    list of rows, each a list of cells, each a list of paragraph run lists.
+    Items: ("p", style, runs, listkind), ("image", embedded_image(...)) or
+    ("table", rows) where rows is a list of rows, each a list of cells, each a
+    list of paragraph run lists.
     """
+    name = os.path.basename(path)
     z = zipfile.ZipFile(path)
     root = ET.fromstring(z.read("word/document.xml"))
     rels_root = ET.fromstring(z.read("word/_rels/document.xml.rels"))
@@ -284,6 +354,13 @@ def read_package(path):
             if part == "B":
                 parts["B"].append(("p", para_style(el), brief_runs(el), None))
                 continue
+            if has_media(el):
+                if text:
+                    fail(f"{name}: a picture shares a line with text in part A ({text[:60]!r}); "
+                         f"inline images aren't supported yet, only the header photo on its "
+                         f"own line under the byline")
+                parts["A"].append(("image", embedded_image(el, z, rels_root, name)))
+                continue
             style = para_style(el)
             parts["A"].append(("p", style, para_runs(el, rels), list_kind(el, style, numfmt)))
         elif el.tag == W + "tbl":
@@ -291,6 +368,8 @@ def read_package(path):
                 cells = [norm("".join(x.text or "" for x in tc.iter(W + "t"))) for tc in el.iter(W + "tc")]
                 parts[part].extend(("p", "", [(c, False, False, None)], None) for c in cells)
                 continue
+            if has_media(el):
+                fail(f"{name}: a picture inside a table in part A; inline images aren't supported yet")
             rows = []
             for tr in el.findall(W + "tr"):
                 row = []
@@ -308,9 +387,9 @@ def read_package(path):
         elif part == "A":
             fail(f"unsupported element {el.tag} in part A")
     if not parts["A"]:
-        fail(f"{os.path.basename(path)}: no 'A / WEBSITE ARTICLE' part found")
+        fail(f"{name}: no 'A / WEBSITE ARTICLE' part found")
     if not parts["B"]:
-        fail(f"{os.path.basename(path)}: no 'B / PUBLICATION BRIEF' part found")
+        fail(f"{name}: no 'B / PUBLICATION BRIEF' part found")
     return parts
 
 
@@ -426,6 +505,31 @@ def parse_brief(items):
     return brief
 
 
+def is_caption(it):
+    """A line of text whose every non-empty run is italic (no links)."""
+    if it[0] != "p" or it[1] not in BODY_STYLES or it[3]:
+        return False
+    runs = [r for r in it[2] if r[0].strip()]
+    return bool(runs) and all(r[2] and not r[3] for r in runs)
+
+
+def encode_hero(art_id, data):
+    """The embedded photo as the site's JPEG: RGB, at most HERO_MAX_W wide
+    (never upscaled), progressive, no metadata. Returns (bytes, w, h)."""
+    try:
+        with Image.open(io.BytesIO(data)) as src_im:
+            im = ImageOps.exif_transpose(src_im).convert("RGB")
+    except Exception as e:  # noqa: BLE001 - any decoder error means a bad file
+        fail(f"{art_id}: the header photo could not be read ({e})")
+    if im.width > HERO_MAX_W:
+        im = im.resize((HERO_MAX_W, round(im.height * HERO_MAX_W / im.width)), Image.LANCZOS)
+    # Rebuild from raw pixels so no EXIF, ICC or comment travels along.
+    clean = Image.frombytes("RGB", im.size, im.tobytes())
+    out = io.BytesIO()
+    clean.save(out, "JPEG", quality=HERO_QUALITY, optimize=True, progressive=True)
+    return out.getvalue(), clean.width, clean.height
+
+
 def build(art_id, cfg, parts, routes, capabilities, article_paths):
     ctx = (routes, article_paths)
     items = parts["A"]
@@ -454,6 +558,32 @@ def build(art_id, cfg, parts, routes, capabilities, article_paths):
     if m.group(2) != category_name:
         fail(f"{art_id}: brief's category {m.group(2)!r} differs from the byline's {category_name!r}")
 
+    # Header photo embedded in part A: a picture-only line directly under the
+    # byline, optionally followed by an all-italic caption line.
+    image_at = [n for n, it in enumerate(items) if it[0] == "image"]
+    if len(image_at) > 1:
+        fail(f"{art_id}: {len(image_at)} pictures in part A; only one header photo, on its own "
+             f"line directly under the byline, is supported (inline images aren't supported yet)")
+    if image_at and image_at[0] != 2:
+        fail(f"{art_id}: a picture in part A that is not the header photo directly under the "
+             f"byline; inline images aren't supported yet")
+    embedded, consumed, skip = None, set(image_at), set()
+    if image_at:
+        img = items[2][1]
+        if not img["descr"]:
+            fail(f"{art_id}: the header photo has no alt text (in Word: Edit Alt Text)")
+        others = sorted(set(re.findall(r"LEG-\d+", img["title"])) - {art_id})
+        if others:
+            fail(f"{art_id}: the header photo's title {img['title']!r} names {', '.join(others)}; "
+                 f"a stale photo from a copied package?")
+        embedded = dict(img, caption=None)
+        if len(items) > 3 and is_caption(items[3]) and runs_text(items[3][2]):
+            embedded["caption"] = runs_text(items[3][2])
+            consumed.add(3)
+        if brief.get("Alt text") and norm(brief["Alt text"]) != img["descr"]:
+            print(f"WARNING {art_id}: the brief's Alt text {brief['Alt text']!r} differs from the "
+                  f"photo's alt text in Word {img['descr']!r}; using Word's")
+
     m = re.match(r"^https://syncmfg\.com/technical-center/([a-z0-9]+(?:-[a-z0-9]+)*)$", brief["Proposed article URL"])
     if not m:
         fail(f"{art_id}: proposed URL {brief['Proposed article URL']!r} is not https://syncmfg.com/technical-center/<slug>")
@@ -473,7 +603,9 @@ def build(art_id, cfg, parts, routes, capabilities, article_paths):
     sections = []  # (heading, items)
     intro = []
     cur = None
-    for it in items[2:]:
+    for n, it in enumerate(items[2:], 2):
+        if n in consumed:
+            continue
         if it[0] == "p" and it[1] == "Heading2":
             cur = (runs_text(it[2]), [])
             sections.append(cur)
@@ -596,6 +728,31 @@ def build(art_id, cfg, parts, routes, capabilities, article_paths):
     if not closing["body"]:
         fail(f"{art_id}: the closing section has no text")
 
+    # Header photo: ARTICLES `hero` wins over the embedded one.
+    hero_image = None
+    if cfg.get("hero"):
+        hero_src, hero_alt = cfg["hero"]
+        if embedded:
+            print(f"NOTE {art_id}: ARTICLES hero {hero_src} overrides the photo embedded in part A"
+                  + (" (its caption is not published either)" if embedded["caption"] else ""))
+            if embedded["caption"]:
+                skip.add(3)
+        hero_file = os.path.join(REPO, "public", hero_src.lstrip("/"))
+        if not os.path.isfile(hero_file):
+            fail(f"{art_id}: hero image {hero_src} does not exist")
+        with Image.open(hero_file) as im:
+            w, h = im.size
+        hero = {"src": hero_src, "alt": hero_alt, "width": w, "height": h}
+    elif embedded:
+        data, w, h = encode_hero(art_id, embedded["data"])
+        hero = {"src": "/" + "/".join(HERO_DIR + (f"{slug}.jpg",)), "alt": embedded["descr"],
+                "width": w, "height": h}
+        if embedded["caption"]:
+            hero["caption"] = embedded["caption"]
+        hero_image = data
+    else:
+        fail(f"{art_id}: no header photo: the package has none embedded and ARTICLES gives no hero")
+
     article = {
         "id": art_id,
         "slug": slug,
@@ -606,7 +763,7 @@ def build(art_id, cfg, parts, routes, capabilities, article_paths):
         "keywords": keywords,
         "legacy": {"title": brief["Legacy source"], "url": brief["Legacy URL"]},
         "published": cfg["published"],
-        "hero": None,
+        "hero": hero,
         "summary": summary,
         "readingMinutes": 0,
         "blocks": blocks,
@@ -624,7 +781,7 @@ def build(art_id, cfg, parts, routes, capabilities, article_paths):
 
     words = len(" ".join(content_strings(article)).split())
     article["readingMinutes"] = max(1, math.ceil(words / WORDS_PER_MINUTE))
-    return article, category_name
+    return article, category_name, hero_image, skip
 
 
 # ------------------------------------------------------------------ checks
@@ -639,6 +796,8 @@ def content_of(article):
 def content_strings(article):
     """Published text as one string per source paragraph, table cell or link."""
     out = [article["title"]]
+    if article["hero"].get("caption"):
+        out.append(article["hero"]["caption"])
     for b in article["blocks"]:
         if b["type"] == "p":
             out.append(plain(b["content"]))
@@ -657,11 +816,14 @@ def content_strings(article):
     return out
 
 
-def source_strings(items):
+def source_strings(items, skip=()):
     """Part A the same way, from the document: byline and FAQ heading are
-    structure (checked in build), link rows count one entry per label."""
+    structure (checked in build), link rows count one entry per label. The
+    header photo is not text; `skip` is a caption left out on purpose."""
     out = []
     for n, it in enumerate(items):
+        if it[0] == "image" or n in skip:
+            continue
         if it[0] == "table":
             for row in it[1]:
                 out += [norm(" ".join(runs_text(p) for p in cell)) for cell in row]
@@ -679,10 +841,10 @@ def source_strings(items):
     return out
 
 
-def source_runs(items):
+def source_runs(items, skip=()):
     out = []
     for n, it in enumerate(items):
-        if n == 1:  # byline: checked in build
+        if n == 1 or it[0] == "image" or n in skip:  # byline: checked in build
             continue
         if it[0] == "p" and it[1] == "Heading2" and runs_text(it[2]).lower() == FAQ_HEADING:
             continue  # rendered by the page as its FAQ heading
@@ -695,16 +857,16 @@ def source_runs(items):
     return out
 
 
-def verify(art_id, article, parts):
+def verify(art_id, article, parts, skip=()):
     items = parts["A"]
-    src = source_strings(items)
+    src = source_strings(items, skip)
     produced = content_strings(article)
     if sorted(src) != sorted(produced):
         lost = [t for t in src if t not in produced]
         extra = [t for t in produced if t not in src]
         fail(f"{art_id}: text mismatch\n lost: {lost[:5]}\n extra: {extra[:5]}")
     corpus = "\n".join(produced)
-    missing = [t for t in source_runs(items) if t not in corpus]
+    missing = [t for t in source_runs(items, skip) if t not in corpus]
     if missing:
         fail(f"{art_id}: runs missing from the output: {missing[:5]}")
     if article["category"] not in CATEGORIES.values() or runs_text(items[1][2]).split("|")[-1].strip() not in CATEGORIES:
@@ -745,7 +907,7 @@ def main(src):
         files[m.group(0)] = fn
     unknown = sorted(set(files) - set(ARTICLES))
     if unknown:
-        fail(f"no ARTICLES entry for {unknown}: add their date and photo at the top of this script")
+        fail(f"no ARTICLES entry for {unknown}: add their date (and photo, if not embedded) at the top of this script")
     missing = sorted(set(ARTICLES) - set(files))
     if missing:
         fail(f"no document for {missing} in {src}")
@@ -770,15 +932,24 @@ def main(src):
         cfg = ARTICLES[a]
         if not re.match(r"^\d{4}-\d{2}-\d{2}$", cfg["published"]):
             fail(f"{a}: published must be YYYY-MM-DD")
-        article, cat_name = build(a, cfg, parts, routes, capabilities, article_paths)
-        hero_src, hero_alt = cfg["hero"]
-        hero_file = os.path.join(REPO, "public", hero_src.lstrip("/"))
-        if not os.path.isfile(hero_file):
-            fail(f"{a}: hero image {hero_src} does not exist")
-        with Image.open(hero_file) as im:
-            w, h = im.size
-        article["hero"] = {"src": hero_src, "alt": hero_alt, "width": w, "height": h}
-        n_paras = verify(a, article, parts)
+        article, cat_name, hero_image, skip = build(a, cfg, parts, routes, capabilities, article_paths)
+        n_paras = verify(a, article, parts, skip)
+
+        hero_note = f"{article['hero']['src']} {article['hero']['width']}x{article['hero']['height']}"
+        if hero_image is not None:
+            dest = os.path.join(REPO, "public", *HERO_DIR, f"{article['slug']}.jpg")
+            old = None
+            if os.path.isfile(dest):
+                with open(dest, "rb") as f:
+                    old = f.read()
+            if old != hero_image:
+                os.makedirs(os.path.dirname(dest), exist_ok=True)
+                with open(dest, "wb") as f:
+                    f.write(hero_image)
+            hero_note += (f", {len(hero_image)} bytes, embedded photo "
+                          f"({'written' if old != hero_image else 'unchanged'})")
+        if article["hero"].get("caption"):
+            hero_note += f"\n         caption: {article['hero']['caption']}"
 
         with open(os.path.join(out_dir, f"{article['slug']}.json"), "w") as f:
             json.dump(article, f, indent=2, ensure_ascii=False)
@@ -795,7 +966,8 @@ def main(src):
               f"{counts['ol'] + counts['ul']} lists, {counts['table']} tables, {len(article['faq'])} FAQs, "
               f"{len(article['closing']['links'])} closing links | {article['readingMinutes']} min | "
               f"{n_paras} source paragraphs/cells matched word for word\n"
-              f"         related: {', '.join(article['relatedCapabilities']) or '-'}"
+              f"         related: {', '.join(article['relatedCapabilities']) or '-'}\n"
+              f"         hero: {hero_note}"
               + (f"\n         WARNING: {'; '.join(warn)}" if warn else ""))
 
     # Remove JSON left over from articles no longer in ARTICLES.
