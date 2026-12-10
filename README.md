@@ -93,9 +93,11 @@ python3 -I scripts/import-tech-articles.py "<folder with the LEG-*.docx files>"
 - **Parts C and D (social copy) are ignored.** The script fails if any text
   from B, C or D would reach the page.
 - **`ARTICLES` at the top of the script** gives each article ID its
-  `published` date and header photo (an existing site photo plus alt text,
-  since the packages have none). The dates are placeholders until the client
-  confirms go-live dates.
+  `published` date (the real publication date; the first six launched
+  2026-12-10) and header photo plus alt text, since the packages have none.
+  LEG-006, -015 and -016 use the client's photo
+  (`public/images/technical/precision-molding.jpg`); the others reuse
+  existing site photos.
 - The script refuses to write anything if a paragraph of part A would be lost
   or changed, a category isn't one of the five, a slug clashes with a category
   or another article, or an internal link points to a page that doesn't exist.

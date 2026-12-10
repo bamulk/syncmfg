@@ -19,10 +19,10 @@
   },
   "published": "2026-12-10",
   "hero": {
-    "src": "/images/heroes/contact.jpg",
-    "alt": "Engineer reviewing a part drawing beside molded rubber and plastic components",
-    "width": 1536,
-    "height": 1024
+    "src": "/images/technical/precision-molding.jpg",
+    "alt": "SYNC operator setting up an injection molding machine at its touchscreen control panel, with black molded parts on the bench and in a bin",
+    "width": 1445,
+    "height": 1088
   },
   "summary": "A molded clip can eliminate a screw. A living hinge can replace an entire assembly. A well-designed mounting boss can simplify installation. These seemingly small design features often deliver substantial value, but each introduces a different challenge for the mold, material and manufacturing process.",
   "readingMinutes": 4,

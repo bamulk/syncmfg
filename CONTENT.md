@@ -146,12 +146,13 @@ are live on the branch at `/technical-center`, word for word from part A of
 each package (README, "Technical Center"). Before launch:
 
 1. **Engineering sign-off is pending** for all six (each brief says so).
-2. **Dates:** all six show December 10, 2026 as a placeholder. Set the real
-   go-live dates in `ARTICLES` (scripts/import-tech-articles.py) and re-run.
-3. **Images are reused site photos** pending the client's own approved
-   photography (the briefs ask for specific shots). Several are AI-generated
-   (IMAGES.md): `contact`, `solutions-molding`,
-   `capabilities-thermoplastic-injection-molding`, and `about` on the hub.
+2. **Dates:** all six show December 10, 2026, their real launch date (set
+   in `ARTICLES`, scripts/import-tech-articles.py).
+3. **Images:** LEG-006, -015 and -016 use the client's photo
+   (`public/images/technical/precision-molding.jpg`). LEG-001, -022 and -023
+   reuse site photos pending the client's own approved photography (the
+   briefs ask for specific shots); the hub uses `about`, which is
+   AI-generated (IMAGES.md).
 4. **Legacy redirects are not set up.** The old articles live on
    southwestplastics.com and redco1.com, which are hosted elsewhere; each
    article's JSON keeps its legacy URL so a redirect map can be generated.

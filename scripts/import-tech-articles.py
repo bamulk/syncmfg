@@ -56,11 +56,11 @@ CATEGORIES = {
 }
 
 # One entry per article package. `published` is the date shown on the page
-# and in search results: "2026-12-10" is a placeholder for the preview and
-# MUST be set to each article's real go-live date before launch. `hero` is an
-# existing site photo (path under public/) and alt text describing that photo;
-# the packages came without photos, so these are stand-ins until the client
-# supplies approved ones.
+# and in search results: these are the real publication dates (the first six
+# articles launched 2026-12-10). `hero` is a photo (path under public/) and alt
+# text describing that photo; the packages came without photos, so LEG-006,
+# -015 and -016 use the client's supplied photo and the others reuse existing
+# site photos.
 ARTICLES = {
     "LEG-001": dict(
         published="2026-12-10",
@@ -69,18 +69,18 @@ ARTICLES = {
     ),
     "LEG-006": dict(
         published="2026-12-10",
-        hero=("/images/heroes/contact.jpg",
-              "Engineer reviewing a part drawing beside molded rubber and plastic components"),
+        hero=("/images/technical/precision-molding.jpg",
+              "SYNC operator setting up an injection molding machine at its touchscreen control panel, with black molded parts on the bench and in a bin"),
     ),
     "LEG-015": dict(
         published="2026-12-10",
-        hero=("/images/heroes/solutions-molding.jpg",
-              "Open multi-cavity mold seated on the platen of a molding press"),
+        hero=("/images/technical/precision-molding.jpg",
+              "Operator in a SYNC shirt running a SYNC Manufacturing injection molding machine from its touchscreen, with a bin of black molded parts in front"),
     ),
     "LEG-016": dict(
         published="2026-12-10",
-        hero=("/images/heroes/capabilities-thermoplastic-injection-molding.jpg",
-              "Injection molding machine with the mold open and white and blue molded plastic parts on the runner"),
+        hero=("/images/technical/precision-molding.jpg",
+              "SYNC operator at the touchscreen controls of an injection molding machine, beside a bench of black molded plastic parts and a bin of finished parts"),
     ),
     "LEG-022": dict(
         published="2026-12-10",

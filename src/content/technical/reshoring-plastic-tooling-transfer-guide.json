@@ -18,10 +18,10 @@
   },
   "published": "2026-12-10",
   "hero": {
-    "src": "/images/heroes/solutions-molding.jpg",
-    "alt": "Open multi-cavity mold seated on the platen of a molding press",
-    "width": 1536,
-    "height": 1024
+    "src": "/images/technical/precision-molding.jpg",
+    "alt": "Operator in a SYNC shirt running a SYNC Manufacturing injection molding machine from its touchscreen, with a bin of black molded parts in front",
+    "width": 1445,
+    "height": 1088
   },
   "summary": "A company decides to bring a molded component back to domestic production. The existing mold is available, the parts are already in the market and the annual demand is understood. On paper, the transition looks simple. In practice, the biggest risk may be what the company does not know about its own tool.",
   "readingMinutes": 4,

@@ -19,10 +19,10 @@
   },
   "published": "2026-12-10",
   "hero": {
-    "src": "/images/heroes/capabilities-thermoplastic-injection-molding.jpg",
-    "alt": "Injection molding machine with the mold open and white and blue molded plastic parts on the runner",
-    "width": 1536,
-    "height": 1024
+    "src": "/images/technical/precision-molding.jpg",
+    "alt": "SYNC operator at the touchscreen controls of an injection molding machine, beside a bench of black molded plastic parts and a bin of finished parts",
+    "width": 1445,
+    "height": 1088
   },
   "summary": "The most important decisions in an injection molding program often happen before a mold is built. A resin chosen for stiffness can change dimensional behavior. A wall added for strength can increase cycle time. A tolerance that appears harmless on a drawing can require more complex tooling or additional inspection.",
   "readingMinutes": 4,
