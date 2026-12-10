@@ -157,53 +157,54 @@ each package (README, "Technical Center"). Before launch:
    southwestplastics.com and redco1.com, which are hosted elsewhere; each
    article's JSON keeps its legacy URL so a redirect map can be generated.
 5. ~~Applications & Industries and Quality & Technical Standards have no
-   articles yet~~: batch 2 fills both (LEG-012, LEG-004), so they lose
-   noindex and join the sitemap automatically once batch 2 is live.
+   articles yet~~: batch 2 fills both (LEG-012, LEG-004), so they lost
+   noindex and joined the sitemap when batch 2 went live (2026-12-10).
 6. DRAFT copy written for the build: the hub intro, the empty-topic text,
    the sidebar and CTA band wording.
 
-## Technical Center batch 2 — 6 articles imported 2026-12-10 (preview only)
+## Technical Center batch 2 — 6 articles imported 2026-12-10 (live 2026-12-10)
 
 LEG-002 (ABS), -003 (Delrin/acetal), -004 (defense supplier qualification),
 -012 (medical device molding), -024 (transfer rubber molding) and -025
-(rubber compression molding), on branch `technical-center-batch2`, not live.
+(rubber compression molding), live 2026-12-10 (the client approved publishing
+them that day).
 These packages embed their header photo in part A; the importer publishes it
 with its alt text (README, "Technical Center"; photo provenance in IMAGES.md).
 The photo captions are not published per the client (Dec 10); photo notes
 belong in the brief.
-Before launch:
 
-1. **Client technical approval is pending** for all six (each brief:
-   "engineering sign-off and CMS release pending").
-2. **Dates are placeholders:** all six show December 10, 2026. Set the real
-   launch date in `ARTICLES` (scripts/import-tech-articles.py) and re-run.
-3. **Photos:** each brief asks to verify provenance/permissions (IMAGES.md
+1. **Dates:** all six show December 10, 2026, their real launch date (set
+   in `ARTICLES`, scripts/import-tech-articles.py).
+2. **Photos:** each brief asks to verify provenance/permissions (IMAGES.md
    quotes the notes); four name a preferred replacement image.
 
-## Technical Center batch 3 — 6 articles imported 2026-12-10 (preview only)
+## Technical Center batch 3 — 6 articles imported 2026-12-10 (live 2026-12-10)
 
 LEG-009 (Ryton/PPS), -010 (Ultem/PEI), -019 (replacing metal with engineered
 plastics), -026 (rubber material selection), NEW-002 (rubber-to-metal
 bonding design guidelines) and NEW-009 (rubber roller covering and
-refurbishment), on branch `technical-center-batch2`, not live. Same layout as
-batch 2 (embedded header photo, caption not published; photo provenance in
-IMAGES.md).
-Before launch:
+refurbishment), live 2026-12-10 (the client approved publishing them that
+day). Same layout as batch 2 (embedded header photo, caption not published;
+photo provenance in IMAGES.md).
 
-1. **Client technical approval is pending** for all six (each brief:
-   "engineering sign-off and CMS release pending").
-2. **Dates are placeholders:** all six show December 10, 2026. Set the real
-   launch date in `ARTICLES` (scripts/import-tech-articles.py) and re-run.
-3. **Photos:** each brief asks to verify provenance/permissions (IMAGES.md
+1. **Dates:** all six show December 10, 2026, their real launch date (set
+   in `ARTICLES`, scripts/import-tech-articles.py).
+2. **Photos:** each brief asks to verify provenance/permissions (IMAGES.md
    quotes the notes); LEG-009, -010 and -019 name a preferred replacement.
    Four repeat a batch 2 photo (LEG-009/-003, LEG-010/-002, LEG-019/-004,
    NEW-002/LEG-024), so each pair shares a header photo (listings show none).
-4. **NEW-002 and NEW-009 are new articles with no legacy URL to redirect.**
+3. **NEW-002 and NEW-009 are new articles with no legacy URL to redirect.**
    Their brief's "Legacy source" is the REDCO service page they draw on
    (redco1.com/services/rubber-to-metal-bonding,
    redco1.com/refurbishing-rubber-rollers); it is stored in the JSON like a
    legacy URL, so leave NEW-xxx out of any redirect map. LEG-019 and LEG-026
    are rewrites as usual (southwestplastics.com, redco1.com).
+4. **NEW-009's URL differs from its title — question to the client, no
+   answer yet.** The brief's URL is
+   `/technical-center/rubber-roller-covering-and-refurbishment`; the title is
+   "Rubber Roller Manufacturing and Recovering: Regrind, Recover or Replace?".
+   The article is live at that URL, so changing it later needs a redirect
+   from the old URL.
 
 ## Things invented that need a decision before launch
 

@@ -69,8 +69,9 @@ CATEGORIES = {
 }
 
 # One entry per article package. `published` is the date shown on the page
-# and in search results: the first six articles launched 2026-12-10 with their
-# real dates; batch 2's and batch 3's dates are placeholders until they launch.
+# and in search results. All dates here are real: the first six articles
+# launched 2026-12-10, and batches 2 and 3 launched 2026-12-10 too (client
+# approval the same day).
 # `hero` (optional) is a photo (path under public/) and alt text describing
 # that photo. It overrides the header photo embedded in the package; without
 # it the embedded photo is used (written to public/images/technical/<slug>.jpg),
@@ -109,29 +110,29 @@ ARTICLES = {
         hero=("/images/landing/rubber-compounding/hero.jpg",
               "SYNC operator milling a sheet of rubber compound on a two-roll mill"),
     ),
-    # batch 2: preview only — set the real date at launch
+    # batch 2: launched 2026-12-10 (real date)
     "LEG-002": dict(published="2026-12-10"),
-    # batch 2: preview only — set the real date at launch
+    # batch 2: launched 2026-12-10 (real date)
     "LEG-003": dict(published="2026-12-10"),
-    # batch 2: preview only — set the real date at launch
+    # batch 2: launched 2026-12-10 (real date)
     "LEG-004": dict(published="2026-12-10"),
-    # batch 2: preview only — set the real date at launch
+    # batch 2: launched 2026-12-10 (real date)
     "LEG-012": dict(published="2026-12-10"),
-    # batch 2: preview only — set the real date at launch
+    # batch 2: launched 2026-12-10 (real date)
     "LEG-024": dict(published="2026-12-10"),
-    # batch 2: preview only — set the real date at launch
+    # batch 2: launched 2026-12-10 (real date)
     "LEG-025": dict(published="2026-12-10"),
-    # batch 3: preview only — set the real date at launch
+    # batch 3: launched 2026-12-10 (real date)
     "LEG-009": dict(published="2026-12-10"),
-    # batch 3: preview only — set the real date at launch
+    # batch 3: launched 2026-12-10 (real date)
     "LEG-010": dict(published="2026-12-10"),
-    # batch 3: preview only — set the real date at launch
+    # batch 3: launched 2026-12-10 (real date)
     "LEG-019": dict(published="2026-12-10"),
-    # batch 3: preview only — set the real date at launch
+    # batch 3: launched 2026-12-10 (real date)
     "LEG-026": dict(published="2026-12-10"),
-    # batch 3: preview only — set the real date at launch
+    # batch 3: launched 2026-12-10 (real date)
     "NEW-002": dict(published="2026-12-10"),
-    # batch 3: preview only — set the real date at launch
+    # batch 3: launched 2026-12-10 (real date)
     "NEW-009": dict(published="2026-12-10"),
 }
 

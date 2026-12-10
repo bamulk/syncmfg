@@ -117,7 +117,7 @@ python3 -I scripts/import-tech-articles.py "<folder with the LEG-*.docx / NEW-*.
   (`public/images/technical/precision-molding.jpg`); the others reuse
   existing site photos. Batch 2 (LEG-002, -003, -004, -012, -024, -025) and
   batch 3 (LEG-009, -010, -019, -026, NEW-002, NEW-009) use their embedded
-  photos and have placeholder dates until they launch.
+  photos; both batches went live 2026-12-10 with real dates.
 - The script refuses to write anything if a paragraph of part A would be lost
   or changed, a category isn't one of the five, a slug clashes with a category
   or another article, or an internal link points to a page that doesn't exist.
