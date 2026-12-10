@@ -9,8 +9,10 @@ Each package has three or four parts; only part A is published:
     A / WEBSITE ARTICLE      the article: Title, byline "By SYNC Manufacturing
                              |  <Category>", optionally the header photo on its
                              own line (embedded picture; its Word alt text is
-                             the alt text) and an all-italic caption line under
-                             it, then the intro, Heading2 sections with
+                             the alt text) and optionally an all-italic caption
+                             line under it (internal, never published: client
+                             decision 2026-12-10; photo notes belong in part B),
+                             then the intro, Heading2 sections with
                              paragraphs, ListNumber/ListBullet items and tables,
                              "Frequently asked questions" (bold question + answer
                              in one paragraph), and a closing section whose last
@@ -25,8 +27,8 @@ import list src/content/technical/index.ts and, for packages with an embedded
 header photo, public/images/technical/<slug>.jpg (only rewritten when its
 bytes change). The client's wording is kept exactly: the script refuses to
 write anything if a paragraph or run of part A would be lost or changed
-(the photo caption included), or if text from parts B-D would end up on the
-page. Any other picture in part A is refused: inline images aren't supported.
+(the photo caption excepted: it is internal and dropped on purpose), or if
+text from parts B-D would end up on the page. Any other picture in part A is refused: inline images aren't supported.
 
 ARTICLES below maps each article ID to its publication date and, optionally,
 a header photo that overrides the one embedded in the package.
@@ -572,7 +574,10 @@ def build(art_id, cfg, parts, routes, capabilities, article_paths):
         fail(f"{art_id}: brief's category {m.group(2)!r} differs from the byline's {category_name!r}")
 
     # Header photo embedded in part A: a picture-only line directly under the
-    # byline, optionally followed by an all-italic caption line.
+    # byline, optionally followed by an all-italic caption line. The caption is
+    # internal, not published (client decision 2026-12-10): it is recognised so
+    # it isn't taken for the intro, then dropped and left out of the
+    # word-for-word check on both sides.
     image_at = [n for n, it in enumerate(items) if it[0] == "image"]
     if len(image_at) > 1:
         fail(f"{art_id}: {len(image_at)} pictures in part A; only one header photo, on its own "
@@ -589,10 +594,11 @@ def build(art_id, cfg, parts, routes, capabilities, article_paths):
         if others:
             fail(f"{art_id}: the header photo's title {img['title']!r} names {', '.join(others)}; "
                  f"a stale photo from a copied package?")
-        embedded = dict(img, caption=None)
+        embedded = dict(img, caption=False)
         if len(items) > 3 and is_caption(items[3]) and runs_text(items[3][2]):
-            embedded["caption"] = runs_text(items[3][2])
+            embedded["caption"] = True
             consumed.add(3)
+            skip.add(3)
         if brief.get("Alt text") and norm(brief["Alt text"]) != img["descr"]:
             print(f"WARNING {art_id}: the brief's Alt text {brief['Alt text']!r} differs from the "
                   f"photo's alt text in Word {img['descr']!r}; using Word's")
@@ -746,10 +752,7 @@ def build(art_id, cfg, parts, routes, capabilities, article_paths):
     if cfg.get("hero"):
         hero_src, hero_alt = cfg["hero"]
         if embedded:
-            print(f"NOTE {art_id}: ARTICLES hero {hero_src} overrides the photo embedded in part A"
-                  + (" (its caption is not published either)" if embedded["caption"] else ""))
-            if embedded["caption"]:
-                skip.add(3)
+            print(f"NOTE {art_id}: ARTICLES hero {hero_src} overrides the photo embedded in part A")
         hero_file = os.path.join(REPO, "public", hero_src.lstrip("/"))
         if not os.path.isfile(hero_file):
             fail(f"{art_id}: hero image {hero_src} does not exist")
@@ -760,8 +763,6 @@ def build(art_id, cfg, parts, routes, capabilities, article_paths):
         data, w, h = encode_hero(art_id, embedded["data"])
         hero = {"src": "/" + "/".join(HERO_DIR + (f"{slug}.jpg",)), "alt": embedded["descr"],
                 "width": w, "height": h}
-        if embedded["caption"]:
-            hero["caption"] = embedded["caption"]
         hero_image = data
     else:
         fail(f"{art_id}: no header photo: the package has none embedded and ARTICLES gives no hero")
@@ -809,8 +810,6 @@ def content_of(article):
 def content_strings(article):
     """Published text as one string per source paragraph, table cell or link."""
     out = [article["title"]]
-    if article["hero"].get("caption"):
-        out.append(article["hero"]["caption"])
     for b in article["blocks"]:
         if b["type"] == "p":
             out.append(plain(b["content"]))
@@ -832,7 +831,8 @@ def content_strings(article):
 def source_strings(items, skip=()):
     """Part A the same way, from the document: byline and FAQ heading are
     structure (checked in build), link rows count one entry per label. The
-    header photo is not text; `skip` is a caption left out on purpose."""
+    header photo is not text; `skip` is the photo caption, internal and
+    never published (client decision 2026-12-10)."""
     out = []
     for n, it in enumerate(items):
         if it[0] == "image" or n in skip:
@@ -961,8 +961,8 @@ def main(src):
                     f.write(hero_image)
             hero_note += (f", {len(hero_image)} bytes, embedded photo "
                           f"({'written' if old != hero_image else 'unchanged'})")
-        if article["hero"].get("caption"):
-            hero_note += f"\n         caption: {article['hero']['caption']}"
+        if 3 in skip:
+            hero_note += "\n         caption not published, per client"
 
         with open(os.path.join(out_dir, f"{article['slug']}.json"), "w") as f:
             json.dump(article, f, indent=2, ensure_ascii=False)

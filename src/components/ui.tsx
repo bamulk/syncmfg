@@ -121,13 +121,7 @@ export function Button({
   );
 }
 
-export type HeroImageProp = {
-  src: string;
-  alt: string;
-  position?: string;
-  /** id of an element describing the photo (e.g. a caption under the hero) */
-  describedBy?: string;
-};
+export type HeroImageProp = { src: string; alt: string; position?: string };
 
 export function PageHero({
   eyebrow,
@@ -157,7 +151,6 @@ export function PageHero({
           <Image
             src={image.src}
             alt={image.alt}
-            aria-describedby={image.describedBy}
             fill
             priority
             sizes="(min-width: 1024px) 62vw, 100vw"
@@ -229,7 +222,6 @@ export function PageHero({
           <Image
             src={image.src}
             alt={image.alt}
-            aria-describedby={image.describedBy}
             fill
             priority
             sizes="100vw"

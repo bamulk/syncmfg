@@ -21,8 +21,7 @@
     "src": "/images/technical/replacing-metal-with-engineered-plastics.jpg",
     "alt": "Illustrative guarded industrial manufacturing cell.",
     "width": 1050,
-    "height": 1400,
-    "caption": "Illustrative manufacturing cell; not the equipment or component from the historical case study."
+    "height": 1400
   },
   "summary": "A metal component may work perfectly yet still be expensive to make because it requires casting, machining, corrosion protection and assembly. An engineered polymer can sometimes consolidate those operations into a single molded part. But a direct copy of the metal geometry is rarely the best approach.",
   "readingMinutes": 4,

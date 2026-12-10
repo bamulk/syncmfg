@@ -57,7 +57,8 @@ LEG-002, -003, -004 and -012 briefs name a preferred replacement image if one
 is approved, as do LEG-009, -010 and -019. Four batch 3 photos repeat a batch 2
 picture (LEG-009/LEG-003, LEG-010/LEG-002, LEG-019/LEG-004, NEW-002/LEG-024),
 so each pair has the same header photo (and social-share image); the hub
-and topic listings show no photos.
+and topic listings show no photos. Captions under the photos in the packages
+are not published per the client (Dec 10); photo notes belong in the brief.
 
 Image URLs carry a `?v=<hash>` of the file, so replacing a photo under the same
 name shows up immediately.

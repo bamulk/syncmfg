@@ -82,7 +82,7 @@ python3 -I scripts/import-tech-articles.py "<folder with the LEG-*.docx / NEW-*.
 ```
 
 - **Only part "A / WEBSITE ARTICLE" is published:** the title (H1), the
-  byline's category, the header photo (if embedded), its caption, the intro, the Heading2 sections with their paragraphs,
+  byline's category, the header photo (if embedded), the intro, the Heading2 sections with their paragraphs,
   lists and tables (first row = header), "Frequently asked questions" (bold
   question + answer in one paragraph) and the closing section with its link
   row ("Explore …  |  Request a quote"; "Request a quote" goes to the RFQ
@@ -100,15 +100,18 @@ python3 -I scripts/import-tech-articles.py "<folder with the LEG-*.docx / NEW-*.
   metadata, at most 2000px wide; rewritten only when the bytes change) and
   uses Word's alt text (Edit Alt Text) as the alt text; it warns if the
   brief's "Alt text" line differs. An all-italic line right under the photo is
-  its caption: published under the hero and checked word for word like the
-  rest. The script fails if the photo has no alt text, if its Word title names
-  another article ID (a stale photo from a copied package), or if part A has
-  any other picture (inline images aren't supported yet).
+  its caption: captions are not published per the client (Dec 10), so the
+  script drops it (noting "caption not published, per client") and leaves it
+  out of the word-for-word check; photo notes belong in the brief. A package
+  with no caption works the same. The script fails if the photo has no alt
+  text, if its Word title names another article ID (a stale photo from a
+  copied package), or if part A has any other picture (inline images aren't
+  supported yet).
 - **Parts C and D (social copy) are ignored** (newer packages have only C).
   The script fails if any text from B, C or D would reach the page.
 - **`ARTICLES` at the top of the script** gives each article ID its
   `published` date and, optionally, a `hero` photo plus alt text, which
-  overrides an embedded photo (and drops its caption); with neither the script
+  overrides an embedded photo; with neither the script
   fails. The first six launched 2026-12-10 with real dates and came without
   photos: LEG-006, -015 and -016 use the client's photo
   (`public/images/technical/precision-molding.jpg`); the others reuse

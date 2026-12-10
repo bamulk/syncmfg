@@ -53,14 +53,7 @@ export type TechArticle = {
   legacy: { title: string; url: string };
   /** YYYY-MM-DD, set in the importer's ARTICLES config */
   published: string;
-  hero: {
-    src: string;
-    alt: string;
-    width: number;
-    height: number;
-    /** Caption under the photo in the package (published text, verbatim) */
-    caption?: string;
-  };
+  hero: { src: string; alt: string; width: number; height: number };
   /** First intro paragraph, for cards */
   summary: string;
   readingMinutes: number;

@@ -21,8 +21,7 @@
     "src": "/images/technical/rubber-to-metal-bonding-design-guidelines.jpg",
     "alt": "Assortment of molded elastomer components with metal inserts, flanges and sleeves.",
     "width": 1024,
-    "height": 682,
-    "caption": "Examples of molded component geometries combining elastomer and metal."
+    "height": 682
   },
   "summary": "A vibration isolator needs a flexible element to absorb movement and a rigid attachment to transfer load. A seal may need a steel ring to hold its shape, while a valve component may need an elastomer surface over a metal core. In each case the interface between materials is often the critical design feature.",
   "readingMinutes": 4,

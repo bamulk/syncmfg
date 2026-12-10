@@ -21,8 +21,7 @@
     "src": "/images/technical/medical-device-custom-molding-manufacturing.jpg",
     "alt": "Gray molded tethered cap shapes arranged on a metal surface.",
     "width": 1670,
-    "height": 941,
-    "caption": "Illustrative molded component geometries; no medical-grade, patient-contact or sterile status is represented."
+    "height": 941
   },
   "summary": "A molded component used in a medical device needs more than dimensional accuracy on the day it is produced. It may need to withstand repeated cleaning, contact with a specified fluid, a sterilization process or a carefully controlled assembly sequence. It also needs to remain available when the device manufacturer requires it, without uncontrolled material or process changes.",
   "readingMinutes": 4,

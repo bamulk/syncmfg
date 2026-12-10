@@ -167,8 +167,10 @@ each package (README, "Technical Center"). Before launch:
 LEG-002 (ABS), -003 (Delrin/acetal), -004 (defense supplier qualification),
 -012 (medical device molding), -024 (transfer rubber molding) and -025
 (rubber compression molding), on branch `technical-center-batch2`, not live.
-These packages embed their header photo and a caption in part A; the importer
-publishes both (README, "Technical Center"; photo provenance in IMAGES.md).
+These packages embed their header photo in part A; the importer publishes it
+with its alt text (README, "Technical Center"; photo provenance in IMAGES.md).
+The photo captions are not published per the client (Dec 10); photo notes
+belong in the brief.
 Before launch:
 
 1. **Client technical approval is pending** for all six (each brief:
@@ -177,13 +179,6 @@ Before launch:
    launch date in `ARTICLES` (scripts/import-tech-articles.py) and re-run.
 3. **Photos:** each brief asks to verify provenance/permissions (IMAGES.md
    quotes the notes); four name a preferred replacement image.
-4. **Captions that read like internal notes — question out to the client.**
-   LEG-024: "Representative molded and bonded component geometries. Specific
-   molding process and publication permissions require confirmation." LEG-025:
-   "Representative molded component geometries. Specific molding process and
-   publication permissions require confirmation." They are published verbatim
-   as the photo captions; a revised package with final wording (or
-   confirmed permissions) fixes them on re-import.
 
 ## Technical Center batch 3 — 6 articles imported 2026-12-10 (preview only)
 
@@ -191,7 +186,8 @@ LEG-009 (Ryton/PPS), -010 (Ultem/PEI), -019 (replacing metal with engineered
 plastics), -026 (rubber material selection), NEW-002 (rubber-to-metal
 bonding design guidelines) and NEW-009 (rubber roller covering and
 refurbishment), on branch `technical-center-batch2`, not live. Same layout as
-batch 2 (embedded header photo + caption; photo provenance in IMAGES.md).
+batch 2 (embedded header photo, caption not published; photo provenance in
+IMAGES.md).
 Before launch:
 
 1. **Client technical approval is pending** for all six (each brief:
