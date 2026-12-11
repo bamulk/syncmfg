@@ -80,8 +80,8 @@ notes are quoted because they are still open with the client.
 | `kiss-cutting-adhesive-backed-gaskets.jpg` | embedded in the NEW-023 package (IMG-043). Brief: "Apparent source photograph; exact adhesive and liner construction unverified. Confirm rights before publication." | NEW-023 | 1024×682 |
 | `first-article-inspection-molded-components.jpg` | embedded in the NEW-024 package (IMG-017). Brief: "Source photo illustrates a batch of components, not an inspection being performed. No first article or approval status implied. Confirm permission." | NEW-024 | 1024×768 |
 
-Batches 4–8 (the last 30 rows, LEG-005 to NEW-024) are **preview only**:
-imported 2026-12-10 on branch `technical-center-batch4`, not live.
+Batches 4–8 (the last 30 rows, LEG-005 to NEW-024) are live since
+2026-12-10 with real dates.
 
 The 42 embedded photos (batches 2 to 8) are written by `scripts/import-tech-articles.py`
 (re-encoded: JPEG quality 82, progressive, no metadata, at most 2000px wide);

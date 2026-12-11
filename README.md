@@ -127,8 +127,7 @@ python3 -I scripts/import-tech-articles.py "<folder with the LEG-*.docx / NEW-*.
   batch 3 (LEG-009, -010, -019, -026, NEW-002, NEW-009) use their embedded
   photos; both batches went live 2026-12-10 with real dates. Batches 4–8 (30
   articles, LEG-005 to NEW-024; CONTENT.md) use their embedded photos too and
-  are preview only: their 2026-12-10 is a placeholder, set the real date at
-  launch.
+  went live 2026-12-10 with real dates.
 - The script refuses to write anything if a paragraph of part A would be lost
   or changed, a category isn't one of the five, a slug clashes with a category
   or another article, or an internal link points to a page that doesn't exist.

@@ -73,10 +73,9 @@ CATEGORIES = {
 }
 
 # One entry per article package. `published` is the date shown on the page
-# and in search results. The first six articles and batches 2 and 3 have real
-# dates (all launched 2026-12-10, client approval the same day). Batches 4-8
-# (the 30 entries at the end) are preview only: their 2026-12-10 is a
-# placeholder, so set the real date at launch.
+# and in search results. All dates are real: the first six articles launched
+# 2026-12-10, and batches 2-3 and 4-8 (the 30 entries at the end) launched
+# the same day (client approval the same day).
 # `hero` (optional) is a photo (path under public/) and alt text describing
 # that photo. It overrides the header photo embedded in the package; without
 # it the embedded photo is used (written to public/images/technical/<slug>.jpg),
@@ -139,65 +138,36 @@ ARTICLES = {
     "NEW-002": dict(published="2026-12-10"),
     # batch 3: launched 2026-12-10 (real date)
     "NEW-009": dict(published="2026-12-10"),
-    # batches 4–8: preview only — set the real date at launch
+    # batches 4–8: live 2026-12-10
     "LEG-005": dict(published="2026-12-10"),
-    # batches 4–8: preview only — set the real date at launch
     "LEG-007": dict(published="2026-12-10"),
-    # batches 4–8: preview only — set the real date at launch
     "LEG-008": dict(published="2026-12-10"),
-    # batches 4–8: preview only — set the real date at launch
     "LEG-011": dict(published="2026-12-10"),
-    # batches 4–8: preview only — set the real date at launch
     "LEG-013": dict(published="2026-12-10"),
-    # batches 4–8: preview only — set the real date at launch
     "LEG-014": dict(published="2026-12-10"),
-    # batches 4–8: preview only — set the real date at launch
     "LEG-017": dict(published="2026-12-10"),
-    # batches 4–8: preview only — set the real date at launch
     "LEG-018": dict(published="2026-12-10"),
-    # batches 4–8: preview only — set the real date at launch
     "NEW-001": dict(published="2026-12-10"),
-    # batches 4–8: preview only — set the real date at launch
     "NEW-003": dict(published="2026-12-10"),
-    # batches 4–8: preview only — set the real date at launch
     "NEW-004": dict(published="2026-12-10"),
-    # batches 4–8: preview only — set the real date at launch
     "NEW-005": dict(published="2026-12-10"),
-    # batches 4–8: preview only — set the real date at launch
     "NEW-006": dict(published="2026-12-10"),
-    # batches 4–8: preview only — set the real date at launch
     "NEW-007": dict(published="2026-12-10"),
-    # batches 4–8: preview only — set the real date at launch
     "NEW-008": dict(published="2026-12-10"),
-    # batches 4–8: preview only — set the real date at launch
     "NEW-010": dict(published="2026-12-10"),
-    # batches 4–8: preview only — set the real date at launch
     "NEW-011": dict(published="2026-12-10"),
-    # batches 4–8: preview only — set the real date at launch
     "NEW-012": dict(published="2026-12-10"),
-    # batches 4–8: preview only — set the real date at launch
     "NEW-013": dict(published="2026-12-10"),
-    # batches 4–8: preview only — set the real date at launch
     "NEW-014": dict(published="2026-12-10"),
-    # batches 4–8: preview only — set the real date at launch
     "NEW-015": dict(published="2026-12-10"),
-    # batches 4–8: preview only — set the real date at launch
     "NEW-016": dict(published="2026-12-10"),
-    # batches 4–8: preview only — set the real date at launch
     "NEW-017": dict(published="2026-12-10"),
-    # batches 4–8: preview only — set the real date at launch
     "NEW-018": dict(published="2026-12-10"),
-    # batches 4–8: preview only — set the real date at launch
     "NEW-019": dict(published="2026-12-10"),
-    # batches 4–8: preview only — set the real date at launch
     "NEW-020": dict(published="2026-12-10"),
-    # batches 4–8: preview only — set the real date at launch
     "NEW-021": dict(published="2026-12-10"),
-    # batches 4–8: preview only — set the real date at launch
     "NEW-022": dict(published="2026-12-10"),
-    # batches 4–8: preview only — set the real date at launch
     "NEW-023": dict(published="2026-12-10"),
-    # batches 4–8: preview only — set the real date at launch
     "NEW-024": dict(published="2026-12-10"),
 }
 

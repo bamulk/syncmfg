@@ -206,9 +206,9 @@ photo provenance in IMAGES.md).
    The article is live at that URL, so changing it later needs a redirect
    from the old URL.
 
-## Technical Center batches 4–8 — 30 articles imported 2026-12-10 (preview only, NOT live)
+## Technical Center batches 4–8 — 30 articles, LIVE 2026-12-10
 
-On branch `technical-center-batch4`, not merged or deployed. Same layout as
+Approved for launch 2026-12-10 (branch `technical-center-batch4`). Same layout as
 batches 2 and 3 (embedded header photo, no caption in these packages; photo
 provenance in IMAGES.md).
 
@@ -220,9 +220,8 @@ provenance in IMAGES.md).
 | Applications & Industries | LEG-005, -007, -008, -014, NEW-008, -010, -021, -022 | 10 |
 | Quality & Technical Standards | NEW-012, -013, -017, -024 | 5 |
 
-1. **Dates are placeholders.** All 30 show December 10, 2026 (`ARTICLES` in
-   scripts/import-tech-articles.py, marked "preview only"); set the real
-   date of each batch when it is approved.
+1. **Dates are real.** All 30 show December 10, 2026 (`ARTICLES` in
+   scripts/import-tech-articles.py), the day they were approved and launched.
 2. **Engineering sign-off is pending** for all 30 (each brief's Status line).
 3. **Legacy redirects.** Only the eight LEG articles have a real legacy URL
    (all southwestplastics.com), the sources for a future redirect map:
