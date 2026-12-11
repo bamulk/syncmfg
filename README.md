@@ -137,8 +137,10 @@ Output is `src/content/technical/<slug>.json` plus the generated import list
 `src/content/technical/index.ts`, read by `src/lib/technical.ts`. Both are
 generated: don't edit them by hand, change the document and re-run. To add an
 article, put its package in the folder, add an `ARTICLES` entry and re-run;
-its page, topic listing, hub card and sitemap row follow. The five categories
-live in `src/lib/technical-categories.ts` (and the script's `CATEGORIES`).
+its page, topic listing and sitemap row follow. The hub groups articles by
+topic: a jump row of topic links, then each topic's three newest cards and a
+"View all n" link to its topic page. The five categories live in
+`src/lib/technical-categories.ts` (and the script's `CATEGORIES`).
 
 ## Brand tokens
 

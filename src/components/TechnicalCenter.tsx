@@ -2,15 +2,12 @@ import Link from "next/link";
 import { Fragment } from "react";
 import {
   articlePath,
-  articlesIn,
   getCategory,
-  type Category,
   type Inline,
   type TechArticle,
   type TechBlock,
 } from "@/lib/technical";
 import { ArrowIcon } from "./Icons";
-import ShowMoreList from "./ShowMoreList";
 import { Card } from "./ui";
 
 /**
@@ -173,8 +170,17 @@ function Table({
   );
 }
 
-/** Card for an article list. Heading level 3: lists sit under an h2. */
-export function ArticleCard({ article }: { article: TechArticle }) {
+/** Title heading level of a card: 3 under an h2 (default), 4 under an h3. */
+type CardHeading = "h3" | "h4";
+
+/** Card for an article list. Heading level 3 unless `heading` says otherwise. */
+export function ArticleCard({
+  article,
+  heading: Heading = "h3",
+}: {
+  article: TechArticle;
+  heading?: CardHeading;
+}) {
   const category = getCategory(article.category);
   return (
     <Card href={articlePath(article)} className="flex h-full flex-col">
@@ -183,10 +189,10 @@ export function ArticleCard({ article }: { article: TechArticle }) {
           {category.name}
         </p>
       )}
-      <h3 className="mt-3 text-lg font-bold leading-snug text-navy group-hover:text-blue">
+      <Heading className="mt-3 text-lg font-bold leading-snug text-navy group-hover:text-blue">
         {article.title}
-      </h3>
-      <p className="mt-3 text-[15px] leading-relaxed text-muted">
+      </Heading>
+      <p className="mt-3 line-clamp-3 text-[15px] leading-relaxed text-muted">
         {article.summary}
       </p>
       <p className="mt-auto flex items-center justify-between gap-4 pt-5 text-sm">
@@ -200,52 +206,24 @@ export function ArticleCard({ article }: { article: TechArticle }) {
   );
 }
 
-/** `initial`: show that many cards, with a "Show all" button for the rest. */
 export function ArticleGrid({
   items,
-  initial,
+  heading,
 }: {
   items: TechArticle[];
-  initial?: number;
+  heading?: CardHeading;
 }) {
-  const className = "grid gap-5 sm:grid-cols-2 lg:grid-cols-3";
-  const cards = items.map((a) => (
-    <li key={a.slug}>
-      <ArticleCard article={a} />
-    </li>
-  ));
-  if (initial === undefined) return <ul className={className}>{cards}</ul>;
   return (
-    <ShowMoreList initial={initial} noun="articles" className={className}>
-      {cards}
-    </ShowMoreList>
+    <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      {items.map((a) => (
+        <li key={a.slug}>
+          <ArticleCard article={a} heading={heading} />
+        </li>
+      ))}
+    </ul>
   );
 }
 
 export function countLabel(n: number) {
   return n === 0 ? "Coming soon" : `${n} article${n === 1 ? "" : "s"}`;
-}
-
-/** Topic card for the hub: name, purpose, article count. */
-export function CategoryCard({ category }: { category: Category }) {
-  const n = articlesIn(category.slug).length;
-  return (
-    <Card href={category.path} className="flex h-full flex-col">
-      <h3 className="text-lg font-bold leading-snug text-navy group-hover:text-blue">
-        {category.name}
-      </h3>
-      <p className="mt-2 text-[15px] leading-relaxed text-muted">
-        {category.purpose}
-      </p>
-      <p className="mt-auto pt-5 text-sm">
-        <span
-          className={`inline-flex rounded-full px-2.5 py-1 text-xs font-semibold ${
-            n === 0 ? "bg-surface text-gray-metal" : "bg-[#eaf2fb] text-blue"
-          }`}
-        >
-          {countLabel(n)}
-        </span>
-      </p>
-    </Card>
-  );
 }
