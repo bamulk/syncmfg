@@ -149,7 +149,14 @@ ARTICLES = {
     "LEG-018": dict(published="2026-12-10"),
     "NEW-001": dict(published="2026-12-10"),
     "NEW-003": dict(published="2026-12-10"),
-    "NEW-004": dict(published="2026-12-10"),
+    # NEW-004 and NEW-021: client replacement photos (sent 2026-12-11) override
+    # the embedded ones (NEW-004's was 500x500; NEW-021's showed another
+    # company's brand).
+    "NEW-004": dict(
+        published="2026-12-10",
+        hero=("/images/technical/plastic-components-orange-teal.jpg",
+              "Two injection-molded plastic components with ribbed cylindrical walls and internal partitions, one orange and one teal, on a brushed steel surface"),
+    ),
     "NEW-005": dict(published="2026-12-10"),
     "NEW-006": dict(published="2026-12-10"),
     "NEW-007": dict(published="2026-12-10"),
@@ -165,7 +172,11 @@ ARTICLES = {
     "NEW-018": dict(published="2026-12-10"),
     "NEW-019": dict(published="2026-12-10"),
     "NEW-020": dict(published="2026-12-10"),
-    "NEW-021": dict(published="2026-12-10"),
+    "NEW-021": dict(
+        published="2026-12-10",
+        hero=("/images/technical/molded-rubber-components-assortment.jpg",
+              "Assortment of molded rubber and plastic components, including a square flanged rubber diaphragm, seals, grommets and bushings, on a brushed steel surface"),
+    ),
     "NEW-022": dict(published="2026-12-10"),
     "NEW-023": dict(published="2026-12-10"),
     "NEW-024": dict(published="2026-12-10"),

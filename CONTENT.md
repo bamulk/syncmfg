@@ -244,9 +244,12 @@ provenance in IMAGES.md).
    The importer treats it as a one-button row, so each article shows one
    "Request a quote" button (to the RFQ form, /contact#quote) rather than a
    text link plus the page's own button.
-5. **Photos:** many repeat (IMAGES.md lists the groups); NEW-004's is only
-   500×500; NEW-021's shows another maker's name ("HILLS McCANNA") and its
-   brief asks for permission or a replacement.
+5. **Photos:** many repeat (IMAGES.md lists the groups). Resolved
+   2026-12-11: the client sent replacement photos for NEW-004 (its embedded
+   photo was only 500×500) and NEW-021 (its embedded photo showed another
+   maker's name, "HILLS McCANNA"); both are set in `ARTICLES`. The
+   replacements are pictures already on the site: NEW-004 now shares
+   LEG-008's header photo and NEW-021 shares LEG-005's.
 6. LEG-014's SEO title is 62 characters (the importer warns above 60).
 
 ## Things invented that need a decision before launch

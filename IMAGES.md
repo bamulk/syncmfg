@@ -59,7 +59,7 @@ notes are quoted because they are still open with the client.
 | `evolution-plastic-injection-molding-technology.jpg` | embedded in the LEG-018 package (IMG-004, the same picture as LEG-003's and LEG-009's). Brief: "Enhanced representative manufacturing environment; not a historical photograph or evidence of specific machine technology." | LEG-018 | 1448×1086 |
 | `compression-vs-transfer-vs-injection-rubber-molding.jpg` | embedded in the NEW-001 package ("Premium Industrial Rubber Components Shot", the same picture as LEG-026's and as the rubber molding landing page hero LEG-022 uses). Brief: "Illustrative marketing image from supplied library; verify geometry and publication suitability. No specific molding process inferred." | NEW-001 | 1672×941 |
 | `pfas-free-elastomer-alternatives.jpg` | embedded in the NEW-003 package (gasket photo, the same picture as NEW-007's, NEW-017's and NEW-020's). Brief: "Source gasket photograph; material chemistry is unknown. Do not identify the photographed parts as PFAS-free." | NEW-003 | 1024×682 |
-| `reverse-engineering-obsolete-rubber-plastic-components.jpg` | embedded in the NEW-004 package (roller photo). Brief: "Source roller photo illustrates a legacy sample, not scanning equipment or a documented reverse-engineering project." **Small and square:** the hero enlarges it and crops it to a wide strip, so it looks soft; worth replacing | NEW-004 | 500×500 |
+| `plastic-components-orange-teal.jpg` | client replacement photo, sent 2026-12-11 (set in the importer's `ARTICLES`, overriding the package's embedded photo). It replaced the embedded roller photo, which was only 500×500 and looked soft as a wide hero; that file was removed. **The same picture as LEG-008's** (and the thermoset molding landing hero LEG-001 uses), so those articles share a header photo. Navy band with a faint grid on the left third, parts on the right: it blends into the hero's navy field, so it is not cropped | NEW-004 | 1671×941 |
 | `natural-latex-dip-molding-vs-other-molding-processes.jpg` | embedded in the NEW-005 package ("Ceramic Cone Assembly Line Inspection"). Brief: "Illustrative uploaded production image; confirm it represents dip tooling before release or substitute approved Canton dip-line photography." | NEW-005 | 1448×1086 |
 | `large-format-rubber-compression-molding.jpg` | embedded in the NEW-006 package (20221205_141708.jpg, IMG-077, the same picture as LEG-025's and NEW-016's). Brief: "Source photo; verify actual dimensions, materials and customer permissions. No numerical size claimed." | NEW-006 | 1800×1350 |
 | `epdm-vs-silicone-vs-fkm-for-seals.jpg` | embedded in the NEW-007 package (gasket photo, the same file as NEW-020's; same picture as NEW-003's and NEW-017's). Brief: "Original gasket photograph; compound identity and customer approval must be confirmed. Do not imply the colors identify EPDM, silicone or FKM." | NEW-007 | 1024×682 |
@@ -75,7 +75,7 @@ notes are quoted because they are still open with the client.
 | `cryogenic-deflashing-molded-rubber-components.jpg` | embedded in the NEW-018 package (IMG-002, "Industrial Worker Operating Precision Machinery"). Brief: "Enhanced photograph of apparent finishing equipment; confirm machine identification, guarding and actual cryogenic deflashing capability before publication or quoting." | NEW-018 | 1600×740 |
 | `conductive-antistatic-insulating-rubber.jpg` | embedded in the NEW-019 package (IMG-058, the same picture as NEW-012's). Brief: "Representative enhanced component image; electrical behavior and compound identity are not established by appearance. Verify image approval." | NEW-019 | 1671×941 |
 | `rubber-chemical-compatibility-heat-aging-testing.jpg` | embedded in the NEW-020 package (IMG-065, the same file as NEW-007's; same picture as NEW-003's and NEW-017's). Brief: "Apparent source photograph; specific polymer, chemical resistance and customer permission must be confirmed." | NEW-020 | 1024×682 |
-| `fabric-reinforced-rubber-diaphragm-design.jpg` | embedded in the NEW-021 package (20221205_130856.jpg, IMG-071). Brief: "Source photo contains identifiable markings. Obtain customer permission or replace with approved anonymous diaphragm image; reinforcement and materials are unverified." **The black diaphragm shows a maker's name ("HILLS McCANNA") and part markings** | NEW-021 | 1800×1350 |
+| `molded-rubber-components-assortment.jpg` | client replacement photo, sent 2026-12-11 (set in the importer's `ARTICLES`, overriding the package's embedded photo). It replaced the embedded photo (20221205_130856.jpg, IMG-071) because that one showed another company's brand ("HILLS McCANNA") and part markings; that file was removed. **The same picture as LEG-005's** (and the compression molding landing hero), so those two articles share a header photo. Same navy-band layout as NEW-004's, not cropped | NEW-021 | 1672×941 |
 | `rubber-vibration-isolators-mount-design.jpg` | embedded in the NEW-022 package (IMG-020). Brief: "Apparent source photo; confirm part use and permission. No load rating is implied." | NEW-022 | 1024×768 |
 | `kiss-cutting-adhesive-backed-gaskets.jpg` | embedded in the NEW-023 package (IMG-043). Brief: "Apparent source photograph; exact adhesive and liner construction unverified. Confirm rights before publication." | NEW-023 | 1024×682 |
 | `first-article-inspection-molded-components.jpg` | embedded in the NEW-024 package (IMG-017). Brief: "Source photo illustrates a batch of components, not an inspection being performed. No first article or approval status implied. Confirm permission." | NEW-024 | 1024×768 |
@@ -83,7 +83,7 @@ notes are quoted because they are still open with the client.
 Batches 4–8 (the last 30 rows, LEG-005 to NEW-024) are live since
 2026-12-10 with real dates.
 
-The 42 embedded photos (batches 2 to 8) are written by `scripts/import-tech-articles.py`
+The 40 embedded photos in use (batches 2 to 8, less NEW-004 and NEW-021) are written by `scripts/import-tech-articles.py`
 (re-encoded: JPEG quality 82, progressive, no metadata, at most 2000px wide);
 replace them by sending a revised package, not by editing the files. The
 LEG-002, -003, -004 and -012 briefs name a preferred replacement image if one
@@ -100,12 +100,14 @@ and topic listings show no photos. Batches 4–8 repeat pictures much more
 - NEW-003 = NEW-007 = NEW-017 = NEW-020 (gasket photo; NEW-007 and NEW-020 byte-identical)
 - LEG-026 = NEW-001 = the rubber molding landing hero that LEG-022 uses
 - LEG-012 = LEG-013; NEW-012 = NEW-019; LEG-024 = NEW-002
-- LEG-008 = the thermoset molding landing hero that LEG-001 uses
+- LEG-008 = NEW-004 = the thermoset molding landing hero that LEG-001 uses
+- LEG-005 = NEW-021 = the compression molding landing hero
 
-The 48 articles have 27 distinct pictures. Two need attention before launch:
-NEW-004's photo is only 500×500 (soft and heavily cropped as a hero), and
-NEW-021's shows another maker's name and part markings (the brief itself says
-to get permission or replace it). Captions under the photos in the packages
+The 48 articles have 25 distinct pictures (27 before NEW-004's and NEW-021's
+replacements, which repeat existing pictures). The two flagged before launch are
+resolved: the client sent replacement photos on 2026-12-11 for NEW-004 (its
+embedded photo was only 500×500) and NEW-021 (its embedded photo showed
+another maker's name and part markings); both are set in `ARTICLES`. Captions under the photos in the packages
 are not published per the client (Dec 10); photo notes belong in the brief.
 
 Image URLs carry a `?v=<hash>` of the file, so replacing a photo under the same

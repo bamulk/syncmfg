@@ -17,10 +17,10 @@
   },
   "published": "2026-12-10",
   "hero": {
-    "src": "/images/technical/reverse-engineering-obsolete-rubber-plastic-components.jpg",
-    "alt": "Used industrial roller with a metal shaft and worn cylindrical surface.",
-    "width": 500,
-    "height": 500
+    "src": "/images/technical/plastic-components-orange-teal.jpg",
+    "alt": "Two injection-molded plastic components with ribbed cylindrical walls and internal partitions, one orange and one teal, on a brushed steel surface",
+    "width": 1671,
+    "height": 941
   },
   "summary": "An OEM needs to reshore a molded component, but the original drawings are incomplete, the mold is unavailable and the only reference is a part removed from service. Buying a new mold from a scan of that part may seem like a straightforward answer. It can also reproduce years of wear, distortion and design compromises.",
   "readingMinutes": 3,
