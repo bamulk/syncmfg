@@ -1,0 +1,225 @@
+{
+  "id": "NEW-019",
+  "slug": "conductive-antistatic-insulating-rubber",
+  "title": "Conductive, Antistatic and Insulating Rubber: Specifying Electrical Performance",
+  "category": "materials",
+  "seoTitle": "Conductive, Antistatic & Insulating Rubber | SYNC",
+  "metaDescription": "Learn how to specify electrical resistivity, dielectric strength and environmental testing for custom molded rubber components.",
+  "keywords": [
+    "conductive rubber",
+    "antistatic rubber",
+    "insulating elastomers",
+    "dielectric strength",
+    "volume resistivity"
+  ],
+  "legacy": {
+    "title": "REDCO FAQ (LEG-029); Verona materials and capabilities (LEG-030/031). New focused article, not a sole redirect target."
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/conductive-antistatic-insulating-rubber.jpg",
+    "alt": "Assorted molded components in black, orange, yellow and white.",
+    "width": 1671,
+    "height": 941
+  },
+  "summary": "A rubber boot around a connector may need to prevent electrical current from crossing a barrier. A pad in a static-sensitive assembly may instead need to dissipate charge. Although both parts could look identical, their electrical requirements are fundamentally different.",
+  "readingMinutes": 3,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A rubber boot around a connector may need to prevent electrical current from crossing a barrier. A pad in a static-sensitive assembly may instead need to dissipate charge. Although both parts could look identical, their electrical requirements are fundamentally different."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Conductive, static-dissipative and insulating elastomers are selected by the electrical function of the finished assembly, not simply the polymer name or color. Compound formulation, geometry, contact conditions and exposure all influence performance."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "define-the-electrical-function-first",
+      "text": "Define the electrical function first"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For "
+        },
+        {
+          "text": "utility and electrical applications",
+          "href": "/markets/utilities"
+        },
+        {
+          "text": ", identify whether the component must isolate energized conductors, provide a controlled path for charge dissipation or form part of a conductive interface. Specify the operating voltage, expected current, surrounding materials and installation environment. An antistatic component does not automatically qualify as an electrical insulator or as a protective grounding device."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Volume resistivity characterizes resistance to current through the material, while surface resistivity characterizes current flow along a surface. Resistance measured across a finished part also depends on its dimensions and electrode contact. Dielectric strength addresses breakdown under electrical stress, a different property from resistance."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "how-formulation-affects-electrical-behavior",
+      "text": "How formulation affects electrical behavior"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Conductive fillers can create paths through an elastomer when their loading and dispersion are appropriate. Increasing filler loading may also change stiffness, elongation, processing behavior and fatigue resistance. An insulating formulation may need different fillers and contamination controls."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Work with "
+        },
+        {
+          "text": "custom rubber compounding",
+          "href": "/solutions/compounding-and-bonding/rubber-compounding"
+        },
+        {
+          "text": " to establish a target property range rather than specifying filler content alone. Color is not a reliable indicator: black elastomers may be insulating or conductive, and some nonblack compounds can be designed for electrical functionality."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Requirement",
+        "Measure to evaluate",
+        "Important distinction"
+      ],
+      "rows": [
+        [
+          "Charge dissipation",
+          "Resistance or resistivity under defined conditions",
+          "Needs a complete dissipation path"
+        ],
+        [
+          "Conductive interface",
+          "Bulk and contact resistance",
+          "Compression and contact area matter"
+        ],
+        [
+          "Electrical insulation",
+          "Dielectric strength and relevant resistivity",
+          "Assembly geometry and voltage matter"
+        ],
+        [
+          "Durability",
+          "Electrical and mechanical tests after exposure",
+          "Initial properties alone are insufficient"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "specify-a-reproducible-test-method",
+      "text": "Specify a reproducible test method"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "ASTM D991 addresses volume resistivity of conductive and antistatic rubber products. ASTM D149 addresses dielectric breakdown voltage and strength of solid insulation at commercial power frequencies. Select the applicable method with the responsible electrical engineer; these methods are not interchangeable."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For "
+        },
+        {
+          "text": "molded rubber components",
+          "href": "/solutions/molding/rubber-molding"
+        },
+        {
+          "text": ", specify specimen thickness, electrode arrangement, applied test conditions, conditioning, and acceptance limits. Humidity, contamination, temperature and aging may change measured electrical properties. Test the intended assembly if contact resistance, insulation geometry or creepage and clearance matter."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "qualify-the-compound-and-assembly-together",
+      "text": "Qualify the compound and assembly together"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A material that meets its electrical target in a laboratory coupon may fail mechanically when compressed, flexed or exposed outdoors. Establish the full requirements for weathering, chemical exposure, hardness, dimensional fit and load before selecting a formulation. Use the "
+        },
+        {
+          "text": "quality and compliance",
+          "href": "/about/quality"
+        },
+        {
+          "text": " plan to define lot verification and change control."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is black rubber always conductive?",
+      "a": [
+        {
+          "text": "No. Formulation and filler dispersion determine electrical behavior; color is not proof."
+        }
+      ]
+    },
+    {
+      "q": "Is antistatic rubber the same as conductive rubber?",
+      "a": [
+        {
+          "text": "No. Define the required resistance range and test method for the intended function."
+        }
+      ]
+    },
+    {
+      "q": "Does dielectric strength establish safe operating voltage?",
+      "a": [
+        {
+          "text": "No. The complete insulation design, geometry, environment and applicable requirements must be evaluated."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "Send the electrical performance specification, part drawing, service conditions and mechanical requirements. SYNC can review compound and molding options for your application."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/compounding-and-bonding/rubber-compounding",
+    "/solutions/molding/rubber-molding"
+  ]
+}

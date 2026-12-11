@@ -1,0 +1,220 @@
+{
+  "id": "LEG-014",
+  "slug": "injection-molding-case-study-existing-tool-material-selection",
+  "title": "Injection Molding Case Study: Matching an Existing Mold to a New Material",
+  "category": "applications",
+  "seoTitle": "Injection Molding Case Study: Tool & Material Selection | SYNC",
+  "metaDescription": "Explore a historical motorcycle component project and learn how to qualify a transferred mold, chemical resistance and appearance before production.",
+  "keywords": [
+    "injection molding case study",
+    "existing mold qualification",
+    "plastic chemical resistance",
+    "engineered nylon",
+    "tooling transfer"
+  ],
+  "legacy": {
+    "url": "https://www.southwestplastics.com/articles/southwest-plastics-case-study"
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/injection-molding-case-study-existing-tool-material-selection.jpg",
+    "alt": "Operator beside blue molding equipment with an industrial control panel.",
+    "width": 1600,
+    "height": 740
+  },
+  "summary": "An existing injection mold can save a customer months of development, but it does not eliminate the need for engineering. A tool built for one resin may fill, shrink or release differently when the material changes. A part that looks excellent at first inspection may also fail when exposed to the environment in which it will operate.",
+  "readingMinutes": 4,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "An existing injection mold can save a customer months of development, but it does not eliminate the need for engineering. A tool built for one resin may fill, shrink or release differently when the material changes. A part that looks excellent at first inspection may also fail when exposed to the environment in which it will operate."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A December 2021 case report from Southwest Plastics, now part of SYNC Manufacturing, illustrates this challenge through an aftermarket motorcycle component. The project began with a customer-owned mold and a need to balance equipment compatibility, chemical resistance and a clear appearance."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "the-historical-project-an-existing-mold-and-an-unresolved-ma",
+      "text": "The historical project: an existing mold and an unresolved material choice"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A local machine shop manufacturing aftermarket motorcycle parts needed a molding supplier with equipment large enough to run its tool and material expertise to help choose a suitable resin. Southwest Plastics trialed the mold using polycarbonate. The initial sample demonstrated the ability to produce a prototype, but the intended environment involved contact with oil, grease and other chemicals."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The team proposed an engineered nylon as a candidate for improved compatibility with the anticipated fluids. The published report identified a remaining challenge: finding a grade that could also meet the customer's clarity requirement. It did not establish that the candidate resin had completed qualification or entered serial production. The value of the case is the engineering decision process, not an unreported outcome."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "why-the-resin-choice-changes-the-tooling-review",
+      "text": "Why the resin choice changes the tooling review"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A successful "
+        },
+        {
+          "text": "thermoplastic injection molding",
+          "href": "/solutions/molding/thermoplastic-injection-molding"
+        },
+        {
+          "text": " program requires more than fitting the mold between the platens. The supplier must evaluate tool dimensions, mounting, shot capacity, ejection, temperature control and required clamp force. Material changes introduce additional variables, including flow, shrinkage and process temperatures."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Polycarbonate and polyamide are broad material families. Some polycarbonates are susceptible to environmental stress cracking under particular chemical exposures and stresses. Nylon grades vary in moisture absorption, transparency, stiffness and resistance to fluids. Neither polymer name alone establishes suitability. A candidate must be evaluated against the actual fluid, temperature, stress and exposure duration."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Decision point",
+        "What to establish"
+      ],
+      "rows": [
+        [
+          "Existing mold",
+          "Machine fit, condition, ejection, cooling and ownership"
+        ],
+        [
+          "Material",
+          "Specific grade, fluid exposure, stress and shrinkage"
+        ],
+        [
+          "Appearance",
+          "Approved clarity, color and surface criteria"
+        ],
+        [
+          "Qualification",
+          "Dimensional, functional and aging acceptance evidence"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "qualify-appearance-and-performance-together",
+      "text": "Qualify appearance and performance together"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For a clear or translucent component, optical appearance is a functional requirement if the customer needs visibility through the part. Agree on an approved sample, surface quality, color and, if required, a quantified light transmission or haze limit. A transparent polyamide grade may be a candidate, but appearance after aging and chemical exposure must be assessed."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Review dimensions after molding and after appropriate conditioning. For hygroscopic polymers, moisture can affect both fit and mechanical behavior. Use the "
+        },
+        {
+          "text": "quality and compliance",
+          "href": "/about/quality"
+        },
+        {
+          "text": " review to agree on acceptance criteria, sample sizes, test fluids and how changes will be documented. A visual prototype should not be treated as evidence of long-term durability."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "turn-the-prototype-into-a-sustainable-program",
+      "text": "Turn the prototype into a sustainable program"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A "
+        },
+        {
+          "text": "reshoring plastic tooling",
+          "href": "/technical-center/reshoring-plastic-tooling-transfer-guide"
+        },
+        {
+          "text": " project benefits from a defined handoff: ownership documents, tool drawings, prior resin grades, sample history, expected volumes and maintenance records. If documentation is incomplete, establish a baseline from the available samples and drawings before changing the tool."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The final qualification plan should link each test to a requirement. If an appearance target conflicts with chemical resistance, the customer may need to adjust the design, select a different grade or prioritize one requirement over another. The earlier that decision is made, the lower the risk of paying for a production run that cannot be approved."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can an existing mold run a different resin?",
+      "a": [
+        {
+          "text": "Possibly. Validate flow, shrinkage, processing conditions, tool compatibility and finished-part performance."
+        }
+      ]
+    },
+    {
+      "q": "Is nylon always more chemical resistant than polycarbonate?",
+      "a": [
+        {
+          "text": "No. Compatibility depends on the grade, fluid, exposure conditions and mechanical stress."
+        }
+      ]
+    },
+    {
+      "q": "Did the historical project qualify a final nylon grade?",
+      "a": [
+        {
+          "text": "The 2021 report documented a prototype and candidate material direction, not completed qualification."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "If you have an existing mold and a part that needs improved chemical resistance, appearance or supply continuity, share the drawing, resin specifications and expected operating conditions. SYNC can help assess the tooling and material path before committing to production."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/molding/thermoplastic-injection-molding"
+  ]
+}

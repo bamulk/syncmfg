@@ -1,0 +1,234 @@
+{
+  "id": "NEW-008",
+  "slug": "rubber-valve-components-material-and-molding-selection",
+  "title": "Rubber Valve Components: Material Selection, Molding and Bonding",
+  "category": "applications",
+  "seoTitle": "Rubber Valve Components: Materials & Molding | SYNC",
+  "metaDescription": "Evaluate elastomers, molding processes and bonded assemblies for gate, plug, butterfly and check valve components, with practical qualification guidance.",
+  "keywords": [
+    "rubber valve components",
+    "resilient seated gate valve wedge",
+    "rubber valve seats",
+    "bonded valve plug",
+    "molded check valve flapper"
+  ],
+  "legacy": {
+    "title": "New article — no legacy article URL; original content developed from SYNC capabilities and technical references."
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/rubber-valve-components-material-and-molding-selection.jpg",
+    "alt": "Three finned elastomer-covered cylindrical components with exposed metal cores.",
+    "width": 1024,
+    "height": 682
+  },
+  "summary": "A resilient-seated valve may close thousands of times over its service life. Its sealing element must conform to the mating surface, recover after loading and resist the fluid passing through the valve. In many designs, the rubber-to-metal interface must also survive pressure changes, repeated movement and corrosion exposure.",
+  "readingMinutes": 3,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A resilient-seated valve may close thousands of times over its service life. Its sealing element must conform to the mating surface, recover after loading and resist the fluid passing through the valve. In many designs, the rubber-to-metal interface must also survive pressure changes, repeated movement and corrosion exposure."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Manufacturing a valve component begins with the function of the complete valve. The correct rubber compound, metal substrate, molding process and inspection method are interdependent. A part that meets its free-state dimensions can still fail a seat-leakage or operating-torque requirement."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "identify-the-valve-architecture-and-sealing-mechanism",
+      "text": "Identify the valve architecture and sealing mechanism"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "In a resilient-seated gate valve, rubber encapsulation on a structural wedge provides the compliant sealing surface. An eccentric plug valve may use a rubber-faced or encapsulated metal plug. A check valve flapper must repeatedly deflect and reseat, while a butterfly valve can use a resilient seat or coated disc. Each design concentrates mechanical loads in different locations."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For "
+        },
+        {
+          "text": "valve and flow control manufacturing",
+          "href": "/markets/valve-and-flow-control"
+        },
+        {
+          "text": ", the starting information should include a section view of the valve, sealing surfaces, mating dimensions, actuation forces and the intended service media. Determine whether sealing depends on interference, pressure-assisted contact or another geometry."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Valve component",
+        "Key manufacturing consideration",
+        "Qualification focus"
+      ],
+      "rows": [
+        [
+          "Encapsulated gate wedge",
+          "Insert location and coverage",
+          "Seat leakage, adhesion, cycling"
+        ],
+        [
+          "Eccentric plug",
+          "Bond and sealing profile",
+          "Torque, leakage, chemical aging"
+        ],
+        [
+          "Reinforced check flapper",
+          "Flexibility and reinforcement",
+          "Repeated deflection and reseating"
+        ],
+        [
+          "Butterfly seat or disc",
+          "Interference and concentricity",
+          "Operating torque and sealing"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "specify-the-operating-environment",
+      "text": "Specify the operating environment"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "EPDM is frequently screened for water and outdoor service; NBR may be considered for compatible petroleum oils, and selected FKM grades for more demanding chemical or thermal conditions. In wastewater, solids, cleaners and biological or chemical exposure can change the requirements. Define pressure cycles, thermal transients, abrasion and expected service duration before selecting a grade."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For potable-water programs, confirm applicable NSF/ANSI/CAN 61 health-effects requirements and the scope of component or finished-product certification. A generic EPDM designation does not establish drinking-water approval. Other product performance standards may apply to the finished valve."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "choose-a-molding-and-bonding-route",
+      "text": "Choose a molding and bonding route"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Large wedges, thick rubber profiles and insert assemblies may suit "
+        },
+        {
+          "text": "compression molding",
+          "href": "/solutions/molding/compression-molding"
+        },
+        {
+          "text": ". "
+        },
+        {
+          "text": "Transfer molding",
+          "href": "/solutions/molding/transfer-molding"
+        },
+        {
+          "text": " may help feed material into more intricate features around accurately positioned inserts. For higher-volume suitable geometries, injection molding may offer a different production balance. Evaluate tooling, compound flow, cure, trimming, insert handling and cost per accepted part."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "With "
+        },
+        {
+          "text": "rubber-to-metal bonding",
+          "href": "/solutions/compounding-and-bonding/rubber-to-metal-bonding"
+        },
+        {
+          "text": ", substrate preparation, compatible adhesion systems, insert location and controlled vulcanization are essential. The drawing should distinguish intentionally exposed metal from surfaces that require coverage. Sharp transitions and thin rubber sections near edges deserve particular attention because they can concentrate strain or expose the substrate."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "qualify-the-valve-component-as-part-of-the-system",
+      "text": "Qualify the valve component as part of the system"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "First verify material properties and dimensions, including sealing profiles and insert position. Agree on inspection of visible flash, coverage and surface defects. Where bonding is critical, specify adhesion tests and acceptance criteria suitable for the design. Then evaluate representative components in the assembled valve under the OEM's pressure, leakage, torque and cycle requirements."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For example, a molded flapper may require consistent opening behavior as well as a leak-tight closure. Increasing hardness to improve dimensional stability could increase opening force or change flexural fatigue. Validate the final geometry and compound together rather than treating material approval as proof of valve performance."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which rubber is best for a water valve?",
+      "a": [
+        {
+          "text": "EPDM is a common candidate, but actual water chemistry, temperature, mechanical demands and required approvals determine the compound."
+        }
+      ]
+    },
+    {
+      "q": "Can a valve wedge be molded around a metal insert?",
+      "a": [
+        {
+          "text": "Yes, compatible insert geometry, surface preparation, bonding and molding conditions must be evaluated for the specific design."
+        }
+      ]
+    },
+    {
+      "q": "Is dimensional inspection sufficient for valve qualification?",
+      "a": [
+        {
+          "text": "No. The OEM should define functional leakage, actuation and durability tests in addition to component checks."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "Send the valve assembly drawing, component geometry, service media, pressure and qualification requirements. SYNC can review material, molding and bonding options for your program."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/molding/compression-molding",
+    "/solutions/molding/transfer-molding",
+    "/solutions/compounding-and-bonding/rubber-to-metal-bonding"
+  ]
+}

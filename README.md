@@ -86,14 +86,22 @@ python3 -I scripts/import-tech-articles.py "<folder with the LEG-*.docx / NEW-*.
   lists and tables (first row = header), "Frequently asked questions" (bold
   question + answer in one paragraph) and the closing section with its link
   row ("Explore …  |  Request a quote"; "Request a quote" goes to the RFQ
-  form). Links to syncmfg.com become site paths; other links open in a new tab.
+  form). A closing paragraph that is only a linked "Request a quote" (batch 4
+  onwards) is a row of one, so it becomes the button too. Links to
+  syncmfg.com become site paths (any fixed page under `src/app`, e.g.
+  `/locations`, plus capability, market and article pages); other links open
+  in a new tab.
 - **Part "B / PUBLICATION BRIEF" supplies the metadata:** the article URL (its
   last segment is the slug), the SEO title (used as the whole page title), the
-  meta description, the search terms (keywords) and the legacy URL. The legacy
-  URL is kept in the JSON for a future redirect map; no redirects are set up.
-  NEW-xxx articles have no legacy article: their brief's "Legacy source" names
-  the REDCO service page the article draws on, which is stored the same way
-  but must not be redirected.
+  meta description, the search terms (keywords) and the "Legacy source". The
+  legacy source is kept in the JSON (`legacy.title` and/or `legacy.url`, the
+  URL only when the brief gives an http(s) one) for a future redirect map; no
+  redirects are set up. It comes as a title with the URL on the next line, a
+  URL alone (batch 4 LEG-xxx), or prose with no URL (most NEW-xxx); a missing
+  one never stops the import. NEW-xxx articles have no legacy article: a URL
+  in their legacy source (NEW-002, NEW-009) is the REDCO service page the
+  article draws on and must not be redirected. CONTENT.md lists which
+  articles have a real legacy URL.
 - **Header photo embedded in part A** (batch 2 onwards): a picture on its own
   line directly under the byline becomes the hero. The script writes it to
   `public/images/technical/<slug>.jpg` (JPEG quality 82, progressive, no
@@ -117,7 +125,10 @@ python3 -I scripts/import-tech-articles.py "<folder with the LEG-*.docx / NEW-*.
   (`public/images/technical/precision-molding.jpg`); the others reuse
   existing site photos. Batch 2 (LEG-002, -003, -004, -012, -024, -025) and
   batch 3 (LEG-009, -010, -019, -026, NEW-002, NEW-009) use their embedded
-  photos; both batches went live 2026-12-10 with real dates.
+  photos; both batches went live 2026-12-10 with real dates. Batches 4–8 (30
+  articles, LEG-005 to NEW-024; CONTENT.md) use their embedded photos too and
+  are preview only: their 2026-12-10 is a placeholder, set the real date at
+  launch.
 - The script refuses to write anything if a paragraph of part A would be lost
   or changed, a category isn't one of the five, a slug clashes with a category
   or another article, or an internal link points to a page that doesn't exist.

@@ -1,0 +1,222 @@
+{
+  "id": "NEW-020",
+  "slug": "rubber-chemical-compatibility-heat-aging-testing",
+  "title": "Rubber Chemical Compatibility and Heat Aging: How to Qualify an Elastomer",
+  "category": "materials",
+  "seoTitle": "Rubber Chemical Compatibility & Heat Aging Tests | SYNC",
+  "metaDescription": "Understand rubber swelling, extraction, heat aging and how to specify ASTM D471 and D573 testing for your actual service conditions.",
+  "keywords": [
+    "rubber chemical compatibility",
+    "elastomer fluid resistance",
+    "ASTM D471",
+    "ASTM D573",
+    "rubber heat aging"
+  ],
+  "legacy": {
+    "title": "REDCO FAQ (LEG-029) and Verona materials (LEG-031). New technical expansion; not a sole redirect target."
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/rubber-chemical-compatibility-heat-aging-testing.jpg",
+    "alt": "Three perimeter gaskets with black and orange profiles on a light background.",
+    "width": 1024,
+    "height": 682
+  },
+  "summary": "A seal that performs well in a new hydraulic system can soften, swell or crack when exposed to a different cleaning fluid or a hotter operating cycle. A material name alone rarely explains the failure. The actual formulation and the complete exposure history matter.",
+  "readingMinutes": 3,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A seal that performs well in a new hydraulic system can soften, swell or crack when exposed to a different cleaning fluid or a hotter operating cycle. A material name alone rarely explains the failure. The actual formulation and the complete exposure history matter."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Chemical compatibility testing evaluates changes caused by contact with fluids. Heat aging evaluates deterioration under defined thermal exposure. Together with functional testing, these methods help engineers compare candidate elastomers before committing to production."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "describe-the-actual-exposure",
+      "text": "Describe the actual exposure"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "List every fluid contacting the part, including additives, cleaning agents, lubricants and incidental exposure. Record concentration, temperature, contact duration and whether exposure is continuous or intermittent. Fuel composition, detergent additives and mixed solvents can produce different results even within a broad chemical family."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For "
+        },
+        {
+          "text": "oil and gas applications",
+          "href": "/markets/oil-and-gas"
+        },
+        {
+          "text": ", pressure and gas exposure may require additional qualification beyond immersion. For outdoor applications, include ozone, weathering and thermal cycling where relevant."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "distinguish-swelling-from-material-degradation",
+      "text": "Distinguish swelling from material degradation"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Absorption can increase volume, soften the material and change interference fits. Extraction of soluble ingredients may instead cause shrinkage or hardening. Chemical reactions can reduce tensile strength or elongation and create cracks. Small changes in volume do not establish that the part has retained its mechanical performance."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Custom rubber compounding",
+          "href": "/solutions/compounding-and-bonding/rubber-compounding"
+        },
+        {
+          "text": " allows candidate formulations to balance compatibility with recovery, abrasion resistance and processing needs. Nitrile-based compounds can be candidates for petroleum oils, EPDM for some water-based environments and fluorocarbon compounds for certain fuels and aggressive media. These are screening tendencies, not universal compatibility ratings."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Test or observation",
+        "What it helps identify",
+        "Limitation"
+      ],
+      "rows": [
+        [
+          "Volume and mass change",
+          "Fluid absorption or extraction",
+          "Does not establish sealing function"
+        ],
+        [
+          "Hardness and tensile change",
+          "Mechanical deterioration",
+          "Specimen and test conditions matter"
+        ],
+        [
+          "Air-oven aging",
+          "Thermal oxidative deterioration",
+          "Not a direct service-life prediction"
+        ],
+        [
+          "Assembly function after exposure",
+          "Performance in intended geometry",
+          "Limited to qualified conditions"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "build-a-meaningful-laboratory-test-plan",
+      "text": "Build a meaningful laboratory test plan"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "ASTM D471 evaluates rubber property changes after defined liquid exposure. ASTM D573 evaluates deterioration under accelerated air-oven aging. Define the liquid or aging environment, time, temperature, specimen preparation, conditioning and required property changes. Compare candidates under the same conditions."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Include baseline and post-exposure hardness, volume or mass change, tensile properties and appearance where appropriate. Accelerated aging can rank materials under a specified condition, but a simple time multiplier does not establish actual service life without a validated aging model."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "validate-function-before-approving-production",
+      "text": "Validate function before approving production"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For "
+        },
+        {
+          "text": "molded rubber components",
+          "href": "/solutions/molding/rubber-molding"
+        },
+        {
+          "text": ", use representative parts or qualified specimens, then evaluate critical functions in the real assembly. A seal may need leakage and retained force testing; a roller may need traction and dimensional stability testing. Establish acceptance criteria with the customer before the test and document the approved compound and "
+        },
+        {
+          "text": "quality controls",
+          "href": "/about/quality"
+        },
+        {
+          "text": "."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can a compatibility chart replace testing?",
+      "a": [
+        {
+          "text": "No. Use charts to screen candidates and verify the specific formulation under actual conditions."
+        }
+      ]
+    },
+    {
+      "q": "Does no swelling mean a rubber is chemically resistant?",
+      "a": [
+        {
+          "text": "Not necessarily. Strength, hardness, elongation and function can change without large volume changes."
+        }
+      ]
+    },
+    {
+      "q": "Can accelerated aging predict exact service life?",
+      "a": [
+        {
+          "text": "Only with a validated model and relevant service conditions; comparative aging alone cannot."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "Share the fluid specification, temperatures, duty cycle, part drawing and failure history. SYNC can review candidate materials and help establish a qualification plan."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/compounding-and-bonding/rubber-compounding",
+    "/solutions/molding/rubber-molding"
+  ]
+}

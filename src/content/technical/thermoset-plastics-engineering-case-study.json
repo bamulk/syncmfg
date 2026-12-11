@@ -1,0 +1,218 @@
+{
+  "id": "LEG-008",
+  "slug": "thermoset-plastics-engineering-case-study",
+  "title": "Thermoset Plastics in Demanding Applications: Three Engineering Case Examples",
+  "category": "applications",
+  "seoTitle": "Thermoset Plastics: Three Engineering Cases | SYNC",
+  "metaDescription": "Explore three historical thermoset molding examples involving a pump shaft, filter cage and aircraft antenna housing, with practical design lessons.",
+  "keywords": [
+    "thermoset plastics case study",
+    "phenolic molded components",
+    "glass reinforced epoxy molding",
+    "aircraft antenna housing",
+    "pump filter cage"
+  ],
+  "legacy": {
+    "url": "https://www.southwestplastics.com/articles/case-study-thermoset-plastics"
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/thermoset-plastics-engineering-case-study.jpg",
+    "alt": "Orange and teal molded components showing ribs, internal openings and complex geometries.",
+    "width": 1671,
+    "height": 941
+  },
+  "summary": "Why choose a thermoset when many modern thermoplastics offer high strength and excellent heat resistance? The answer depends on what the component must do after it leaves the mold. A pump shaft may need to transmit torque while exposed to fluid; an antenna housing must preserve shape and withstand its service environment.",
+  "readingMinutes": 3,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Why choose a thermoset when many modern thermoplastics offer high strength and excellent heat resistance? The answer depends on what the component must do after it leaves the mold. A pump shaft may need to transmit torque while exposed to fluid; an antenna housing must preserve shape and withstand its service environment."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A 2021 technical article from Southwest Plastics, now part of SYNC Manufacturing, documented three historical examples of molded thermoset parts. These cases illustrate how engineers can connect material selection to a particular function, rather than assume one resin family is best for every demanding application."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "case-1-a-glass-reinforced-epoxy-pump-shaft",
+      "text": "Case 1: A glass-reinforced epoxy pump shaft"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The historical article described a water-pump shaft manufactured with E2738, identified as a short-glass-fiber epoxy molding compound. The shaft coupled to a rubber impeller to transmit motion and move fluid. Reinforcement was selected to improve mechanical strength."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For a similar application today, a design review would evaluate torque, bending, stress concentrations at the interface, fluid exposure and dimensional stability. Short fibers can increase stiffness and strength, but orientation and weld lines affect the local properties. Test the finished shaft under representative load and conditioning instead of relying only on a material datasheet."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "case-2-a-phenolic-pump-filter-cage",
+      "text": "Case 2: A phenolic pump filter cage"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Southwest Plastics also reported molding a pump filter cage using FM4004, a phenolic compound, for continuous contact with water. The cage had to retain its geometry to support the filtration system."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The engineering question is whether the specific grade retains the required stiffness and dimensional stability after the expected fluid, temperature and pressure exposure. Phenolics may provide useful thermal and mechanical properties, but moisture response and resistance vary by formulation. Thin ribs, flow paths and sharp corners also affect mold filling and structural behavior."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Historical example",
+        "Reported material",
+        "Modern review focus"
+      ],
+      "rows": [
+        [
+          "Water-pump shaft",
+          "E2738 short-glass epoxy",
+          "Torque, fatigue, fluid conditioning"
+        ],
+        [
+          "Pump filter cage",
+          "FM4004 phenolic",
+          "Rib strength, dimensional retention"
+        ],
+        [
+          "Aircraft antenna housing",
+          "FM4007 molding compound",
+          "Loads, temperature cycling, program approval"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "case-3-a-molded-aircraft-antenna-housing",
+      "text": "Case 3: A molded aircraft antenna housing"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The third historical example was a fin-shaped aircraft antenna housing and mounting component made with FM4007. The original article identified temperature variation and aerodynamic exposure as important application demands. It did not provide the test protocol or qualification records, so the example should not be interpreted as a verified performance rating."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For a similar "
+        },
+        {
+          "text": "aerospace manufacturing",
+          "href": "/markets/aerospace"
+        },
+        {
+          "text": " application, evaluate structural loads, impact, temperature cycling, moisture and the relevant electrical or electromagnetic properties. The housing and mounting interface must be reviewed together. Confirm material grade, manufacturing process and program-specific acceptance criteria before release."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "apply-the-lessons-to-a-new-molded-part",
+      "text": "Apply the lessons to a new molded part"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Rigid thermosets develop an irreversible crosslinked network during cure. This can provide useful dimensional, thermal or electrical performance in selected formulations. However, the specific compound determines the actual properties, and cured thermosets cannot simply be remelted for reprocessing."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Thermoset molding",
+          "href": "/solutions/molding/thermoset-molding"
+        },
+        {
+          "text": " can use compression, transfer or injection processes depending on the compound, geometry and volume. Compare the candidate with "
+        },
+        {
+          "text": "thermoplastic injection molding",
+          "href": "/solutions/molding/thermoplastic-injection-molding"
+        },
+        {
+          "text": " where high-performance thermoplastics may also satisfy the service requirements. Consider tooling, cycle economics, part strength, dimensional capability and end-of-life constraints. Select the process through trials and documented acceptance criteria rather than by resin family alone."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Are all thermoset plastics waterproof?",
+      "a": [
+        {
+          "text": "No. Fluid uptake and chemical resistance depend on grade, exposure and conditions."
+        }
+      ]
+    },
+    {
+      "q": "Are these examples current qualification data?",
+      "a": [
+        {
+          "text": "No. They are historical application descriptions; no current test results or product approvals are implied."
+        }
+      ]
+    },
+    {
+      "q": "Can high-temperature thermoplastics replace thermosets?",
+      "a": [
+        {
+          "text": "Sometimes. Compare the specific materials against the functional requirements and manufacturing economics."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "Share your application requirements, drawings and material specification. SYNC can help evaluate rigid thermoset and thermoplastic molding options, tooling feasibility and an appropriate qualification plan."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/molding/thermoset-molding",
+    "/solutions/molding/thermoplastic-injection-molding"
+  ]
+}

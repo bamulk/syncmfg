@@ -1,0 +1,226 @@
+{
+  "id": "NEW-017",
+  "slug": "compression-set-long-term-sealing-performance",
+  "title": "Compression Set and Long-Term Sealing Performance: Specifying Elastomers That Recover",
+  "category": "quality",
+  "seoTitle": "Rubber Compression Set & Sealing Performance | SYNC",
+  "metaDescription": "Understand compression set, ASTM D395 and ISO 815-1, and how to use recovery testing alongside stress relaxation and seal qualification.",
+  "keywords": [
+    "rubber compression set",
+    "ASTM D395",
+    "ISO 815-1",
+    "elastomer sealing performance",
+    "compression stress relaxation"
+  ],
+  "legacy": {
+    "title": "New article — no legacy article URL; original content developed from SYNC capabilities and technical references."
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/compression-set-long-term-sealing-performance.jpg",
+    "alt": "Three black and orange perimeter gaskets with different rectangular and contoured profiles.",
+    "width": 1024,
+    "height": 682
+  },
+  "summary": "A rubber gasket can pass dimensional inspection, seal correctly on the first day and still lose its ability to maintain contact after months of service. Heat, chemical exposure and sustained deformation can change how an elastomer recovers after being compressed.",
+  "readingMinutes": 3,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A rubber gasket can pass dimensional inspection, seal correctly on the first day and still lose its ability to maintain contact after months of service. Heat, chemical exposure and sustained deformation can change how an elastomer recovers after being compressed."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Compression set quantifies the permanent deformation remaining after a specified compressive exposure and recovery period. It is a useful indicator of material recovery, but it does not directly measure leakage, retained sealing force or service life. A robust sealing specification uses compression set alongside the other requirements of the actual assembly."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "what-compression-set-measures",
+      "text": "What compression set measures"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "In a constant-deflection test, a specimen is compressed to a prescribed thickness, exposed for a defined period and temperature, then allowed to recover under specified conditions. Its recovered thickness is compared with the original thickness and the imposed deflection. A lower calculated percentage indicates greater recovery under that test condition."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For example, if a 10 mm specimen is compressed to 7.5 mm and recovers to 9.5 mm, its calculated set is (10 − 9.5) / (10 − 7.5) × 100 = 20%. This is an illustrative calculation, not a material test result. Specimen dimensions and test conditions must follow the selected method."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "use-the-correct-test-method-and-comparison-conditions",
+      "text": "Use the correct test method and comparison conditions"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "ASTM D395 provides methods for compression set testing, including constant-force and constant-deflection approaches. ISO 815-1 addresses compression set at ambient or elevated temperatures. Results obtained with different methods, temperatures, durations, specimen sizes or recovery conditions are not automatically comparable."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A drawing or "
+        },
+        {
+          "text": "quality and compliance",
+          "href": "/about/quality"
+        },
+        {
+          "text": " specification should state the method, relevant revision, exposure temperature, duration, compression conditions and acceptance limit. If the service environment includes fluids, discuss whether separate immersion or application-specific testing is required. Avoid specifying a value without the conditions that give it meaning."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Measure",
+        "What it tells you",
+        "What it does not establish"
+      ],
+      "rows": [
+        [
+          "Compression set",
+          "Recovery after specified compression and release",
+          "Actual leak rate or lifetime"
+        ],
+        [
+          "Stress relaxation",
+          "Change in force during maintained deformation",
+          "Complete assembly performance"
+        ],
+        [
+          "Hardness",
+          "Indentation resistance",
+          "Recovery after aging"
+        ],
+        [
+          "Functional seal test",
+          "Performance under the test assembly conditions",
+          "Lifetime outside the tested conditions"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "separate-recovery-from-retained-sealing-force",
+      "text": "Separate recovery from retained sealing force"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Compression set is typically measured after release from compression. Compression stress relaxation evaluates how the force needed to maintain a specified deformation changes while the material remains compressed. A gasket may recover reasonably well after unloading but still lose significant contact force during service."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Seal performance depends on initial squeeze, gland fill, pressure, temperature, tolerances, surface finish and fluid compatibility. Thermal cycling and chemical swelling can create additional challenges. A material with excellent compression set under a laboratory condition is not necessarily the best choice for every sealing environment."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "develop-a-qualification-plan-around-the-application",
+      "text": "Develop a qualification plan around the application"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Start with the operating temperature range, continuous and intermittent exposures, fluids, installation geometry and expected life. "
+        },
+        {
+          "text": "Custom rubber compounding",
+          "href": "/solutions/compounding-and-bonding/rubber-compounding"
+        },
+        {
+          "text": " can tune the formulation to balance recovery, hardness, tear resistance and other required properties. Review the tradeoffs instead of optimizing a single data-sheet value."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For "
+        },
+        {
+          "text": "molded rubber components",
+          "href": "/solutions/molding/rubber-molding"
+        },
+        {
+          "text": ", qualify the actual part or an appropriately representative specimen with agreed conditioning and acceptance criteria. Where leakage is critical, consider functional testing in a representative assembly. Production controls should confirm the approved compound and molding process remain consistent over time."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is lower compression set always better?",
+      "a": [
+        {
+          "text": "Greater recovery is generally desirable when conditions match, but the best material must meet all application requirements."
+        }
+      ]
+    },
+    {
+      "q": "Can ASTM D395 and ISO 815-1 results be compared directly?",
+      "a": [
+        {
+          "text": "Only when the relevant test conditions and procedures are demonstrably comparable."
+        }
+      ]
+    },
+    {
+      "q": "Does compression set predict seal life?",
+      "a": [
+        {
+          "text": "Not by itself. Retained force, fluid exposure, geometry, temperature and functional validation also matter."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "If an existing gasket is losing sealing performance or a new application requires long-term compression recovery, share the service environment and drawing. SYNC can help evaluate material and process options and define a practical qualification plan."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/compounding-and-bonding/rubber-compounding",
+    "/solutions/molding/rubber-molding"
+  ]
+}

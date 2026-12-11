@@ -1,0 +1,233 @@
+{
+  "id": "LEG-005",
+  "slug": "engineered-rubber-plastic-components-aerospace",
+  "title": "Engineered Rubber and Plastic Components for Aerospace: Designing for Service and Qualification",
+  "category": "applications",
+  "seoTitle": "Aerospace Rubber & Plastic Components | SYNC",
+  "metaDescription": "Explore aerospace molded seals, insulation, housings and bonded assemblies, including material selection, design tradeoffs and qualification.",
+  "keywords": [
+    "aerospace rubber components",
+    "aerospace plastic molding",
+    "aircraft seals",
+    "molded aerospace components",
+    "aerospace supplier qualification"
+  ],
+  "legacy": {
+    "url": "https://www.southwestplastics.com/articles/plane-manufacturing"
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/engineered-rubber-plastic-components-aerospace.jpg",
+    "alt": "Assorted molded seals and engineered component geometries on a metal surface.",
+    "width": 1672,
+    "height": 941
+  },
+  "summary": "An aircraft component may be small enough to fit in the palm of a hand, yet its failure can affect a much larger system. A seal that stiffens at altitude, a mount that loses adhesion or an insulating housing that changes dimension can create maintenance problems far beyond the cost of the original part.",
+  "readingMinutes": 4,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "An aircraft component may be small enough to fit in the palm of a hand, yet its failure can affect a much larger system. A seal that stiffens at altitude, a mount that loses adhesion or an insulating housing that changes dimension can create maintenance problems far beyond the cost of the original part."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For engineers specifying molded parts, "
+        },
+        {
+          "text": "aerospace manufacturing",
+          "href": "/markets/aerospace"
+        },
+        {
+          "text": " begins with understanding the duty cycle and the consequences of failure. Material, geometry, production controls and qualification must be considered together. The same polymer family can behave very differently when its formulation, reinforcement or cure system changes."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "start-with-the-service-environment",
+      "text": "Start with the service environment"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Define the minimum and maximum temperatures, duration of exposure, mechanical load, vibration, pressure and contact fluids. Temperature cycling may be more important than a single maximum temperature; a seal also has to maintain contact at the cold end of the cycle. Identify ozone, ultraviolet exposure and cleaning agents where relevant."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Silicone can be a candidate for broad temperature flexibility, while fluorosilicone or FKM may be considered for selected fluid environments. Nitrile and EPDM are useful in suitable oil or water/weathering applications respectively. None is a universal aircraft seal material. Fluid compatibility, low-temperature response, compression set and aging must be evaluated for the exact compound."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "choose-the-process-around-the-function",
+      "text": "Choose the process around the function"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Flexible molded parts accommodate movement, seal interfaces or isolate vibration. Rigid plastics may provide insulation, retention or structural support. "
+        },
+        {
+          "text": "Thermoset molding",
+          "href": "/solutions/molding/thermoset-molding"
+        },
+        {
+          "text": " can be useful for crosslinked materials that must retain properties under specified conditions; "
+        },
+        {
+          "text": "thermoplastic injection molding",
+          "href": "/solutions/molding/thermoplastic-injection-molding"
+        },
+        {
+          "text": " may be appropriate when a particular resin meets the requirements and the design benefits from molded features and repeatability."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A bonded mount combines the compliance of rubber with the attachment strength of a metal substrate. Specify the substrate finish, adhesive system, environmental exposure and load direction. The interface must survive the expected duty cycle; static bond strength alone may not predict fatigue performance."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Component",
+        "Primary function",
+        "Key qualification concern"
+      ],
+      "rows": [
+        [
+          "Seal or grommet",
+          "Fluid or environmental barrier",
+          "Compression set, fluid aging, fit"
+        ],
+        [
+          "Bonded mount",
+          "Isolation and load transfer",
+          "Bond durability, fatigue"
+        ],
+        [
+          "Insulating housing",
+          "Electrical separation and retention",
+          "Dielectric properties, heat, geometry"
+        ],
+        [
+          "Rigid molded bracket",
+          "Mechanical support",
+          "Load, creep, thermal cycling"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "design-for-installation-and-inspection",
+      "text": "Design for installation and inspection"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Identify critical surfaces, mating hardware, installation strain and acceptable flash or gate vestige. A gasket that seals in a test fixture may not seal after repeated installation if its corners tear or it is stretched beyond its design range. For rigid parts, consider creep under fastener loads, insert retention and the effect of fiber orientation on strength and shrinkage."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Determine the inspection condition for flexible parts before drawing release. Use a fixture that supports the part without distorting it. Identify whether inspection is required in the free state or installed state, and specify functional testing when dimensions alone cannot establish performance."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "qualify-the-supplier-and-maintain-configuration",
+      "text": "Qualify the supplier and maintain configuration"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Aerospace programs often require documented material pedigree, revision control, lot traceability and first-article evidence. Confirm whether AS9100 certification, AS9102 first-article inspection, customer source approval or export-controlled data handling applies to the specific program and manufacturing site. A quality-system certificate is not a blanket approval for every product."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The "
+        },
+        {
+          "text": "quality and compliance",
+          "href": "/about/quality"
+        },
+        {
+          "text": " review should establish inspection plans, record retention, change-notification requirements and any mandated material or process testing. Do not substitute grades, compounds or manufacturing sites without the appropriate approval. Plan lead times for qualification as well as production."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is one rubber compound suitable for all aircraft seals?",
+      "a": [
+        {
+          "text": "No. Select and qualify the exact compound against its operating fluids, temperature, deformation and life requirements."
+        }
+      ]
+    },
+    {
+      "q": "Does AS9100 certification qualify a component for flight?",
+      "a": [
+        {
+          "text": "No. Product acceptance depends on the applicable customer and regulatory requirements, including any program-specific qualification."
+        }
+      ]
+    },
+    {
+      "q": "When should an aerospace molder be involved?",
+      "a": [
+        {
+          "text": "Before finalizing material, geometry and tolerances, so process feasibility and qualification requirements can be addressed early."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "Share the applicable non-controlled drawing information, material specifications, intended environment and forecast. SYNC can review molding, compounding, bonded assembly and production requirements and arrange appropriate data-handling procedures before receiving controlled files."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/molding/thermoset-molding",
+    "/solutions/molding/thermoplastic-injection-molding"
+  ]
+}

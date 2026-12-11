@@ -1,0 +1,219 @@
+{
+  "id": "NEW-003",
+  "slug": "pfas-free-elastomer-alternatives",
+  "title": "PFAS-Free Elastomer Alternatives: Engineering Trade-Offs and Qualification",
+  "category": "materials",
+  "seoTitle": "PFAS-Free Elastomer Alternatives: Engineering Guide | SYNC",
+  "metaDescription": "Evaluate alternatives to fluorinated elastomers using service conditions, compound declarations, testing and controlled qualification.",
+  "keywords": [
+    "PFAS-free elastomers",
+    "FKM alternatives",
+    "fluorinated rubber replacement",
+    "PFAS material qualification"
+  ],
+  "legacy": {
+    "title": "New article — no legacy article URL; original content developed from SYNC capabilities and technical references."
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/pfas-free-elastomer-alternatives.jpg",
+    "alt": "Three black and orange perimeter gaskets with different sealing profiles.",
+    "width": 1024,
+    "height": 682
+  },
+  "summary": "A seal specified years ago for its fuel resistance and high-temperature performance may now be subject to a customer's PFAS reduction initiative. The challenge is not simply finding a rubber with the same hardness. It is preserving the seal's function while meeting a new chemical-content requirement.",
+  "readingMinutes": 4,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A seal specified years ago for its fuel resistance and high-temperature performance may now be subject to a customer's PFAS reduction initiative. The challenge is not simply finding a rubber with the same hardness. It is preserving the seal's function while meeting a new chemical-content requirement."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "PFAS are a broad group of fluorinated substances. Depending on the applicable definition, the scope can include fluorinated polymers and elastomers as well as additives and other ingredients. The engineering task is to identify the exact restriction and qualify a formulation that meets it without creating a new failure mode."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "define-what-pfas-free-means-for-the-program",
+      "text": "Define what PFAS-free means for the program"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Regulatory requirements vary by jurisdiction, product category and chemical definition. The European REACH restriction process and U.S. TSCA reporting rules are not interchangeable, and reporting obligations do not themselves establish a universal prohibition. Determine the relevant rule, customer specification, effective date, threshold and evidence requirements. A declaration of no intentionally added PFAS is not necessarily equivalent to an analytical finding below an agreed detection limit."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Review the entire compound, including processing aids, fillers, coatings and any associated adhesive or release agents. Request a supplier declaration that addresses the applicable definition and scope. Where testing is required, agree on sampling, analytical method, detection limits and interpretation. Total fluorine screening alone cannot identify every individual PFAS or establish compliance with every definition."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "start-with-the-operating-envelope",
+      "text": "Start with the operating envelope"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Fluorocarbon elastomers such as FKM are frequently selected for combinations of heat, oils and aggressive fluids. No single nonfluorinated polymer duplicates every FKM or FFKM grade. Break the specification into fluid exposure, continuous and peak temperature, pressure, deformation, compression set, permeation, fatigue and expected lifetime. Rank the requirements according to actual function rather than assuming all historical material limits are essential."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "screen-candidate-compound-families",
+      "text": "Screen candidate compound families"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Use the table as a starting point for "
+        },
+        {
+          "text": "rubber compounding",
+          "href": "/solutions/compounding-and-bonding/rubber-compounding"
+        },
+        {
+          "text": ", not as a substitution approval. EPDM can be effective in water and weather exposure but generally performs poorly in petroleum oils. NBR and HNBR may be considered for oils and fuels with grade-specific limitations. Silicone offers useful temperature flexibility but may have limitations in tear, fuel exposure or permeation. AEM and ACM may be considered for certain hot-oil environments. Verify the full formulation; the base polymer name is not evidence of PFAS-free status."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "qualify-the-actual-part-and-process",
+      "text": "Qualify the actual part and process"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "First compare the incumbent and candidates using agreed test methods. Evaluate hardness, tensile behavior, compression set and changes after exposure to the actual fluid at representative temperatures. Then mold parts and measure dimensions, shrinkage, flash and fit. Include leak, pressure, fatigue or bond tests as applicable. Compare aged performance, not only initial results. A different formulation can alter cure and tooling requirements; even an apparently acceptable laboratory specimen may fail in an assembled device."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "control-the-transition",
+      "text": "Control the transition"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Approve the replacement through the customer's change-control process. Define lot traceability, material declarations, acceptance criteria and production controls. Keep existing approved material available where permitted until the replacement is qualified. For difficult substitutions, an engineering review may identify a geometry or system change that makes a nonfluorinated compound viable. Explore SYNC's "
+        },
+        {
+          "text": "additional solutions",
+          "href": "/solutions/additional"
+        },
+        {
+          "text": " for PFAS alternatives and connect qualification with "
+        },
+        {
+          "text": "quality and compliance",
+          "href": "/about/quality"
+        },
+        {
+          "text": " requirements."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "engineering-decision-summary",
+      "text": "Engineering decision summary"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Candidate family",
+        "Potential fit",
+        "Screen carefully for"
+      ],
+      "rows": [
+        [
+          "EPDM",
+          "Water, weather, selected steam duties",
+          "Petroleum oils and fuels"
+        ],
+        [
+          "NBR / HNBR",
+          "Oil and selected fuel exposure",
+          "Heat, ozone and fluid-specific aging"
+        ],
+        [
+          "VMQ silicone",
+          "Temperature flexibility",
+          "Tear, swelling and permeation"
+        ],
+        [
+          "ACM / AEM",
+          "Selected hot-oil applications",
+          "Water, low temperature and fluid compatibility"
+        ]
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is a nonfluorinated base polymer automatically PFAS-free?",
+      "a": [
+        {
+          "text": "No. The entire formulation and applicable definition must be reviewed."
+        }
+      ]
+    },
+    {
+      "q": "Can EPDM replace FKM?",
+      "a": [
+        {
+          "text": "Sometimes, especially in compatible aqueous service. It is generally unsuitable as a direct substitute in petroleum-oil exposure."
+        }
+      ]
+    },
+    {
+      "q": "What tests are needed to qualify an alternative?",
+      "a": [
+        {
+          "text": "Use the original functional requirements to select material aging and finished-part tests, with customer-approved acceptance criteria."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "Share the incumbent compound, service conditions, governing PFAS requirement and qualification criteria. SYNC can help screen alternatives and plan a controlled material transition."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/compounding-and-bonding/rubber-compounding",
+    "/solutions/additional"
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "id": "NEW-023",
+  "slug": "kiss-cutting-adhesive-backed-gaskets",
+  "title": "Kiss Cutting Adhesive-Backed Gaskets and Pads: Designing for Efficient Assembly",
+  "category": "processes",
+  "seoTitle": "Kiss Cutting Adhesive-Backed Gaskets & Pads | SYNC",
+  "metaDescription": "Learn how kiss cutting keeps adhesive-backed gaskets on a release liner, and how material stack-up, liner and packaging influence assembly.",
+  "keywords": [
+    "kiss cutting",
+    "adhesive backed gasket",
+    "peel and stick gasket",
+    "release liner",
+    "precision converting"
+  ],
+  "legacy": {
+    "title": "New article; complements REDCO legacy cutting capabilities and SYNC cutting solution, not an identified standalone legacy article."
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/kiss-cutting-adhesive-backed-gaskets.jpg",
+    "alt": "Assorted small flat components arranged on carrier sheets and strips.",
+    "width": 1024,
+    "height": 682
+  },
+  "summary": "When an assembly line installs hundreds of small gaskets or cushioning pads, the time spent separating and positioning each component can rival the cost of the part itself. A gasket delivered loose with an individual backing may be awkward to handle, especially if it is thin or flexible.",
+  "readingMinutes": 3,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "When an assembly line installs hundreds of small gaskets or cushioning pads, the time spent separating and positioning each component can rival the cost of the part itself. A gasket delivered loose with an individual backing may be awkward to handle, especially if it is thin or flexible."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Kiss cutting converts a sheet or roll into shaped components while leaving a carrier liner sufficiently intact to hold the parts together. For pressure-sensitive adhesive-backed components, this can simplify placement and reduce handling without changing the functional gasket design."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "how-kiss-cutting-differs-from-through-cutting",
+      "text": "How kiss cutting differs from through cutting"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "In a typical adhesive-backed construction, the face material and adhesive are cut to the desired outline, while the release liner is not cut through. The liner carries the parts until they are removed for assembly. Through cutting separates the complete stack into individual pieces."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Cutting solutions",
+          "href": "/solutions/cutting"
+        },
+        {
+          "text": " can be evaluated around the delivery format: individual pieces, carrier sheets or rolls. The decision should reflect part geometry, material, quantity and the customer's method of installation rather than only the cost of the cutting operation."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "engineer-the-entire-material-stack",
+      "text": "Engineer the entire material stack"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A gasket stack may include solid rubber or foam, a pressure-sensitive adhesive, and a paper or film release liner. The base material must meet the sealing or cushioning requirements. The adhesive must suit the mating substrate, temperature, contamination exposure and assembly pressure. The liner must release predictably without tearing or damaging the part."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Foam compressibility, adhesive thickness and liner variation can change the effective cutting depth. Narrow sections may stretch when peeled, and a soft adhesive can cause edge tack or sticking. Material trials should evaluate the complete laminate, not the face stock alone."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Delivery method",
+        "Best fit to evaluate",
+        "Design concern"
+      ],
+      "rows": [
+        [
+          "Loose through-cut pieces",
+          "Individual handling or no carrier need",
+          "Sorting and liner removal"
+        ],
+        [
+          "Kiss-cut sheets",
+          "Manual assembly or kits",
+          "Peel access and spacing"
+        ],
+        [
+          "Kiss-cut rolls",
+          "Repeatable feeding or automated placement",
+          "Orientation, pitch and liner strength"
+        ],
+        [
+          "Molded gasket",
+          "Three-dimensional functional profile",
+          "Tooling and assembly fit"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "design-the-presentation-for-the-assembly-line",
+      "text": "Design the presentation for the assembly line"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Specify the usable liner width, part orientation, spacing, winding direction if supplied in rolls, and whether waste surrounding the parts should be removed. Consider whether an operator needs a peel tab, grouped kit or a particular position on the carrier. Automated placement may require additional registration features."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A flat gasket may be made by cutting sheet material, whereas a three-dimensional sealing lip or integral boss may require "
+        },
+        {
+          "text": "molding",
+          "href": "/solutions/molding"
+        },
+        {
+          "text": ". A combined program can use molded and converted components where each makes sense."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "define-inspection-and-acceptance-criteria",
+      "text": "Define inspection and acceptance criteria"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Verify part dimensions, complete face-layer separation, liner integrity, adhesive transfer, release behavior and packaging condition. The customer should define how much liner scoring, if any, is acceptable. Establish functional adhesion and sealing tests on the actual substrate and use the "
+        },
+        {
+          "text": "quality plan",
+          "href": "/about/quality"
+        },
+        {
+          "text": " to manage approved material substitutions."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does kiss cutting cut the release liner?",
+      "a": [
+        {
+          "text": "It should not cut through the carrier; acceptable scoring must be defined for the construction."
+        }
+      ]
+    },
+    {
+      "q": "Can every foam be kiss cut?",
+      "a": [
+        {
+          "text": "No. Material compressibility, thickness, adhesive and liner need to be evaluated together."
+        }
+      ]
+    },
+    {
+      "q": "Is the adhesive necessarily the primary seal?",
+      "a": [
+        {
+          "text": "No. It may only locate the gasket during assembly; sealing performance must be verified separately."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "Send your part drawing, material stack, mating surface, desired delivery format and annual volume. SYNC can review cutting options and ways to simplify component handling."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/cutting",
+    "/solutions/molding"
+  ]
+}

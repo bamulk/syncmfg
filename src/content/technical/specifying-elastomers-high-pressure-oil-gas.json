@@ -1,0 +1,223 @@
+{
+  "id": "NEW-010",
+  "slug": "specifying-elastomers-high-pressure-oil-gas",
+  "title": "Specifying Elastomers for High-Pressure Oil and Gas Applications",
+  "category": "applications",
+  "seoTitle": "High-Pressure Oil & Gas Elastomer Selection | SYNC",
+  "metaDescription": "Learn how fluid exposure, pressure cycling, rapid gas decompression and compound qualification affect elastomer selection for oil and gas equipment.",
+  "keywords": [
+    "oil and gas elastomers",
+    "high pressure seals",
+    "rapid gas decompression",
+    "sour gas elastomer qualification",
+    "ISO 23936-2"
+  ],
+  "legacy": {
+    "title": "New article — no legacy article URL; original content developed from SYNC capabilities and technical references."
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/specifying-elastomers-high-pressure-oil-gas.jpg",
+    "alt": "Illustrative assortment of black molded components with metal substrates and inserts.",
+    "width": 1536,
+    "height": 1024
+  },
+  "summary": "An elastomer seal in high-pressure gas service can appear undamaged while the equipment is pressurized. When pressure is released, absorbed gas may expand within the rubber faster than it can escape, creating internal cracks, blisters or splits. This failure mechanism is known as rapid gas decompression (RGD).",
+  "readingMinutes": 3,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "An elastomer seal in high-pressure gas service can appear undamaged while the equipment is pressurized. When pressure is released, absorbed gas may expand within the rubber faster than it can escape, creating internal cracks, blisters or splits. This failure mechanism is known as rapid gas decompression (RGD)."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Oil and gas service introduces a combination of chemical exposure, pressure, temperature and mechanical demands that cannot be reduced to a single hardness value or polymer family. Selecting a compound requires a defined operating envelope and a qualification plan for the actual service."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "define-the-fluid-and-pressure-history",
+      "text": "Define the fluid and pressure history"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Record the complete fluid composition, including hydrocarbons, water, carbon dioxide, hydrogen sulfide and treatment chemicals where relevant. Include operating and shutdown temperatures, maximum differential pressure, exposure duration and pressure cycling. Wet sour environments and aggressive additives can alter material behavior substantially."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For "
+        },
+        {
+          "text": "oil and gas components",
+          "href": "/markets/oil-and-gas"
+        },
+        {
+          "text": ", also identify the sealing geometry, mating surfaces, gaps, movement and the consequences of leakage. In high-pressure equipment, the seal system and supporting hardware are as important as the elastomer formulation."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "screen-material-families-without-assuming-equivalence",
+      "text": "Screen material families without assuming equivalence"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "NBR and HNBR are often evaluated for compatible petroleum-based fluids; certain HNBR formulations provide improved heat and aging characteristics compared with conventional NBR. FKM and FFKM are candidates for selected demanding chemical and temperature environments. FEPM may be considered for certain steam, base or sour-service duties. None of these labels alone establishes RGD resistance or suitability for a particular gas mixture."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Custom rubber compounding",
+          "href": "/solutions/compounding-and-bonding/rubber-compounding"
+        },
+        {
+          "text": " involves selecting polymer, fillers and cure systems together. Compound-specific evidence is essential, especially if a specification names an approved formulation rather than a generic family."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "address-rapid-gas-decompression-and-extrusion-separately",
+      "text": "Address rapid gas decompression and extrusion separately"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Gas absorption and subsequent decompression can create internal damage, even when a seal appears acceptable externally. RGD resistance is assessed under defined conditions; it depends on compound formulation, seal geometry, pressure, temperature, gas composition and exposure history. A result for one test regime should not be extrapolated automatically to another."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Extrusion is a different mechanism: differential pressure can force rubber into clearance gaps, producing damage and leakage. Review gland dimensions, tolerances, support and the need for backup elements with the equipment designer. Simply specifying a harder compound can compromise low-temperature sealing or installation behavior."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Risk",
+        "Typical concern",
+        "Evidence to request"
+      ],
+      "rows": [
+        [
+          "Fluid aging",
+          "Swelling, softening, embrittlement",
+          "Grade-specific exposure data"
+        ],
+        [
+          "Gas decompression",
+          "Internal cracking or blistering",
+          "Relevant RGD qualification report"
+        ],
+        [
+          "Extrusion",
+          "Damage at clearance gaps",
+          "Gland and pressure-system validation"
+        ],
+        [
+          "Thermal cycling",
+          "Loss of recovery or stiffness",
+          "Aging and functional test data"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "qualify-materials-and-finished-components",
+      "text": "Qualify materials and finished components"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "ISO 23936-2 provides a framework for qualification of elastomers used in oil and gas production equipment. Customers may also specify NORSOK M-710 or program-specific protocols. Confirm the governing revision, test medium, pressure and temperature conditions, acceptance criteria and whether a particular compound has relevant evidence. Qualification of a material is not blanket approval of every molded geometry or finished assembly."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Evaluate molded seals for dimensional conformity, cure consistency, material traceability and application-specific functional behavior. For bonded parts, include relevant "
+        },
+        {
+          "text": "bond integrity requirements",
+          "href": "/solutions/compounding-and-bonding/rubber-to-metal-bonding"
+        },
+        {
+          "text": " after exposure. Maintain change control for compound, process and supplier changes so that approved results remain tied to the production configuration."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is every FKM compound suitable for sour gas?",
+      "a": [
+        {
+          "text": "No. The specific compound and service chemistry must be qualified against the required conditions."
+        }
+      ]
+    },
+    {
+      "q": "Does an RGD test establish a maximum operating pressure?",
+      "a": [
+        {
+          "text": "Not by itself. Test conditions and component geometry must be evaluated with the full seal system and equipment specification."
+        }
+      ]
+    },
+    {
+      "q": "Can an approved elastomer formulation be changed without retesting?",
+      "a": [
+        {
+          "text": "Only through the applicable customer change-control process; the required requalification depends on the change and governing specification."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "Provide service media, operating conditions, seal geometry, required standards and approved material specifications. SYNC can assess manufacturing and compound options; program-specific qualification must be agreed before release."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/compounding-and-bonding/rubber-compounding",
+    "/solutions/compounding-and-bonding/rubber-to-metal-bonding"
+  ]
+}

@@ -49,15 +49,63 @@ notes are quoted because they are still open with the client.
 | `rubber-material-selection-guide.jpg` | embedded in the LEG-026 package (IMG-061). Brief: "Enhanced marketing image; verify geometry and permissions. Individual compounds are not identified." | LEG-026 | 1672×941 |
 | `rubber-to-metal-bonding-design-guidelines.jpg` | embedded in the NEW-002 package (IMG-009, the same picture as LEG-024's). Brief: "Apparent source photograph; verify publication permissions and actual bonding mechanism. No geometry changes." | NEW-002 | 1024×682 |
 | `rubber-roller-covering-and-refurbishment.jpg` | embedded in the NEW-009 package (IMG-044). Brief: "Apparent original component photograph; confirm material and customer permissions. Supporting before/after comparison available as IMG-022, subject to provenance and verification." | NEW-009 | 1024×682 |
+| `engineered-rubber-plastic-components-aerospace.jpg` | embedded in the LEG-005 package ("Engineered Rubber Components on Metal"). Brief: "Representative product illustration; confirm image provenance and customer permissions; no aircraft qualification implied." | LEG-005 | 1672×941 |
+| `domestic-manufacturing-supply-chain-resilience.jpg` | embedded in the LEG-007 package ("Branded Sync Manufacturing Floor", the same picture as LEG-009's). Brief: "Representative facility image; confirm site and image approval; no specific capacity claim." | LEG-007 | 1448×1086 |
+| `thermoset-plastics-engineering-case-study.jpg` | embedded in the LEG-008 package ("Orange and Teal Precision Components", the same picture as the thermoset landing page hero LEG-001 uses). Brief: "Illustrative geometry only; not photographs of the three historical case parts. Verify original grade records and any customer permission before release." | LEG-008 | 1671×941 |
+| `us-based-mold-design-tool-manufacturing.jpg` | embedded in the LEG-011 package ("Bright Industrial Machine Shop Workstations"). Brief: "Representative manufacturing environment, not a verified moldmaking workstation; replace with actual toolroom photo when available." | LEG-011 | 1448×1086 |
+| `micro-injection-molding-design-considerations.jpg` | embedded in the LEG-013 package ("Gray Silicone Components on Brushed Metal", the same picture as LEG-012's). Brief: "Illustrative small molded parts only; no resin, scale, micro-molding process or tolerance implied. Dedicated micro-press capability not verified; confirm before quoting." | LEG-013 | 1670×941 |
+| `injection-molding-case-study-existing-tool-material-selection.jpg` | embedded in the LEG-014 package (IMG-001, the same picture as LEG-002's, smaller). Brief: "Representative manufacturing image, not the historical customer part or tool. … Confirm customer permission and any later qualification results before adding them." | LEG-014 | 1600×740 |
+| `protecting-intellectual-property-reshoring-manufacturing.jpg` | embedded in the LEG-017 package ("Automated Assembly Line Behind Safety Fencing", the same picture as LEG-004's). Brief: "Illustrative manufacturing equipment; does not depict information-security controls, classified work or a certified secure environment." Portrait: the hero crops its middle | LEG-017 | 1086×1448 |
+| `evolution-plastic-injection-molding-technology.jpg` | embedded in the LEG-018 package (IMG-004, the same picture as LEG-003's and LEG-009's). Brief: "Enhanced representative manufacturing environment; not a historical photograph or evidence of specific machine technology." | LEG-018 | 1448×1086 |
+| `compression-vs-transfer-vs-injection-rubber-molding.jpg` | embedded in the NEW-001 package ("Premium Industrial Rubber Components Shot", the same picture as LEG-026's and as the rubber molding landing page hero LEG-022 uses). Brief: "Illustrative marketing image from supplied library; verify geometry and publication suitability. No specific molding process inferred." | NEW-001 | 1672×941 |
+| `pfas-free-elastomer-alternatives.jpg` | embedded in the NEW-003 package (gasket photo, the same picture as NEW-007's, NEW-017's and NEW-020's). Brief: "Source gasket photograph; material chemistry is unknown. Do not identify the photographed parts as PFAS-free." | NEW-003 | 1024×682 |
+| `reverse-engineering-obsolete-rubber-plastic-components.jpg` | embedded in the NEW-004 package (roller photo). Brief: "Source roller photo illustrates a legacy sample, not scanning equipment or a documented reverse-engineering project." **Small and square:** the hero enlarges it and crops it to a wide strip, so it looks soft; worth replacing | NEW-004 | 500×500 |
+| `natural-latex-dip-molding-vs-other-molding-processes.jpg` | embedded in the NEW-005 package ("Ceramic Cone Assembly Line Inspection"). Brief: "Illustrative uploaded production image; confirm it represents dip tooling before release or substitute approved Canton dip-line photography." | NEW-005 | 1448×1086 |
+| `large-format-rubber-compression-molding.jpg` | embedded in the NEW-006 package (20221205_141708.jpg, IMG-077, the same picture as LEG-025's and NEW-016's). Brief: "Source photo; verify actual dimensions, materials and customer permissions. No numerical size claimed." | NEW-006 | 1800×1350 |
+| `epdm-vs-silicone-vs-fkm-for-seals.jpg` | embedded in the NEW-007 package (gasket photo, the same file as NEW-020's; same picture as NEW-003's and NEW-017's). Brief: "Original gasket photograph; compound identity and customer approval must be confirmed. Do not imply the colors identify EPDM, silicone or FKM." | NEW-007 | 1024×682 |
+| `rubber-valve-components-material-and-molding-selection.jpg` | embedded in the NEW-008 package (component photo). Brief: "Existing component photograph; exact end use is not confirmed. Representative bonded geometry only; do not label as a specific valve model or approved water-contact component." | NEW-008 | 1024×682 |
+| `specifying-elastomers-high-pressure-oil-gas.jpg` | embedded in the NEW-010 package ("Precision-Machined Components on Steel"). Brief: "Enhanced product-style illustration. Exact materials, service duty and customer approval unverified; not evidence of oilfield or high-pressure qualification." | NEW-010 | 1536×1024 |
+| `thermoset-vs-high-temperature-thermoplastics.jpg` | embedded in the NEW-011 package ("Industrial Worker Operating Blue Molding Machine", the same picture as LEG-002's). Brief: "Branded illustrative manufacturing image. Exact press type and resin in use not established; do not identify as a thermoset or high-temperature resin production run." | NEW-011 | 1800×833 |
+| `how-to-prepare-manufacturing-rfq-molded-components.jpg` | embedded in the NEW-012 package ("Industrial Rubber and Plastic Components", the same picture as NEW-019's). Brief: "Illustrative marketing image; verify suitability and do not infer particular material grades or customer applications." | NEW-012 | 1671×941 |
+| `dimensional-tolerances-molded-rubber-components.jpg` | embedded in the NEW-013 package (gasket photo from the same shoot as NEW-003's, a different picture). Brief: "Original gasket image; no specific dimensions, material, tolerance class or inspection results implied." | NEW-013 | 1024×682 |
+| `precision-die-cutting-materials-tolerances-applications.jpg` | embedded in the NEW-014 package (gasket assortment photo). Brief: "Original product photograph; verify material identities and customer publication permission; no tolerances or specific composition implied." | NEW-014 | 1024×682 |
+| `liquid-silicone-rubber-vs-high-consistency-rubber.jpg` | embedded in the NEW-015 package (IMG-060, "Pastel Hollow Sleeves on Brushed Metal"). Brief: "Enhanced representative component image; silicone composition and exact molding method are not verified. Replace with confirmed silicone component or LSR press photography if available." | NEW-015 | 1600×900 |
+| `shore-a-vs-shore-d-durometer-hardness.jpg` | embedded in the NEW-016 package (20221205_141708.jpg, IMG-077, the same picture as LEG-025's and NEW-006's). Brief: "Apparent original product assortment; no durometer, material or test result is implied." | NEW-016 | 1600×1200 |
+| `compression-set-long-term-sealing-performance.jpg` | embedded in the NEW-017 package (IMG-065, the same picture as NEW-003's, NEW-007's and NEW-020's). Brief: "Apparent original gasket photograph. No test result, material identity or sealing qualification is implied." | NEW-017 | 1024×682 |
+| `cryogenic-deflashing-molded-rubber-components.jpg` | embedded in the NEW-018 package (IMG-002, "Industrial Worker Operating Precision Machinery"). Brief: "Enhanced photograph of apparent finishing equipment; confirm machine identification, guarding and actual cryogenic deflashing capability before publication or quoting." | NEW-018 | 1600×740 |
+| `conductive-antistatic-insulating-rubber.jpg` | embedded in the NEW-019 package (IMG-058, the same picture as NEW-012's). Brief: "Representative enhanced component image; electrical behavior and compound identity are not established by appearance. Verify image approval." | NEW-019 | 1671×941 |
+| `rubber-chemical-compatibility-heat-aging-testing.jpg` | embedded in the NEW-020 package (IMG-065, the same file as NEW-007's; same picture as NEW-003's and NEW-017's). Brief: "Apparent source photograph; specific polymer, chemical resistance and customer permission must be confirmed." | NEW-020 | 1024×682 |
+| `fabric-reinforced-rubber-diaphragm-design.jpg` | embedded in the NEW-021 package (20221205_130856.jpg, IMG-071). Brief: "Source photo contains identifiable markings. Obtain customer permission or replace with approved anonymous diaphragm image; reinforcement and materials are unverified." **The black diaphragm shows a maker's name ("HILLS McCANNA") and part markings** | NEW-021 | 1800×1350 |
+| `rubber-vibration-isolators-mount-design.jpg` | embedded in the NEW-022 package (IMG-020). Brief: "Apparent source photo; confirm part use and permission. No load rating is implied." | NEW-022 | 1024×768 |
+| `kiss-cutting-adhesive-backed-gaskets.jpg` | embedded in the NEW-023 package (IMG-043). Brief: "Apparent source photograph; exact adhesive and liner construction unverified. Confirm rights before publication." | NEW-023 | 1024×682 |
+| `first-article-inspection-molded-components.jpg` | embedded in the NEW-024 package (IMG-017). Brief: "Source photo illustrates a batch of components, not an inspection being performed. No first article or approval status implied. Confirm permission." | NEW-024 | 1024×768 |
 
-The twelve embedded photos (batches 2 and 3) are written by `scripts/import-tech-articles.py`
+Batches 4–8 (the last 30 rows, LEG-005 to NEW-024) are **preview only**:
+imported 2026-12-10 on branch `technical-center-batch4`, not live.
+
+The 42 embedded photos (batches 2 to 8) are written by `scripts/import-tech-articles.py`
 (re-encoded: JPEG quality 82, progressive, no metadata, at most 2000px wide);
 replace them by sending a revised package, not by editing the files. The
 LEG-002, -003, -004 and -012 briefs name a preferred replacement image if one
 is approved, as do LEG-009, -010 and -019. Four batch 3 photos repeat a batch 2
 picture (LEG-009/LEG-003, LEG-010/LEG-002, LEG-019/LEG-004, NEW-002/LEG-024),
 so each pair has the same header photo (and social-share image); the hub
-and topic listings show no photos. Captions under the photos in the packages
+and topic listings show no photos. Batches 4–8 repeat pictures much more
+(the same picture, sometimes at another size, found by comparing the images):
+
+- LEG-002 = LEG-010 = LEG-014 = NEW-011 (blue molding machine)
+- LEG-003 = LEG-009 = LEG-007 = LEG-018 (manufacturing floor)
+- LEG-004 = LEG-019 = LEG-017 (portrait, assembly line)
+- LEG-025 = NEW-006 = NEW-016 (20221205_141708.jpg)
+- NEW-003 = NEW-007 = NEW-017 = NEW-020 (gasket photo; NEW-007 and NEW-020 byte-identical)
+- LEG-026 = NEW-001 = the rubber molding landing hero that LEG-022 uses
+- LEG-012 = LEG-013; NEW-012 = NEW-019; LEG-024 = NEW-002
+- LEG-008 = the thermoset molding landing hero that LEG-001 uses
+
+The 48 articles have 27 distinct pictures. Two need attention before launch:
+NEW-004's photo is only 500×500 (soft and heavily cropped as a hero), and
+NEW-021's shows another maker's name and part markings (the brief itself says
+to get permission or replace it). Captions under the photos in the packages
 are not published per the client (Dec 10); photo notes belong in the brief.
 
 Image URLs carry a `?v=<hash>` of the file, so replacing a photo under the same

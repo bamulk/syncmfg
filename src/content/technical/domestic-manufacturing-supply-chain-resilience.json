@@ -1,0 +1,225 @@
+{
+  "id": "LEG-007",
+  "slug": "domestic-manufacturing-supply-chain-resilience",
+  "title": "Domestic Manufacturing and Supply Chain Resilience: A Guide for Molded Component Buyers",
+  "category": "applications",
+  "seoTitle": "Domestic Molding & Supply Chain Resilience | SYNC",
+  "metaDescription": "Evaluate domestic molding using landed cost, lead-time variability, tooling readiness, inventory, qualification and continuity planning.",
+  "keywords": [
+    "domestic plastic manufacturing",
+    "domestic rubber molding",
+    "supply chain resilience",
+    "reshoring molded components",
+    "total landed cost"
+  ],
+  "legacy": {
+    "url": "https://www.southwestplastics.com/articles/overseas-manufacturing-delays-raises-injection-molding-demand-in-the-u.s."
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/domestic-manufacturing-supply-chain-resilience.jpg",
+    "alt": "Manufacturing floor with molding presses, overhead lifting equipment and production personnel.",
+    "width": 1448,
+    "height": 1086
+  },
+  "summary": "A molded component costing a few dollars can stop an assembly line worth thousands of dollars an hour. When the only qualified source is far away, a delayed shipment can quickly turn a low purchase price into a very expensive sourcing decision.",
+  "readingMinutes": 3,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A molded component costing a few dollars can stop an assembly line worth thousands of dollars an hour. When the only qualified source is far away, a delayed shipment can quickly turn a low purchase price into a very expensive sourcing decision."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The disruptions experienced in 2021 highlighted the vulnerability of long replenishment routes. The lesson is not that every overseas source is unreliable or every domestic supplier is inherently safer. It is that purchasing decisions should account for the cost and variability of the entire supply chain, including the ability to recover when something changes."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "compare-total-landed-cost-rather-than-unit-price",
+      "text": "Compare total landed cost rather than unit price"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Start with annual volume and the actual landed price, including freight, duties where applicable, brokerage, packaging and handling. Add the carrying cost of cycle stock, safety stock and goods in transit. Also evaluate expected scrap, rework and engineering-change costs. Use the same demand forecast, service level and quality assumptions for both sourcing scenarios."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A domestic quote can have a higher unit price while requiring less inventory or reducing expedited shipments. Conversely, an established offshore supplier may be the best option for a stable, high-volume product. Quantify tradeoffs using current quotes rather than assuming geography determines economics."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "measure-replenishment-variability",
+      "text": "Measure replenishment variability"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A published lead time is less informative than the distribution of actual delivery times. Measure order-to-receipt performance, late orders and variation in transit and production. A buyer facing erratic lead times may need more safety stock even when average lead time appears acceptable."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For "
+        },
+        {
+          "text": "industrial manufacturing",
+          "href": "/markets/industrial"
+        },
+        {
+          "text": ", agree on forecast cadence, order flexibility, minimum quantities and escalation triggers. A blanket order with scheduled releases may align production and inventory more effectively than repeated emergency orders, provided responsibilities for inventory and obsolescence are explicit."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Cost or risk factor",
+        "What to compare",
+        "Evidence"
+      ],
+      "rows": [
+        [
+          "Landed unit cost",
+          "Price plus logistics and fees",
+          "Current quotes and route costs"
+        ],
+        [
+          "Inventory",
+          "Pipeline and safety stock",
+          "Demand and lead-time variation"
+        ],
+        [
+          "Disruption recovery",
+          "Time to accepted replacement parts",
+          "Contingency plan and trial results"
+        ],
+        [
+          "Qualification",
+          "Tool, material and process approval",
+          "Approved samples and documentation"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "qualify-tools-materials-and-secondary-operations",
+      "text": "Qualify tools, materials and secondary operations"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A second source is not a backup until it can make accepted parts. Identify who owns each mold, where it is stored, whether CAD and maintenance records are available, and which machines can run it. Review material availability and approved alternatives. A tool may need modifications or trial runs before it is production-ready."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Compare "
+        },
+        {
+          "text": "molding solutions",
+          "href": "/solutions/molding"
+        },
+        {
+          "text": " and downstream operations together. A part molded domestically but sent overseas for finishing may retain much of its original exposure. Confirm test fixtures, insert sources, packaging and special process requirements. Where required, obtain customer approval before changing source or site."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "develop-a-practical-continuity-plan",
+      "text": "Develop a practical continuity plan"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For critical parts, define a disruption scenario and a recovery target: how long can assembly continue if a tool fails or a material shipment is late? Determine whether inventory, alternate capacity, spare inserts or duplicated tooling provide the best protection. Consider the cost of qualifying two sources relative to the potential impact of an outage."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The "
+        },
+        {
+          "text": "manufacturing locations",
+          "href": "/locations"
+        },
+        {
+          "text": " and capabilities of a supplier are relevant, but multiple facilities do not guarantee interchangeable capacity. Confirm that alternate tooling, process, materials, quality approvals and logistics are actually available for the particular part. Revisit the plan when demand, equipment or specifications change."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is domestic manufacturing always cheaper?",
+      "a": [
+        {
+          "text": "No. Compare total landed cost and service risk under consistent assumptions."
+        }
+      ]
+    },
+    {
+      "q": "Should every molded part have two suppliers?",
+      "a": [
+        {
+          "text": "Not necessarily. Prioritize parts according to outage impact, qualification cost and recovery time."
+        }
+      ]
+    },
+    {
+      "q": "Can an existing overseas mold run immediately in a U.S. press?",
+      "a": [
+        {
+          "text": "Only after checking ownership, condition, machine compatibility and part qualification."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "SYNC can review your molded rubber and plastic sourcing requirements, existing tooling, release schedules and qualification needs. Share the part forecast, current sourcing constraints and desired transition timing so we can evaluate a realistic manufacturing plan."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/molding"
+  ]
+}

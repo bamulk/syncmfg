@@ -1,0 +1,247 @@
+{
+  "id": "NEW-013",
+  "slug": "dimensional-tolerances-molded-rubber-components",
+  "title": "Dimensional Tolerances for Molded Rubber Components: A Practical Engineering Guide",
+  "category": "quality",
+  "seoTitle": "Molded Rubber Dimensional Tolerances | SYNC",
+  "metaDescription": "Understand ARPM and ISO rubber molding tolerances, fixed and closure dimensions, shrinkage, measurement methods and drawing requirements.",
+  "keywords": [
+    "molded rubber tolerances",
+    "ARPM A1 A2 A3 A4",
+    "ISO 3302-1",
+    "rubber molding dimensional tolerance",
+    "fixed and closure dimensions"
+  ],
+  "legacy": {
+    "title": "New article — no legacy article URL; original content developed from SYNC capabilities and technical references."
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/dimensional-tolerances-molded-rubber-components.jpg",
+    "alt": "Orange molded perimeter gasket with a contoured rectangular sealing profile.",
+    "width": 1024,
+    "height": 682
+  },
+  "summary": "An elastomer gasket can be molded to a dimension, measured on an inspection table and then change shape as soon as it is installed. Unlike a machined metal part, rubber is compliant. The way it is supported, measured and conditioned can influence the reported dimension.",
+  "readingMinutes": 4,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "An elastomer gasket can be molded to a dimension, measured on an inspection table and then change shape as soon as it is installed. Unlike a machined metal part, rubber is compliant. The way it is supported, measured and conditioned can influence the reported dimension."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Dimensional requirements for molded rubber should distinguish the features that control fit or sealing from those that can accommodate normal process variation. A tighter tolerance is useful only when it protects a functional requirement and can be measured consistently."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "understand-the-sources-of-dimensional-variation",
+      "text": "Understand the sources of dimensional variation"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Rubber compounds change dimension during cure and cooling. Shrinkage depends on formulation, cure conditions, geometry, reinforcement and tooling. Mold alignment, material flow, flash and trimming can introduce additional variation. Post-cure or environmental conditioning may also change dimensions."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "In "
+        },
+        {
+          "text": "compression molding",
+          "href": "/solutions/molding/compression-molding"
+        },
+        {
+          "text": " and "
+        },
+        {
+          "text": "transfer molding",
+          "href": "/solutions/molding/transfer-molding"
+        },
+        {
+          "text": ", the relationship between a feature and the mold parting line is particularly important. Tooling and production controls can reduce variation, but the finished material is not a rigid machined object."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "distinguish-fixed-and-closure-dimensions",
+      "text": "Distinguish fixed and closure dimensions"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A fixed dimension is established within a mold element and is not directly affected by the separation of mold halves at closure. A closure dimension is influenced by how the mold closes, such as the thickness of a part formed between opposing mold surfaces. Closure dimensions may require more allowance because of additional sources of variation."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Consider a simple flat molded gasket: an in-plane hole-to-hole distance may be controlled within one tool half, while thickness is influenced by mold closure. This distinction must be confirmed with the actual tool design. Do not assign a tighter fixed-dimension tolerance solely because a feature is drawn in a particular view."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "select-a-tolerance-framework-that-matches-the-part",
+      "text": "Select a tolerance framework that matches the part"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The Association for Rubber Products Manufacturers (ARPM) Rubber Handbook, MO-1, identifies dimensional tolerance classes for molded rubber, including A1 (high precision) through A4 (basic). ISO 3302-1 provides dimensional tolerance classes for certain solid rubber products, including molded classes M1 through M4. Select the governing standard, edition and class explicitly; these designations should not be assumed to be numerically equivalent."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The applicable standard may exclude certain products, such as precision toroidal sealing rings in ISO 3302-1. Consult the full standard and agree on product-specific requirements rather than applying a generic tolerance class to every seal or composite. The table below summarizes the intent of the ARPM classes; use the actual handbook for numerical limits."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "ARPM class",
+        "General intent",
+        "Application consideration"
+      ],
+      "rows": [
+        [
+          "A1",
+          "Highest precision of these classes",
+          "Use where function justifies the control"
+        ],
+        [
+          "A2",
+          "Precision",
+          "Evaluate process capability and inspection"
+        ],
+        [
+          "A3",
+          "Commercial",
+          "Consider for ordinary noncritical features"
+        ],
+        [
+          "A4",
+          "Basic",
+          "Appropriate only where larger variation is acceptable"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "specify-what-must-be-measured-and-how",
+      "text": "Specify what must be measured and how"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Identify functional datums, critical fit dimensions, free-state or constrained condition, inspection temperature and conditioning time. Establish contact force and fixture design for flexible parts so that the measuring device does not distort the feature. Optical methods may be useful for compliant perimeter profiles; contact methods can be suitable when force and support are controlled."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The "
+        },
+        {
+          "text": "quality and compliance plan",
+          "href": "/about/quality"
+        },
+        {
+          "text": " should include agreed sampling, measurement-system suitability and acceptance criteria. Specify flash, mismatch and surface finish separately where they affect sealing or assembly. A dimensional pass is not a substitute for leakage, compression or other functional testing."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "use-functional-tolerancing-to-control-total-cost",
+      "text": "Use functional tolerancing to control total cost"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A drawing that imposes the tightest class on every feature can drive tooling complexity, sorting and inspection without improving field performance. Conversely, a loose tolerance on a critical sealing surface may create leakage or assembly problems. Identify the small number of truly critical dimensions, then use a realistic general tolerance for remaining features."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Review compound, tooling and assembly requirements before release. For a bonded component, agree on metal dimensions and rubber dimensions separately, along with insert location and coverage. Trial production and repeatability data help establish whether the proposed specification is sustainable."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between fixed and closure tolerances?",
+      "a": [
+        {
+          "text": "Fixed dimensions are governed within a mold element; closure dimensions are influenced by mold closure and may have additional variation."
+        }
+      ]
+    },
+    {
+      "q": "Can a rubber part hold a machined-metal tolerance?",
+      "a": [
+        {
+          "text": "Sometimes on selected features, but feasibility depends on compound, tooling, geometry and measurement conditions. Do not assume equivalence."
+        }
+      ]
+    },
+    {
+      "q": "Does specifying ARPM A1 guarantee that every feature is achievable?",
+      "a": [
+        {
+          "text": "No. The drawing, applicable size range, feature type and process capability must be reviewed with the manufacturer."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "Send your drawing, functional dimensions, compound specification, mating geometry and inspection requirements. SYNC can review tolerancing and molding feasibility before tooling or production begins."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/molding/compression-molding",
+    "/solutions/molding/transfer-molding"
+  ]
+}

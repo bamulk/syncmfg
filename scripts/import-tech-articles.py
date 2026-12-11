@@ -18,8 +18,12 @@ Each package has three or four parts; only part A is published:
                              in one paragraph), and a closing section whose last
                              line may be a link row ("Explore …  |  Request a quote")
     B / PUBLICATION BRIEF    label/value lines: article URL, SEO title, meta
-                             description, search terms, legacy URL (and, in
-                             packages with a photo, "Hero image" / "Alt text")
+                             description, search terms, legacy source (and, in
+                             packages with a photo, "Hero image" / "Alt text").
+                             "Legacy source" is free text: a title with the URL
+                             on the next line, a URL alone, or prose with no URL
+                             (new articles); whatever is there is stored, a
+                             missing one never fails the import
     C / SOCIAL DISTRIBUTION  never used (older packages also have D / LINKEDIN)
 
 Writes src/content/technical/<slug>.json (one per article), the generated
@@ -69,15 +73,16 @@ CATEGORIES = {
 }
 
 # One entry per article package. `published` is the date shown on the page
-# and in search results. All dates here are real: the first six articles
-# launched 2026-12-10, and batches 2 and 3 launched 2026-12-10 too (client
-# approval the same day).
+# and in search results. The first six articles and batches 2 and 3 have real
+# dates (all launched 2026-12-10, client approval the same day). Batches 4-8
+# (the 30 entries at the end) are preview only: their 2026-12-10 is a
+# placeholder, so set the real date at launch.
 # `hero` (optional) is a photo (path under public/) and alt text describing
 # that photo. It overrides the header photo embedded in the package; without
 # it the embedded photo is used (written to public/images/technical/<slug>.jpg),
 # and a package with neither fails. The first six came without photos, so
 # LEG-006, -015 and -016 use the client's supplied photo and the others reuse
-# existing site photos; batches 2 and 3 have their photos embedded.
+# existing site photos; batches 2 to 8 have their photos embedded.
 # IDs are LEG-nnn (rewrites of legacy pages) or NEW-nnn (new articles).
 ARTICLES = {
     "LEG-001": dict(
@@ -134,6 +139,66 @@ ARTICLES = {
     "NEW-002": dict(published="2026-12-10"),
     # batch 3: launched 2026-12-10 (real date)
     "NEW-009": dict(published="2026-12-10"),
+    # batches 4–8: preview only — set the real date at launch
+    "LEG-005": dict(published="2026-12-10"),
+    # batches 4–8: preview only — set the real date at launch
+    "LEG-007": dict(published="2026-12-10"),
+    # batches 4–8: preview only — set the real date at launch
+    "LEG-008": dict(published="2026-12-10"),
+    # batches 4–8: preview only — set the real date at launch
+    "LEG-011": dict(published="2026-12-10"),
+    # batches 4–8: preview only — set the real date at launch
+    "LEG-013": dict(published="2026-12-10"),
+    # batches 4–8: preview only — set the real date at launch
+    "LEG-014": dict(published="2026-12-10"),
+    # batches 4–8: preview only — set the real date at launch
+    "LEG-017": dict(published="2026-12-10"),
+    # batches 4–8: preview only — set the real date at launch
+    "LEG-018": dict(published="2026-12-10"),
+    # batches 4–8: preview only — set the real date at launch
+    "NEW-001": dict(published="2026-12-10"),
+    # batches 4–8: preview only — set the real date at launch
+    "NEW-003": dict(published="2026-12-10"),
+    # batches 4–8: preview only — set the real date at launch
+    "NEW-004": dict(published="2026-12-10"),
+    # batches 4–8: preview only — set the real date at launch
+    "NEW-005": dict(published="2026-12-10"),
+    # batches 4–8: preview only — set the real date at launch
+    "NEW-006": dict(published="2026-12-10"),
+    # batches 4–8: preview only — set the real date at launch
+    "NEW-007": dict(published="2026-12-10"),
+    # batches 4–8: preview only — set the real date at launch
+    "NEW-008": dict(published="2026-12-10"),
+    # batches 4–8: preview only — set the real date at launch
+    "NEW-010": dict(published="2026-12-10"),
+    # batches 4–8: preview only — set the real date at launch
+    "NEW-011": dict(published="2026-12-10"),
+    # batches 4–8: preview only — set the real date at launch
+    "NEW-012": dict(published="2026-12-10"),
+    # batches 4–8: preview only — set the real date at launch
+    "NEW-013": dict(published="2026-12-10"),
+    # batches 4–8: preview only — set the real date at launch
+    "NEW-014": dict(published="2026-12-10"),
+    # batches 4–8: preview only — set the real date at launch
+    "NEW-015": dict(published="2026-12-10"),
+    # batches 4–8: preview only — set the real date at launch
+    "NEW-016": dict(published="2026-12-10"),
+    # batches 4–8: preview only — set the real date at launch
+    "NEW-017": dict(published="2026-12-10"),
+    # batches 4–8: preview only — set the real date at launch
+    "NEW-018": dict(published="2026-12-10"),
+    # batches 4–8: preview only — set the real date at launch
+    "NEW-019": dict(published="2026-12-10"),
+    # batches 4–8: preview only — set the real date at launch
+    "NEW-020": dict(published="2026-12-10"),
+    # batches 4–8: preview only — set the real date at launch
+    "NEW-021": dict(published="2026-12-10"),
+    # batches 4–8: preview only — set the real date at launch
+    "NEW-022": dict(published="2026-12-10"),
+    # batches 4–8: preview only — set the real date at launch
+    "NEW-023": dict(published="2026-12-10"),
+    # batches 4–8: preview only — set the real date at launch
+    "NEW-024": dict(published="2026-12-10"),
 }
 
 QUOTE_HREF = "/contact#quote"
@@ -182,6 +247,13 @@ def site_routes():
         for m in re.finditer(r'slug:\s*"([^"]+)",\s*page:\s*"[^"]+",\s*name:\s*"([^"]+)"', sol_src[pos:end]):
             capabilities[f"/solutions/{fam}/{m.group(1)}"] = m.group(2)
     paths = {"/", "/solutions", "/markets", "/contact", "/technical-center"}
+    # Fixed pages (src/app/**/page.tsx outside dynamic [segments]), e.g. /locations.
+    app_dir = os.path.join(REPO, "src", "app")
+    for dirpath, dirnames, filenames in os.walk(app_dir):
+        rel = os.path.relpath(dirpath, app_dir)
+        segs = [] if rel == "." else rel.split(os.sep)
+        if "page.tsx" in filenames and not any(x.startswith(("[", "(", "_", "@")) for x in segs):
+            paths.add("/" + "/".join(segs))
     paths |= {f"/solutions/{fam}" for _, fam in families}
     paths |= set(capabilities)
     paths |= {f"/markets/{s}" for s in re.findall(r'^\s+slug:\s*"([^"]+)"', mkt_src, re.M)}
@@ -458,8 +530,14 @@ def runs_text(runs):
 
 def link_row(runs):
     """A closing link row ("Explore X  |  Request a quote"): one segment per
-    "|"-separated label, with the hyperlink(s) on it. None if not a row."""
+    "|"-separated label, with the hyperlink(s) on it. None if not a row.
+    A paragraph that is only one fully linked "Request a quote" or
+    "Explore …" (batch 4 onwards) is a row of one."""
     if "|" not in "".join(t for t, *_ in runs):
+        label = runs_text(runs)
+        if (re.match(r"^(explore\b|request a quote$)", label, re.I)
+                and all(h for t, _, _, h in runs if t.strip())):
+            return [(label, {h for t, _, _, h in runs if t.strip()})]
         return None
     segs, cur = [], {"text": "", "hrefs": set(), "unlinked": ""}
     for t, _, _, h in runs:
@@ -502,9 +580,12 @@ def parse_brief(items):
         if not text:
             continue
         if legacy_url_next:
-            brief["Legacy URL"] = text
             legacy_url_next = False
-            continue
+            # Older briefs: "Legacy source  <title>" then the URL on its own
+            # line. Newer ones put the URL (or prose) on the label line itself.
+            if not any(b and t.strip() for t, b, *_ in runs) and re.match(r"^https?://\S+$", text):
+                brief["Legacy URL"] = text
+                continue
         lead = ""
         for t, bold, *_ in runs:
             if not bold:
@@ -550,8 +631,7 @@ def build(art_id, cfg, parts, routes, capabilities, article_paths):
     ctx = (routes, article_paths)
     items = parts["A"]
     brief = parse_brief(parts["B"])
-    for need in ("Article ID / category", "Proposed article URL", "SEO title", "Meta description",
-                 "Legacy source", "Legacy URL"):
+    for need in ("Article ID / category", "Proposed article URL", "SEO title", "Meta description"):
         if not brief.get(need):
             fail(f"{art_id}: brief is missing '{need}'")
 
@@ -568,7 +648,7 @@ def build(art_id, cfg, parts, routes, capabilities, article_paths):
     category_name = m.group(1).strip()
     if category_name not in CATEGORIES:
         fail(f"{art_id}: category {category_name!r} is not one of {list(CATEGORIES)}")
-    m = re.match(r"^((?:LEG|NEW)-\d+)\s*/\s*(.+?)\s*(\(P\d\))?$", brief["Article ID / category"])
+    m = re.match(r"^((?:LEG|NEW)-\d+)\s*/\s*(.+?)\s*(\((?:Proposed\s+)?P\d\))?$", brief["Article ID / category"])
     if not m or m.group(1) != art_id:
         fail(f"{art_id}: brief's Article ID is {brief['Article ID / category']!r}")
     if m.group(2) != category_name:
@@ -608,8 +688,17 @@ def build(art_id, cfg, parts, routes, capabilities, article_paths):
     if not m:
         fail(f"{art_id}: proposed URL {brief['Proposed article URL']!r} is not https://syncmfg.com/technical-center/<slug>")
     slug = m.group(1)
-    if not re.match(r"^https?://", brief["Legacy URL"]):
-        fail(f"{art_id}: the line after 'Legacy source' is not a URL: {brief['Legacy URL']!r}")
+
+    # Legacy source: not published, kept for a future redirect map. Store
+    # what the brief has; `url` only when it is an http(s) URL.
+    legacy = {}
+    source = brief.get("Legacy source", "")
+    if re.match(r"^https?://\S+$", source):
+        legacy["url"] = source
+    elif source:
+        legacy["title"] = source
+    if brief.get("Legacy URL"):
+        legacy["url"] = brief["Legacy URL"]
 
     keywords = []
     for label in ("Primary keyword", "Target search terms", "Supporting terms"):
@@ -776,7 +865,7 @@ def build(art_id, cfg, parts, routes, capabilities, article_paths):
         "seoTitle": brief["SEO title"],
         "metaDescription": brief["Meta description"],
         "keywords": keywords,
-        "legacy": {"title": brief["Legacy source"], "url": brief["Legacy URL"]},
+        "legacy": legacy,
         "published": cfg["published"],
         "hero": hero,
         "summary": summary,

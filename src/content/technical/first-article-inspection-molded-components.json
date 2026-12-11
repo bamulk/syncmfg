@@ -1,0 +1,231 @@
+{
+  "id": "NEW-024",
+  "slug": "first-article-inspection-molded-components",
+  "title": "First Article Inspection for Molded Rubber and Plastic Components",
+  "category": "quality",
+  "seoTitle": "First Article Inspection for Molded Components | SYNC",
+  "metaDescription": "Learn what a first article inspection verifies, how to prepare molded-part drawings and records, and when changes require renewed review.",
+  "keywords": [
+    "first article inspection",
+    "FAI molded parts",
+    "AS9102",
+    "dimensional inspection",
+    "manufacturing qualification"
+  ],
+  "legacy": {
+    "title": "Verona equipment quality section (LEG-033); new quality guide. No one-to-one redirect from the equipment page."
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/first-article-inspection-molded-components.jpg",
+    "alt": "Multiple flanged assemblies arranged in rows on a work surface.",
+    "width": 1024,
+    "height": 768
+  },
+  "summary": "The first acceptable molded part is not necessarily evidence that a production process can meet every drawing requirement. A customer may need objective records of dimensional results, materials, special processes and configuration before authorizing release.",
+  "readingMinutes": 3,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The first acceptable molded part is not necessarily evidence that a production process can meet every drawing requirement. A customer may need objective records of dimensional results, materials, special processes and configuration before authorizing release."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "First article inspection (FAI) is a documented verification of applicable design characteristics on representative production output. It helps establish a baseline for a new or changed manufacturing process, but it is not a substitute for process validation, ongoing inspection or functional qualification."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "agree-on-the-required-deliverables",
+      "text": "Agree on the required deliverables"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The purchase order, drawing and quality clauses should establish the required scope, format, sample selection and acceptance process. For aviation, space and defense programs, AS9102 may be contractually required. Other industries may use a customer-specific dimensional report, PPAP or a different approval procedure."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The IAQG 9102 standard provides a standardized first article framework. Confirm the applicable revision and customer requirements with the responsible "
+        },
+        {
+          "text": "quality and compliance",
+          "href": "/about/quality"
+        },
+        {
+          "text": " team. Do not assume that every program requires the same forms or that an FAI is itself a certification."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "plan-the-inspection-before-making-the-part",
+      "text": "Plan the inspection before making the part"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Review drawing revision, referenced specifications, units, datums, tolerances, surface requirements and notes. Identify each applicable design characteristic and define how it will be verified. For soft elastomers, measurement force and conditioning can affect results, so agree on measurement technique before sampling."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For "
+        },
+        {
+          "text": "rubber and plastic molding",
+          "href": "/solutions/molding"
+        },
+        {
+          "text": ", identify cavity and tool configuration as appropriate, approved material, lot traceability and applicable process records. The inspection samples should represent the intended production configuration rather than hand-selected prototypes made by a different method."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Evidence",
+        "Purpose"
+      ],
+      "rows": [
+        [
+          "Drawing and revision",
+          "Defines the applicable design baseline"
+        ],
+        [
+          "Characteristic results",
+          "Records conformity to dimensional and other requirements"
+        ],
+        [
+          "Material and process records",
+          "Connects evidence to specified requirements"
+        ],
+        [
+          "Tool/cavity and lot identification",
+          "Supports traceability as applicable"
+        ],
+        [
+          "Nonconformance disposition",
+          "Documents resolution of deviations"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "build-traceable-evidence",
+      "text": "Build traceable evidence"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A useful inspection package connects each requirement to an actual result or supporting record. Dimensional characteristics may require recorded measurements; material or process requirements may need certificates or test reports. A documented discrepancy should be resolved through the applicable nonconformance process rather than silently recorded as acceptable."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For "
+        },
+        {
+          "text": "aerospace components",
+          "href": "/markets/aerospace"
+        },
+        {
+          "text": ", confirm any required material and special-process sources, customer approval steps and record retention. Other applications may have different traceability or regulatory documentation needs. Match the package to the contract."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "maintain-the-baseline-when-changes-occur",
+      "text": "Maintain the baseline when changes occur"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Tool transfers, repairs, changes in material or process and extended production interruptions can trigger a review or renewed FAI under applicable contractual rules. The exact scope depends on the change and the governing requirements. Establish change notification and authorization with the customer."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A passing FAI is a starting point for production controls. Ongoing "
+        },
+        {
+          "text": "manufacturing quality",
+          "href": "/about/quality"
+        },
+        {
+          "text": " planning should define inspection frequency, process monitoring and reaction to variation. Functional testing and validation remain separate where required."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is first article inspection the same as process validation?",
+      "a": [
+        {
+          "text": "No. FAI verifies design characteristics on representative output; validation evaluates the process against defined requirements."
+        }
+      ]
+    },
+    {
+      "q": "Does every molded component require AS9102?",
+      "a": [
+        {
+          "text": "No. The contract, industry and customer requirements determine the required format and scope."
+        }
+      ]
+    },
+    {
+      "q": "Does a tooling change always require a full FAI?",
+      "a": [
+        {
+          "text": "Not necessarily. Evaluate the applicable rules and affected characteristics to determine the required scope."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "Send the current drawing, quality clauses, material specification, required inspection format and anticipated volume. SYNC can review the manufacturing and documentation requirements before quoting."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/molding"
+  ]
+}

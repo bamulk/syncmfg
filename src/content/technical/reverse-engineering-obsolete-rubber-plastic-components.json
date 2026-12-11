@@ -1,0 +1,226 @@
+{
+  "id": "NEW-004",
+  "slug": "reverse-engineering-obsolete-rubber-plastic-components",
+  "title": "Reverse Engineering Obsolete Rubber and Plastic Components: From Sample to Production",
+  "category": "tooling",
+  "seoTitle": "Reverse Engineering Rubber & Plastic Components | SYNC",
+  "metaDescription": "Learn how physical samples, dimensional inspection, 3D scanning, CAD reconstruction and validation support replacement molded parts.",
+  "keywords": [
+    "reverse engineering molded parts",
+    "scan to part",
+    "obsolete rubber components",
+    "tool replacement",
+    "3D scanning to CAD"
+  ],
+  "legacy": {
+    "title": "New article — no legacy article URL; original content developed from SYNC capabilities and technical references."
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/reverse-engineering-obsolete-rubber-plastic-components.jpg",
+    "alt": "Used industrial roller with a metal shaft and worn cylindrical surface.",
+    "width": 500,
+    "height": 500
+  },
+  "summary": "An OEM needs to reshore a molded component, but the original drawings are incomplete, the mold is unavailable and the only reference is a part removed from service. Buying a new mold from a scan of that part may seem like a straightforward answer. It can also reproduce years of wear, distortion and design compromises.",
+  "readingMinutes": 3,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "An OEM needs to reshore a molded component, but the original drawings are incomplete, the mold is unavailable and the only reference is a part removed from service. Buying a new mold from a scan of that part may seem like a straightforward answer. It can also reproduce years of wear, distortion and design compromises."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Reverse engineering creates a controlled manufacturing definition from available physical evidence. A useful scan-to-part workflow captures geometry, reconstructs design intent, identifies material requirements and validates a new manufacturing process. The objective is an approved replacement that functions in the assembly, not simply a digital copy of an old sample."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "establish-the-baseline-and-authorization",
+      "text": "Establish the baseline and authorization"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Collect the best available specimens, old drawings, mating components, service information and any existing inspection reports. Confirm ownership or authorization to reproduce the design, and establish appropriate controls for confidential or export-controlled information. Multiple samples help distinguish intended features from wear or batch variation. Record the part's condition and photograph critical interfaces before handling or destructive testing."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "capture-geometry-using-complementary-methods",
+      "text": "Capture geometry using complementary methods"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Optical or laser scanning can collect surface geometry as a point cloud or mesh. Surface reflectivity, deep pockets, obscured features and flexible materials can affect the result. A rubber part can deform under its own weight or from clamping. Use appropriate support and conditioning, and supplement the scan with contact measurement, bore measurement or sectioning when authorized. Set measurement uncertainty to suit the tolerance being evaluated, rather than treating scanner resolution as guaranteed dimensional accuracy."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "reconstruct-design-intent-in-cad",
+      "text": "Reconstruct design intent in CAD"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A mesh records sampled surfaces. A manufacturable CAD model must define usable geometry: datums, nominal diameters, wall sections, radii, interfaces and functional tolerances. Reconstruct critical features from the assembly and evidence; agree on assumptions with the customer. Consider whether a draft angle, parting line or gate location was an artifact of the previous mold rather than a functional requirement. SYNC's "
+        },
+        {
+          "text": "additional solutions",
+          "href": "/solutions/additional"
+        },
+        {
+          "text": " support scan-to-part modeling and tooling redevelopment."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "identify-material-and-choose-a-molding-route",
+      "text": "Identify material and choose a molding route"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Geometry alone does not establish compound identity. Material records and laboratory analysis can help distinguish polymer families, but an exact proprietary formulation may remain unknown. Define performance requirements and screen candidates using "
+        },
+        {
+          "text": "rubber compounding",
+          "href": "/solutions/compounding-and-bonding/rubber-compounding"
+        },
+        {
+          "text": " or resin selection as applicable. Evaluate whether "
+        },
+        {
+          "text": "compression molding",
+          "href": "/solutions/molding/compression-molding"
+        },
+        {
+          "text": ", transfer molding or "
+        },
+        {
+          "text": "thermoplastic injection molding",
+          "href": "/solutions/molding/thermoplastic-injection-molding"
+        },
+        {
+          "text": " best fits the reconstructed geometry, material and volume. Build shrinkage and process allowances into the new tool rather than copying the finished part dimensions directly into the cavity."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "validate-a-replacement-then-release-it",
+      "text": "Validate a replacement, then release it"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Review the reconstructed drawing and CAD with the customer before building production tooling. Establish dimensional checks, assembly fit and functional tests. Compare first articles against the approved model and intended service conditions, not just the worn reference sample. Preserve revisions, inspection records, tooling ownership and the agreed material specification. This creates a controlled baseline for future purchasing and production."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "engineering-decision-summary",
+      "text": "Engineering decision summary"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Stage",
+        "Primary output",
+        "Risk to control"
+      ],
+      "rows": [
+        [
+          "Sample review",
+          "Condition and functional requirements",
+          "Wear mistaken for nominal shape"
+        ],
+        [
+          "Measurement",
+          "Scan and verified critical dimensions",
+          "Deformation or inaccessible features"
+        ],
+        [
+          "CAD reconstruction",
+          "Approved geometry and tolerances",
+          "Unverified design assumptions"
+        ],
+        [
+          "Tool and material",
+          "Manufacturing definition",
+          "Incorrect shrinkage or compound"
+        ],
+        [
+          "Validation",
+          "First articles and functional evidence",
+          "Fit without service performance"
+        ]
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can a part be reproduced without an original drawing?",
+      "a": [
+        {
+          "text": "Often yes, if enough physical and functional evidence is available and the customer approves the reconstructed specification."
+        }
+      ]
+    },
+    {
+      "q": "Does a 3D scan identify the material?",
+      "a": [
+        {
+          "text": "No. Material identification and performance qualification require additional evidence and sometimes laboratory testing."
+        }
+      ]
+    },
+    {
+      "q": "Can a worn sample be used?",
+      "a": [
+        {
+          "text": "Yes, but wear and deformation must be accounted for through additional samples, mating interfaces and engineering review."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "Provide available samples, mating geometry, historical documentation and expected service conditions. SYNC can help define the path from physical reference to approved production tooling."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/additional",
+    "/solutions/compounding-and-bonding/rubber-compounding",
+    "/solutions/molding/compression-molding",
+    "/solutions/molding/thermoplastic-injection-molding"
+  ]
+}

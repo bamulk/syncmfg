@@ -1,0 +1,228 @@
+{
+  "id": "NEW-001",
+  "slug": "compression-vs-transfer-vs-injection-rubber-molding",
+  "title": "Compression vs. Transfer vs. Injection Rubber Molding: How to Choose the Right Process",
+  "category": "processes",
+  "seoTitle": "Compression vs. Transfer vs. Injection Rubber Molding | SYNC",
+  "metaDescription": "Compare rubber compression, transfer and injection molding by geometry, tooling, volume, material and total production cost.",
+  "keywords": [
+    "rubber molding process comparison",
+    "compression vs transfer molding",
+    "rubber injection molding",
+    "rubber molding tooling"
+  ],
+  "legacy": {
+    "title": "New article — no legacy article URL; original content developed from SYNC capabilities and technical references."
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/compression-vs-transfer-vs-injection-rubber-molding.jpg",
+    "alt": "Assortment of molded rings, perimeter seals and other component geometries.",
+    "width": 1672,
+    "height": 941
+  },
+  "summary": "A buyer receives three quotes for the same rubber component. One supplier proposes compression molding, another recommends transfer molding and a third suggests injection molding. The quoted part prices differ, but so do the tooling investment, material waste, labor content and production assumptions. Which quote represents the best long-term decision?",
+  "readingMinutes": 3,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A buyer receives three quotes for the same rubber component. One supplier proposes compression molding, another recommends transfer molding and a third suggests injection molding. The quoted part prices differ, but so do the tooling investment, material waste, labor content and production assumptions. Which quote represents the best long-term decision?"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "There is no universal winner. All three processes can produce cured elastomer components, but they introduce material into the mold differently. The right choice depends on the geometry, compound, insert requirements and expected demand over the life of the program."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "how-the-three-processes-differ",
+      "text": "How the three processes differ"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "In "
+        },
+        {
+          "text": "compression molding",
+          "href": "/solutions/molding/compression-molding"
+        },
+        {
+          "text": ", a measured charge of uncured rubber is placed directly into an open heated mold. Closing the mold distributes the material through the cavity, and heat and pressure cure it. Charge shape and position influence flow, flash and trapped air. This approach can be particularly useful for large parts and programs where simpler tooling is advantageous."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "In "
+        },
+        {
+          "text": "transfer molding",
+          "href": "/solutions/molding/transfer-molding"
+        },
+        {
+          "text": ", a charge is placed in a transfer chamber. A plunger forces it through passages into closed cavities, where it cures. Feeding the cavities from a separate chamber can simplify loading for complex shapes or multiple inserts. The transfer pad and feed passages may consume additional material."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "In injection "
+        },
+        {
+          "text": "rubber molding",
+          "href": "/solutions/molding/rubber-molding"
+        },
+        {
+          "text": ", a machine meters and conditions the uncured compound before injecting it into a closed heated mold. Automated metering can support consistent cycles and larger production runs. The compound must be suitable for the equipment and flow path, and the mold must manage fill, venting and cure without premature vulcanization."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "choose-based-on-the-part-not-the-press",
+      "text": "Choose based on the part, not the press"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Start with the functional surfaces, wall sections and any metal inserts. A broad, relatively shallow gasket may be suited to direct charge placement. A component with small recesses or several fixed inserts may benefit from feeding through a transfer system. A repeatable part with stable, substantial demand may justify automated injection equipment and more complex tooling. None of these examples is an absolute rule; compound rheology and mold design can change the answer."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "compare-total-cost-per-accepted-part",
+      "text": "Compare total cost per accepted part"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A lower tooling quote does not always mean lower program cost. Compare amortized tooling, usable cavities, cycle time, handling, scrap, finishing, inspection and yield at realistic annual demand. A simple estimate divides annualized tooling and recurring production cost by the number of accepted parts. Include the cost of maintaining the mold and qualifying changes. A compound that is expensive or difficult to process makes runner and flash losses particularly important."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "validate-the-proposed-process-before-committing",
+      "text": "Validate the proposed process before committing"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Ask the supplier how it will control charge or shot weight, mold temperature, cure time, insert location and venting. Identify the features that require inspection and agree on acceptance criteria before cutting steel. "
+        },
+        {
+          "text": "Rubber compounding",
+          "href": "/solutions/compounding-and-bonding/rubber-compounding"
+        },
+        {
+          "text": " and the molding process should be evaluated together; a material substitution can change flow, shrinkage, cure and adhesion. A short production trial can reveal risks that a nominal cycle-time estimate misses."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "engineering-decision-summary",
+      "text": "Engineering decision summary"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Decision factor",
+        "Compression",
+        "Transfer",
+        "Injection"
+      ],
+      "rows": [
+        [
+          "Tool investment",
+          "Often simpler",
+          "Transfer system adds complexity",
+          "Often higher initial complexity"
+        ],
+        [
+          "Material delivery",
+          "Direct charge",
+          "Pot and feed passages",
+          "Metered injection system"
+        ],
+        [
+          "Typical fit",
+          "Large or lower-volume parts",
+          "Complex cavities or inserts",
+          "Stable repeat production"
+        ],
+        [
+          "Waste / labor",
+          "Charge handling and flash",
+          "Transfer pad and runners",
+          "Automation and feed system dependent"
+        ]
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which rubber molding process is cheapest?",
+      "a": [
+        {
+          "text": "It depends on volume, part geometry, material cost, yield and tool investment. Compare total cost per accepted part."
+        }
+      ]
+    },
+    {
+      "q": "Which process works best with metal inserts?",
+      "a": [
+        {
+          "text": "Transfer, compression and injection can all work; insert retention, flow and adhesion requirements determine the choice."
+        }
+      ]
+    },
+    {
+      "q": "Can an existing compression mold become an injection mold?",
+      "a": [
+        {
+          "text": "Not automatically. Gate design, clamping, mounting, thermal control and machine compatibility must be reviewed."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "Share your drawing, compound specification, annual demand and any existing tooling. SYNC can evaluate the process options against your technical and commercial requirements."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/molding/compression-molding",
+    "/solutions/molding/transfer-molding",
+    "/solutions/molding/rubber-molding",
+    "/solutions/compounding-and-bonding/rubber-compounding"
+  ]
+}

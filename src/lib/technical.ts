@@ -49,8 +49,11 @@ export type TechArticle = {
   seoTitle: string;
   metaDescription: string;
   keywords: string[];
-  /** The old article this replaces; kept for a future redirect map */
-  legacy: { title: string; url: string };
+  /**
+   * The brief's "Legacy source", kept for a future redirect map; not shown.
+   * `url` only when the brief gives an http(s) URL (new articles have none).
+   */
+  legacy: { title?: string; url?: string };
   /** YYYY-MM-DD, set in the importer's ARTICLES config */
   published: string;
   hero: { src: string; alt: string; width: number; height: number };

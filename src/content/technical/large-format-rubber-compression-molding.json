@@ -1,0 +1,218 @@
+{
+  "id": "NEW-006",
+  "slug": "large-format-rubber-compression-molding",
+  "title": "Large-Format Rubber Compression Molding: Design, Tooling and Process Control",
+  "category": "processes",
+  "seoTitle": "Large-Format Rubber Compression Molding | SYNC",
+  "metaDescription": "Design large molded rubber parts for charge placement, cure uniformity, tooling fit, tolerances, handling and functional validation.",
+  "keywords": [
+    "large format rubber compression molding",
+    "large molded rubber gaskets",
+    "large rubber tooling",
+    "rubber mold shrinkage",
+    "platen capacity"
+  ],
+  "legacy": {
+    "title": "New article — no legacy article URL; original content developed from SYNC capabilities and technical references."
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/large-format-rubber-compression-molding.jpg",
+    "alt": "Large rectangular gasket frames surrounding a selection of smaller molded components.",
+    "width": 1800,
+    "height": 1350
+  },
+  "summary": "Scaling a rubber component from a small seal to a large industrial gasket changes more than the size of the mold. The material must flow across a wider area, the tool must distribute heat and pressure, and dimensional variation that was insignificant on a small part can become a functional problem.",
+  "readingMinutes": 3,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Scaling a rubber component from a small seal to a large industrial gasket changes more than the size of the mold. The material must flow across a wider area, the tool must distribute heat and pressure, and dimensional variation that was insignificant on a small part can become a functional problem."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Large-format compression molding places a prepared rubber charge directly in a heated mold and cures the component under pressure. It can be an effective route for large seals, pads, diaphragms and other components where the geometry and compound suit the process. Successful production requires the part, tool and press to be designed as a system."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "match-the-mold-to-the-press-not-just-the-platen-size",
+      "text": "Match the mold to the press, not just the platen size"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A quoted platen dimension is not the same as the maximum finished part dimension. The tool requires room for mounting, guiding, handling and any flash or overflow features. Evaluate daylight, stroke, tool height, press force, platen flatness, heating capacity and safe loading arrangements. Required closing force depends on projected area and the process pressure needed for the compound and geometry. A press that accommodates the mold footprint may still lack sufficient force or usable opening."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "plan-how-the-compound-fills-the-cavity",
+      "text": "Plan how the compound fills the cavity"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A large shallow frame may need charge distribution around its perimeter; a thick component may require a different preform arrangement. With "
+        },
+        {
+          "text": "compression molding",
+          "href": "/solutions/molding/compression-molding"
+        },
+        {
+          "text": ", charge mass, location and geometry influence flow distances and air entrapment. Uneven loading can cause incomplete fill, excessive flash or displaced inserts. Review venting, overflow, parting-line location and trim access in the tool design. "
+        },
+        {
+          "text": "Rubber compounding",
+          "href": "/solutions/compounding-and-bonding/rubber-compounding"
+        },
+        {
+          "text": " should account for processing behavior as well as service properties."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "manage-cure-across-the-entire-part",
+      "text": "Manage cure across the entire part"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Heat must reach the material and develop the required cure. Thick sections can heat more slowly than thin sections, and large molds can exhibit temperature differences across their surfaces. Extending a cycle without understanding the temperature distribution may overcure one region while another remains insufficiently cured. Establish mold temperature checks, controlled preheating where appropriate and validation of the representative thickest or coolest regions. Confirm the compound's cure behavior and finished-part performance."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "specify-functional-tolerances",
+      "text": "Specify functional tolerances"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Rubber shrinks after molding, and dimensional variability can increase with span, compound differences and measurement technique. Specify which dimensions control fit, sealing or alignment. Distinguish dimensions fixed by a single mold member from dimensions affected by mold closure. Use appropriate ARPM molded-rubber tolerance guidance and agree on large dimensions and measurement methods with the supplier. Flexible parts may require a defined fixture, temperature, conditioning time and measurement force to avoid measurement-induced distortion."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "plan-finishing-handling-and-validation",
+      "text": "Plan finishing, handling and validation"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Large components can stretch, sag or deform during removal and transport. Define trim requirements, handling fixtures and packaging to preserve shape. For a large bonded assembly, "
+        },
+        {
+          "text": "rubber-to-metal bonding",
+          "href": "/solutions/compounding-and-bonding/rubber-to-metal-bonding"
+        },
+        {
+          "text": " adds insert location, surface preparation and adhesion considerations. Inspect the features that affect service and use functional tests appropriate to the application, such as seal fit, leakage or load response. The goal is repeatable parts that fit the customer's equipment, not merely a mold that fits the press."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "engineering-decision-summary",
+      "text": "Engineering decision summary"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Engineering input",
+        "Risk at larger scale",
+        "Control or evidence"
+      ],
+      "rows": [
+        [
+          "Tool footprint / force",
+          "Press mismatch",
+          "Usable envelope and force review"
+        ],
+        [
+          "Preform placement",
+          "Long flow paths, trapped air",
+          "Controlled charge and venting"
+        ],
+        [
+          "Section thickness",
+          "Uneven cure",
+          "Temperature and cure validation"
+        ],
+        [
+          "Dimensional span",
+          "Shrinkage and distortion",
+          "Functional tolerances and fixtures"
+        ],
+        [
+          "Handling / packaging",
+          "Stretch or permanent deformation",
+          "Approved handling and support"
+        ]
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does platen size determine maximum part size?",
+      "a": [
+        {
+          "text": "No. Tool footprint, mounting, force, opening and handling requirements also limit the usable part envelope."
+        }
+      ]
+    },
+    {
+      "q": "Why can large parts require special tolerance agreements?",
+      "a": [
+        {
+          "text": "Shrinkage, flexibility and measurement conditions can make long-span dimensions more variable."
+        }
+      ]
+    },
+    {
+      "q": "Can large rubber-to-metal assemblies be compression molded?",
+      "a": [
+        {
+          "text": "Yes, when the tool, press, compound, insert retention and adhesion system are suitable and qualified."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "Share the finished-part dimensions, material, tolerance requirements, annual volume and insert details. SYNC can assess tool size, press compatibility and production controls."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/molding/compression-molding",
+    "/solutions/compounding-and-bonding/rubber-compounding",
+    "/solutions/compounding-and-bonding/rubber-to-metal-bonding"
+  ]
+}

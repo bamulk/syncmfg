@@ -1,0 +1,231 @@
+{
+  "id": "NEW-014",
+  "slug": "precision-die-cutting-materials-tolerances-applications",
+  "title": "Precision Die Cutting: Materials, Tolerances and Applications for Engineered Components",
+  "category": "processes",
+  "seoTitle": "Precision Die Cutting: Materials & Tolerances | SYNC",
+  "metaDescription": "Learn when to specify die cutting or kiss cutting for rubber, foam, film and adhesive-backed components, including tolerances and drawing guidance.",
+  "keywords": [
+    "precision die cutting",
+    "die cut rubber gaskets",
+    "kiss cutting",
+    "sheet material converting",
+    "die cut gasket tolerances"
+  ],
+  "legacy": {
+    "title": "New article — no legacy article URL; original content developed from SYNC capabilities and technical references."
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/precision-die-cutting-materials-tolerances-applications.jpg",
+    "alt": "Assortment of flat gaskets with holes and complex perimeter profiles in black, tan and green.",
+    "width": 1024,
+    "height": 682
+  },
+  "summary": "Not every rubber seal needs a mold. A flat enclosure gasket, an adhesive-backed insulating pad or a thin protective spacer may be more efficiently produced from sheet or roll stock. The geometry is created by cutting rather than by filling a three-dimensional mold cavity.",
+  "readingMinutes": 3,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Not every rubber seal needs a mold. A flat enclosure gasket, an adhesive-backed insulating pad or a thin protective spacer may be more efficiently produced from sheet or roll stock. The geometry is created by cutting rather than by filling a three-dimensional mold cavity."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Precision die cutting is particularly useful when the part has a consistent thickness and a defined two-dimensional profile. Choosing between cutting, molding and other converting processes early can simplify tooling, reduce material waste and improve assembly efficiency."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "understand-through-cutting-and-kiss-cutting",
+      "text": "Understand through cutting and kiss cutting"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "In through cutting, a die separates the component from the sheet or roll material completely. The part is removed from the surrounding waste and supplied loose or in a suitable package. It is an effective option for many flat gaskets, spacers, washers and pads."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Kiss cutting cuts the functional layer and, where applicable, its adhesive while retaining the release liner. Parts can be peeled from the liner at assembly, reducing handling of small or flexible components. The correct method depends on the material stack, adhesive, release liner and how the operator or automated equipment will apply the part. Review SYNC’s "
+        },
+        {
+          "text": "cutting solutions",
+          "href": "/solutions/cutting"
+        },
+        {
+          "text": " when specifying the delivery format."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "select-a-sheet-material-for-the-actual-service-conditions",
+      "text": "Select a sheet material for the actual service conditions"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Solid rubber sheets can provide sealing, cushioning or wear resistance. Foam and sponge can accommodate irregular surfaces and lower closure loads, while films and composite laminates can provide insulation or protective layers. Select the exact material based on compressibility, recovery, temperature, fluid exposure and other required properties."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For an adhesive-backed pad, assess adhesion to the mating surface, cleaning method, environmental conditions and expected removal or replacement. The adhesive is part of the functional material system, not simply a convenience. A pressure-sensitive adhesive may assist installation without being intended to serve as a structural bond."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Requirement",
+        "Through die cutting",
+        "Kiss cutting",
+        "Molding"
+      ],
+      "rows": [
+        [
+          "Uniform sheet thickness",
+          "Good fit",
+          "Good fit",
+          "Possible"
+        ],
+        [
+          "Parts retained on liner",
+          "Not typical",
+          "Good fit",
+          "Not typical"
+        ],
+        [
+          "Three-dimensional profile",
+          "Limited",
+          "Limited",
+          "Good fit"
+        ],
+        [
+          "Thickness control",
+          "Sheet specification",
+          "Stack specification",
+          "Tool and process"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "distinguish-profile-tolerance-from-sheet-thickness",
+      "text": "Distinguish profile tolerance from sheet thickness"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Dimensional variation depends on material elasticity, thickness, die construction, cutting method and handling. Soft foam or rubber can compress during cutting and recover afterward, affecting the edge shape and measured dimensions. The thickness tolerance often comes from the supplied sheet, independently of the cut profile."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Specify critical hole locations, narrow webs, internal radii and overall dimensions on the drawing. For flexible parts, define the measurement condition and avoid stretching the component during inspection. Tight tolerances on every edge may add tool or inspection cost without improving sealing. For a flat gasket, mating-surface coverage and compression are often more important than a cosmetic perimeter."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "choose-cutting-or-molding-based-on-the-geometry",
+      "text": "Choose cutting or molding based on the geometry"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "If the design needs molded lips, varying thickness, integral ribs or encapsulated inserts, "
+        },
+        {
+          "text": "molding solutions",
+          "href": "/solutions/molding"
+        },
+        {
+          "text": " may be more appropriate. A flat gasket with a uniform cross section is often a good candidate for die cutting. For early development, alternative cutting methods can sometimes produce samples without production dies; evaluate whether the sample method represents the final material and geometry."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "In "
+        },
+        {
+          "text": "industrial manufacturing",
+          "href": "/markets/industrial"
+        },
+        {
+          "text": ", review annual quantities, yield from sheet layouts, handling and packaging. A kiss-cut part supplied on a liner may reduce assembly labor compared with loose parts. Agree on material certification, adhesive construction, dimensional inspection and the acceptable appearance of cut edges before production."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can a die cut every rubber thickness?",
+      "a": [
+        {
+          "text": "No. Feasibility depends on material, thickness, feature geometry and cutting equipment."
+        }
+      ]
+    },
+    {
+      "q": "What is the difference between die cutting and kiss cutting?",
+      "a": [
+        {
+          "text": "Through cutting separates the part; kiss cutting leaves the release liner intact for peel-and-apply delivery."
+        }
+      ]
+    },
+    {
+      "q": "Can die-cut parts hold the same tolerances as machined metal?",
+      "a": [
+        {
+          "text": "Not automatically. Material compressibility, recovery and measurement conditions determine practical tolerances."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "Send your flat-part drawing or CAD file, sheet material and thickness specification, adhesive and liner requirements, annual volumes and critical dimensions. SYNC can review whether cutting or molding provides the most practical manufacturing route."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/cutting",
+    "/solutions/molding"
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "id": "NEW-015",
+  "slug": "liquid-silicone-rubber-vs-high-consistency-rubber",
+  "title": "Liquid Silicone Rubber vs. High-Consistency Silicone Rubber: Choosing the Right Molding Process",
+  "category": "processes",
+  "seoTitle": "LSR vs. HCR Silicone Rubber Molding | SYNC",
+  "metaDescription": "Compare liquid silicone rubber and high-consistency silicone rubber, including cure systems, tooling, production economics and part qualification.",
+  "keywords": [
+    "LSR vs HCR",
+    "liquid silicone rubber injection molding",
+    "high consistency silicone rubber",
+    "silicone compression molding"
+  ],
+  "legacy": {
+    "title": "New article — no legacy article URL; original content developed from SYNC capabilities and technical references."
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/liquid-silicone-rubber-vs-high-consistency-rubber.jpg",
+    "alt": "Pastel-colored hollow molded sleeves in several sizes on a metal surface.",
+    "width": 1600,
+    "height": 900
+  },
+  "summary": "Two silicone components may have the same hardness and nearly identical appearance, yet require very different manufacturing equipment. The choice between liquid silicone rubber (LSR) and high-consistency rubber (HCR) can change the mold investment, production cycle, finishing requirements and overall program economics.",
+  "readingMinutes": 3,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Two silicone components may have the same hardness and nearly identical appearance, yet require very different manufacturing equipment. The choice between liquid silicone rubber (LSR) and high-consistency rubber (HCR) can change the mold investment, production cycle, finishing requirements and overall program economics."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Both are families of curable silicone elastomers. LSR is typically supplied as pumpable two-part material, while HCR is a higher-viscosity gum-like compound. Neither designation alone determines the cured part's suitability; grade selection and process capability remain critical."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "how-liquid-silicone-rubber-is-molded",
+      "text": "How liquid silicone rubber is molded"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "In "
+        },
+        {
+          "text": "LSR molding",
+          "href": "/solutions/molding/lsr-molding"
+        },
+        {
+          "text": ", two components are metered, mixed and injected into a heated mold. The mixture is usually platinum-catalyzed and cross-links during cure. Material delivery is kept sufficiently cool upstream to avoid premature curing. Its low viscosity enables filling intricate features, but also makes shutoff quality and flash control important."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "LSR injection systems can support automated feeding and multi-cavity production. Cold-runner systems may reduce cured runner waste, depending on tool design. The process requires careful attention to mixing accuracy, air management, injection conditions, temperature uniformity and cure time."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "how-high-consistency-silicone-is-molded",
+      "text": "How high-consistency silicone is molded"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "HCR is a solid, highly viscous compound that may be formulated with peroxide or platinum cure systems. For "
+        },
+        {
+          "text": "silicone compression molding",
+          "href": "/solutions/molding/silicone-compression-molding"
+        },
+        {
+          "text": ", a controlled charge is placed into a heated cavity and compressed until the material conforms to the shape and cures. HCR may also be transfer or injection molded using appropriate equipment."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Compression molding can be particularly attractive for low-to-moderate volume programs, large parts, specialized materials and some inserted or reinforced components. The charge location, weight, mold venting and cure conditions influence part quality. Trimming and handling requirements can affect the final cost as much as the molding cycle itself."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Factor",
+        "LSR injection",
+        "HCR compression"
+      ],
+      "rows": [
+        [
+          "Uncured form",
+          "Pumpable two-part system",
+          "High-viscosity solid compound"
+        ],
+        [
+          "Cure",
+          "Typically platinum addition",
+          "Peroxide or platinum, grade dependent"
+        ],
+        [
+          "Tooling",
+          "Metering and injection; flash-sensitive shutoffs",
+          "Charge placement, cavity closure and venting"
+        ],
+        [
+          "Economics",
+          "Often favorable for recurring automated production",
+          "Often favorable for specialized or lower-volume parts"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "select-by-application-not-material-form",
+      "text": "Select by application, not material form"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Start with operating temperature, chemical environment, mechanical loads, required flexibility and sealing behavior. Specify tear strength, compression set, electrical properties or regulatory requirements where relevant. A given silicone family may offer several grades, and its color or cure system does not by itself establish biological compatibility or food-contact compliance."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For an intricate seal with thin sections and recurring high volume, LSR injection may offer a strong manufacturing case. For a large gasket with specialized reinforcement or limited demand, HCR compression may be more appropriate. These examples are starting points, not universal rules. Review part geometry, annual demand, expected program life and tool maintenance."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "compare-the-complete-production-cost",
+      "text": "Compare the complete production cost"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Use a quotation that accounts for tooling, material waste, labor, cycle time, deflashing, post-cure where required, inspection and packaging. "
+        },
+        {
+          "text": "Rubber compounding",
+          "href": "/solutions/compounding-and-bonding/rubber-compounding"
+        },
+        {
+          "text": " and material selection support can help establish a suitable compound for a difficult specification. A higher tooling investment may be justified by recurring volume; a simpler tool may be more economical for a lower-volume program."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Before approval, agree on the grade and cure system, dimensional requirements, critical sealing surfaces and any conditioning or post-cure. Verify finished-part performance under representative service conditions rather than accepting a material solely on a supplier's typical-property data sheet."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is LSR stronger than HCR?",
+      "a": [
+        {
+          "text": "Not inherently. Mechanical properties depend on the selected cured formulation and process."
+        }
+      ]
+    },
+    {
+      "q": "Does HCR require compression molding?",
+      "a": [
+        {
+          "text": "No. Suitable HCR compounds can also be transfer or injection molded."
+        }
+      ]
+    },
+    {
+      "q": "Does silicone automatically meet medical requirements?",
+      "a": [
+        {
+          "text": "No. The grade, intended use, processing and applicable qualification requirements must be evaluated."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "Send SYNC your part geometry, material requirements, annual volume and service conditions. We can help evaluate liquid silicone injection and high-consistency silicone molding options against the needs of your program."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/molding/lsr-molding",
+    "/solutions/molding/silicone-compression-molding",
+    "/solutions/compounding-and-bonding/rubber-compounding"
+  ]
+}

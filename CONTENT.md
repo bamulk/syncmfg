@@ -206,6 +206,50 @@ photo provenance in IMAGES.md).
    The article is live at that URL, so changing it later needs a redirect
    from the old URL.
 
+## Technical Center batches 4–8 — 30 articles imported 2026-12-10 (preview only, NOT live)
+
+On branch `technical-center-batch4`, not merged or deployed. Same layout as
+batches 2 and 3 (embedded header photo, no caption in these packages; photo
+provenance in IMAGES.md).
+
+| Category | Articles in batches 4–8 | Total with the 18 live |
+|---|---|---|
+| Process Selection & Molding | LEG-013, -018, NEW-001, -005, -006, -014, -015, -018, -023 | 14 |
+| Materials & Compounds | NEW-003, -007, -011, -016, -019, -020 | 14 |
+| Tooling & Engineering | LEG-011, -017, NEW-004 | 5 |
+| Applications & Industries | LEG-005, -007, -008, -014, NEW-008, -010, -021, -022 | 10 |
+| Quality & Technical Standards | NEW-012, -013, -017, -024 | 5 |
+
+1. **Dates are placeholders.** All 30 show December 10, 2026 (`ARTICLES` in
+   scripts/import-tech-articles.py, marked "preview only"); set the real
+   date of each batch when it is approved.
+2. **Engineering sign-off is pending** for all 30 (each brief's Status line).
+3. **Legacy redirects.** Only the eight LEG articles have a real legacy URL
+   (all southwestplastics.com), the sources for a future redirect map:
+   - LEG-005 → /articles/plane-manufacturing
+   - LEG-007 → /articles/overseas-manufacturing-delays-raises-injection-molding-demand-in-the-u.s.
+   - LEG-008 → /articles/case-study-thermoset-plastics
+   - LEG-011 → /articles/the-benefits-of-having-plastic-molds-engineered-and-manufactured-in-the-usa
+   - LEG-013 → /2021-trends-in-micro-injection-molding (no /articles/)
+   - LEG-014 → /articles/southwest-plastics-case-study
+   - LEG-017 → /articles/a-commitment-to-protect-your-ip-bringing-home-manufacturing-to-the-u.s.
+   - LEG-018 → /articles/a-primer-on-plastics-a-brief-history-of-plastic-injection-molding
+
+   The 22 NEW articles have **no redirect**. NEW-001 to NEW-018 say "New
+   article — no legacy article URL"; NEW-019 to NEW-024 name REDCO/Verona
+   legacy items by ID only (LEG-029 to LEG-033, which we don't have) and say
+   they are not (sole) redirect targets. Their text is stored as
+   `legacy.title` with no URL.
+4. **Closing button.** These packages end the closing section with a lone
+   "Request a quote" paragraph linked to /contact (no "Explore …" link row).
+   The importer treats it as a one-button row, so each article shows one
+   "Request a quote" button (to the RFQ form, /contact#quote) rather than a
+   text link plus the page's own button.
+5. **Photos:** many repeat (IMAGES.md lists the groups); NEW-004's is only
+   500×500; NEW-021's shows another maker's name ("HILLS McCANNA") and its
+   brief asks for permission or a replacement.
+6. LEG-014's SEO title is 62 characters (the importer warns above 60).
+
 ## Things invented that need a decision before launch
 
 These are placeholders that look real and will ship as fact if nobody checks

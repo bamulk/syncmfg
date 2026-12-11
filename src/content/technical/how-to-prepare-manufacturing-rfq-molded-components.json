@@ -1,0 +1,243 @@
+{
+  "id": "NEW-012",
+  "slug": "how-to-prepare-manufacturing-rfq-molded-components",
+  "title": "How to Prepare a Manufacturing RFQ for Molded Rubber and Plastic Components",
+  "category": "quality",
+  "seoTitle": "Manufacturing RFQ Checklist for Molded Components | SYNC",
+  "metaDescription": "Prepare a complete molded-part RFQ with drawings, materials, quantities, tooling, quality requirements and commercial assumptions.",
+  "keywords": [
+    "molded parts RFQ checklist",
+    "rubber molding quote",
+    "plastic injection molding RFQ",
+    "tooling quote",
+    "manufacturing supplier qualification"
+  ],
+  "legacy": {
+    "title": "New article — no legacy article URL; original content developed from SYNC capabilities and technical references."
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/how-to-prepare-manufacturing-rfq-molded-components.jpg",
+    "alt": "Assortment of colored and black molded components with different shapes and sizes.",
+    "width": 1671,
+    "height": 941
+  },
+  "summary": "A purchasing team sends the same drawing to three manufacturers and receives three very different quotes. One includes tooling, another assumes a customer-owned mold and the third quotes a different material. None can be compared accurately until the assumptions are clarified.",
+  "readingMinutes": 4,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A purchasing team sends the same drawing to three manufacturers and receives three very different quotes. One includes tooling, another assumes a customer-owned mold and the third quotes a different material. None can be compared accurately until the assumptions are clarified."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A good request for quotation (RFQ) gives a manufacturer enough information to understand the functional requirements, propose a feasible process and price the same scope as competing suppliers. It also identifies what remains unknown, so those questions can be resolved early instead of surfacing during tooling or launch."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "define-the-part-and-its-function",
+      "text": "Define the part and its function"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Supply a revision-controlled drawing and, when available, a matching 3D CAD file. Identify critical dimensions, datum references, surface requirements and permissible flash or gate marks. State which features affect assembly, sealing, load or appearance. If the component is obsolete and drawings are unavailable, identify available samples and mating components. SYNC's "
+        },
+        {
+          "text": "additional solutions",
+          "href": "/solutions/additional"
+        },
+        {
+          "text": " can support reconstruction where appropriate. Confirm permission and secure transfer requirements before sharing proprietary technical data."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "specify-material-or-the-required-performance",
+      "text": "Specify material or the required performance"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Provide the exact material grade, compound specification and approved alternatives, if applicable. For rubber, hardness alone is not sufficient: include operating temperature, fluid exposure, compression set, elongation, aging and any applicable standards. For plastics, identify grade, reinforcement, color and other performance requirements. If the material is not selected, provide the functional envelope and invite recommendations. "
+        },
+        {
+          "text": "Rubber compounding",
+          "href": "/solutions/compounding-and-bonding/rubber-compounding"
+        },
+        {
+          "text": " and "
+        },
+        {
+          "text": "thermoplastic injection molding",
+          "href": "/solutions/molding/thermoplastic-injection-molding"
+        },
+        {
+          "text": " decisions depend on the complete specification, not simply the polymer name."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "give-realistic-volume-and-tooling-information",
+      "text": "Give realistic volume and tooling information"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Quote quantities should distinguish prototype, initial production, annual usage and order releases. A program with 50,000 pieces per year and uneven monthly releases has different inventory and capacity implications from one with the same annual volume spread evenly. State ramp timing, forecast uncertainty, target launch date and anticipated program life. For existing tooling, provide cavity count, condition, maintenance history, interface details and ownership. Request a separate breakdown of new tooling, repair, qualification and recurring part price."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "describe-quality-and-approval-requirements",
+      "text": "Describe quality and approval requirements"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Identify the applicable quality system, customer-specific requirements, inspection plan, traceability and documentation. State whether first article inspection, PPAP, process validation or material certificates are required and at what level. These requirements are not interchangeable and may change the supplier's scope and cost. Agree on tolerances and measurement methods for flexible materials. For controlled information or regulated programs, confirm appropriate handling arrangements and site-specific qualifications through "
+        },
+        {
+          "text": "quality and compliance",
+          "href": "/about/quality"
+        },
+        {
+          "text": " review."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "make-commercial-assumptions-comparable",
+      "text": "Make commercial assumptions comparable"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Define packaging, delivery location, shipping responsibility, payment terms, quote currency and expected lead time. Ask for tooling ownership, maintenance responsibility, minimum order quantity and any volume-based price breaks. Clarify whether inspection, secondary operations, inserts and freight are included. Ask suppliers to state deviations and assumptions explicitly. A quote that excludes a required test or finishing step is not directly comparable to one that includes it."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "what-if-some-details-are-missing",
+      "text": "What if some details are missing?"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Do not delay an early engineering discussion just because the specification is incomplete. Clearly label provisional volumes, materials or tolerances, and request a budgetary quote or feasibility review. As the design matures, release a controlled RFQ revision. A supplier can then move from assumptions to a production quote with a defined scope."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "engineering-decision-summary",
+      "text": "Engineering decision summary"
+    },
+    {
+      "type": "table",
+      "head": [
+        "RFQ input",
+        "Include",
+        "Why it matters"
+      ],
+      "rows": [
+        [
+          "Part definition",
+          "Drawing, CAD, revision, CTQs",
+          "Geometry and tooling scope"
+        ],
+        [
+          "Material",
+          "Grade or functional requirements",
+          "Cost, cure, performance"
+        ],
+        [
+          "Demand",
+          "Annual volume, releases, ramp",
+          "Cavitation and capacity"
+        ],
+        [
+          "Tooling",
+          "Ownership, condition, new/transfer",
+          "Investment and launch risk"
+        ],
+        [
+          "Quality",
+          "Tests, records, approvals",
+          "Inspection and qualification costs"
+        ],
+        [
+          "Commercial",
+          "Packaging, delivery, timing",
+          "Comparable total landed cost"
+        ]
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can I request a quote without a CAD model?",
+      "a": [
+        {
+          "text": "Yes. Drawings or samples may support initial review; a controlled manufacturing definition will be needed for production."
+        }
+      ]
+    },
+    {
+      "q": "Should tooling and part pricing be separated?",
+      "a": [
+        {
+          "text": "Yes. Request separate tooling, qualification and recurring production costs, with assumptions stated."
+        }
+      ]
+    },
+    {
+      "q": "What if my annual volume is uncertain?",
+      "a": [
+        {
+          "text": "Provide a realistic range and ramp forecast, and ask for price breaks and capacity assumptions."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "Send your available drawings, specifications, target volumes and launch requirements. SYNC can review the manufacturing options and identify the information needed for an actionable quote."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/additional",
+    "/solutions/compounding-and-bonding/rubber-compounding",
+    "/solutions/molding/thermoplastic-injection-molding"
+  ]
+}

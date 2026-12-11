@@ -1,0 +1,222 @@
+{
+  "id": "NEW-022",
+  "slug": "rubber-vibration-isolators-mount-design",
+  "title": "Rubber Vibration Isolators and Mounts: Selecting Stiffness, Geometry and Bonding",
+  "category": "applications",
+  "seoTitle": "Rubber Vibration Isolators & Mount Design | SYNC",
+  "metaDescription": "Learn how load, frequency, dynamic stiffness, damping and rubber-to-metal bonding influence custom vibration isolator and mount design.",
+  "keywords": [
+    "rubber vibration isolator",
+    "elastomer mount",
+    "dynamic stiffness",
+    "rubber to metal mount",
+    "vibration damping"
+  ],
+  "legacy": {
+    "title": "Verona capabilities and products (LEG-030/032); new focused application guide."
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/rubber-vibration-isolators-mount-design.jpg",
+    "alt": "Black molded component between metal mounting features with threaded studs.",
+    "width": 1024,
+    "height": 768
+  },
+  "summary": "A machine mount can feel soft in the hand and still transmit objectionable vibration in service. Conversely, a mount that isolates vibration at one operating speed may amplify it at another. The difference is often the dynamic behavior of the complete mounting system.",
+  "readingMinutes": 3,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A machine mount can feel soft in the hand and still transmit objectionable vibration in service. Conversely, a mount that isolates vibration at one operating speed may amplify it at another. The difference is often the dynamic behavior of the complete mounting system."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Rubber isolation mounts use deformation and energy dissipation to manage motion and transmitted force. A successful design combines the supported mass, excitation frequencies, allowable displacement, compound stiffness, geometry and attachment method."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "isolation-and-damping-are-different-objectives",
+      "text": "Isolation and damping are different objectives"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Isolation reduces transmission of vibration between the source and supporting structure. Damping dissipates energy and can reduce the amplitude near resonance. A system with more damping is not necessarily a better isolator at every frequency."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "In an idealized single-degree-of-freedom system, natural frequency depends on the supported mass and dynamic stiffness. Operation near resonance can amplify motion. Engineers should consider the full operating speed range, start-up and shutdown conditions and transient loads rather than selecting a mount for one nominal speed."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "specify-stiffness-rather-than-hardness-alone",
+      "text": "Specify stiffness rather than hardness alone"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Durometer is a measure of indentation resistance, not the spring rate of a finished mount. Stiffness depends on geometry, load direction, preload and compound behavior. Rubber can be substantially stiffer dynamically than under slowly applied loading, with the relationship affected by temperature, frequency and strain amplitude."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Custom compounding",
+          "href": "/solutions/compounding-and-bonding/rubber-compounding"
+        },
+        {
+          "text": " can tune viscoelastic behavior and durability, but the finished component must be tested at relevant loading conditions. Define allowable movement and loads in compression, shear and any other applicable direction."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Input",
+        "Why it matters"
+      ],
+      "rows": [
+        [
+          "Supported mass and load per mount",
+          "Determines preload and deflection"
+        ],
+        [
+          "Excitation frequency range",
+          "Identifies resonance and isolation requirements"
+        ],
+        [
+          "Dynamic stiffness and damping",
+          "Influences motion and transmitted force"
+        ],
+        [
+          "Environmental and fatigue duty",
+          "Drives compound and bond qualification"
+        ],
+        [
+          "Attachment and travel limits",
+          "Controls assembly loads and displacement"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "select-the-attachment-and-geometry",
+      "text": "Select the attachment and geometry"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A bonded rubber-to-metal mount transfers forces through the elastomer and its interfaces. "
+        },
+        {
+          "text": "Bonding and compounding solutions",
+          "href": "/solutions/compounding-and-bonding/rubber-to-metal-bonding"
+        },
+        {
+          "text": " can be evaluated when the design requires threaded studs, plates or metal sleeves. Review corrosion exposure, bond surface preparation and geometry that may create high peel or edge stress."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A well-designed "
+        },
+        {
+          "text": "molded rubber component",
+          "href": "/solutions/molding/rubber-molding"
+        },
+        {
+          "text": " should accommodate operating displacement without undesirable contact or overstrain. Where failure could create a hazard, the system designer should consider independent restraints or stops and applicable safety requirements."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "qualify-the-complete-mounting-system",
+      "text": "Qualify the complete mounting system"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Specify static load-deflection curves, dynamic stiffness and damping at relevant operating conditions. Include fatigue cycling, environmental aging and bond integrity as needed. Verify displacement, vibration transmission and load sharing in the assembled machine. The "
+        },
+        {
+          "text": "industrial application",
+          "href": "/markets/industrial"
+        },
+        {
+          "text": " and mounting arrangement determine which measurements are meaningful."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is softer rubber always better for isolation?",
+      "a": [
+        {
+          "text": "No. It can lower stiffness but may allow excessive travel or create resonance at an operating frequency."
+        }
+      ]
+    },
+    {
+      "q": "Can durometer predict mount stiffness?",
+      "a": [
+        {
+          "text": "Not by itself. Geometry, compound behavior and loading conditions also matter."
+        }
+      ]
+    },
+    {
+      "q": "Are damping and isolation the same?",
+      "a": [
+        {
+          "text": "No. Damping dissipates energy; isolation reduces transmission, and the relationship depends on frequency."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "Send supported loads, excitation frequencies, mounting geometry, allowable displacement and service environment. SYNC can review molded and bonded construction options with your engineering team."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/compounding-and-bonding/rubber-compounding",
+    "/solutions/compounding-and-bonding/rubber-to-metal-bonding",
+    "/solutions/molding/rubber-molding"
+  ]
+}

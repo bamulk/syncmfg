@@ -1,0 +1,221 @@
+{
+  "id": "NEW-007",
+  "slug": "epdm-vs-silicone-vs-fkm-for-seals",
+  "title": "EPDM vs. Silicone vs. FKM for Seals: Selecting the Right Elastomer",
+  "category": "materials",
+  "seoTitle": "EPDM vs. Silicone vs. FKM Seals | SYNC",
+  "metaDescription": "Compare EPDM, silicone and FKM for sealing applications using fluid compatibility, temperature, compression set and qualification requirements.",
+  "keywords": [
+    "EPDM vs silicone vs FKM",
+    "elastomer seal material selection",
+    "FKM seals",
+    "EPDM gaskets",
+    "silicone seals"
+  ],
+  "legacy": {
+    "title": "New article — no legacy article URL; original content developed from SYNC capabilities and technical references."
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/epdm-vs-silicone-vs-fkm-for-seals.jpg",
+    "alt": "Black and orange perimeter gaskets with different sealing geometries.",
+    "width": 1024,
+    "height": 682
+  },
+  "summary": "A gasket that works reliably in a municipal water valve can swell when exposed to petroleum oil. A seal that survives hot oil may stiffen during a cold start. These failures can occur even when the replacement part matches the original drawing and durometer.",
+  "readingMinutes": 3,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A gasket that works reliably in a municipal water valve can swell when exposed to petroleum oil. A seal that survives hot oil may stiffen during a cold start. These failures can occur even when the replacement part matches the original drawing and durometer."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "EPDM, silicone (VMQ) and fluoroelastomer (FKM) are useful candidates for different sealing conditions. The correct choice depends on the complete formulation, the actual service medium and the mechanical demands on the seal, not just the polymer name."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "begin-with-the-fluid-not-the-temperature-rating",
+      "text": "Begin with the fluid, not the temperature rating"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "List every fluid the seal will contact, including cleaning agents, additives and occasional contamination. EPDM is commonly considered for water, weathering and selected steam service, but petroleum oils and fuels are generally poor matches. FKM grades are often considered for oils, fuels and elevated-temperature service; hot water, steam, amines and some polar solvents can require special grades or another family. Silicone offers broad temperature flexibility, but ordinary VMQ is not a general-purpose fuel seal."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Our "
+        },
+        {
+          "text": "rubber material selection guide",
+          "href": "/technical-center/rubber-material-selection-guide"
+        },
+        {
+          "text": " explains why formulations within one polymer family can differ substantially. Use the comparison below to narrow candidates rather than to approve a compound."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Material",
+        "Often evaluated for",
+        "Key limitations to check"
+      ],
+      "rows": [
+        [
+          "EPDM",
+          "Water, outdoor weathering, selected steam",
+          "Petroleum oil and fuel; actual cleaner chemistry"
+        ],
+        [
+          "Silicone (VMQ)",
+          "Broad temperature flexibility, static sealing",
+          "Tear, abrasion, permeation and fluid swelling"
+        ],
+        [
+          "FKM",
+          "Hot oils, fuels and selected aggressive fluids",
+          "Cold flexibility, steam, amines and grade-specific compatibility"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "compare-mechanical-behavior-under-compression",
+      "text": "Compare mechanical behavior under compression"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A static seal depends on retained contact force after time, temperature and exposure. Compression set measures the permanent deformation remaining after prescribed compression and recovery; it is not a direct measure of leakage or the entire stress-relaxation response. A lower result under one test condition does not guarantee better field performance."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Silicone can be attractive where low-temperature flexibility is critical, but some grades have lower tear and abrasion resistance than other elastomers. Dynamic seals should be screened for friction, wear, extrusion and cyclic damage. For high-pressure service, consider gland clearance and support geometry as well as rubber hardness."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "translate-service-conditions-into-a-compound-specification",
+      "text": "Translate service conditions into a compound specification"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Specify continuous and transient temperatures, fluid concentration, exposure duration, pressure range, movement and installation compression. Request grade-specific property data and test methods. Through "
+        },
+        {
+          "text": "custom rubber compounding",
+          "href": "/solutions/compounding-and-bonding/rubber-compounding"
+        },
+        {
+          "text": ", the formulation can be evaluated against the required hardness, strength, aging and sealing behavior rather than chosen by generic polymer properties."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For drinking-water, food-contact or other regulated duties, establish applicable approval requirements and confirm their scope for the actual formulation and component. Neither a polymer family nor a color establishes compliance."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "validate-the-finished-seal",
+      "text": "Validate the finished seal"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Compare candidate compounds after representative fluid and thermal aging, checking volume change, hardness, tensile properties and compression behavior. Mold production-representative seals and test them in the actual gland at the intended operating and installation conditions. When the seal is part of a bonded assembly, evaluate the "
+        },
+        {
+          "text": "rubber-to-metal bond",
+          "href": "/solutions/compounding-and-bonding/rubber-to-metal-bonding"
+        },
+        {
+          "text": " after exposure as well."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A simple example is a water-service gasket subjected to periodic cleaning. The water alone may favor EPDM, but the cleaner, temperature and dwell time still need review. A hot-oil seal might favor a suitable FKM or another oil-resistant family. The test plan must reflect the complete service cycle."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is FKM always better than EPDM?",
+      "a": [
+        {
+          "text": "No. EPDM can be preferable for compatible water and weathering applications. FKM performance depends on its grade and the fluid."
+        }
+      ]
+    },
+    {
+      "q": "Does silicone work in all high-temperature applications?",
+      "a": [
+        {
+          "text": "No. Fluid exposure, mechanical loading and long-term aging may limit suitability before temperature alone does."
+        }
+      ]
+    },
+    {
+      "q": "Can seals with the same Shore A hardness be substituted?",
+      "a": [
+        {
+          "text": "Not without qualification. Hardness does not establish fluid resistance, compression recovery, tear resistance or sealing life."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "Share your service media, temperature range, pressure conditions and seal drawing. SYNC can help evaluate compound and molding options against the requirements of your specific application."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/compounding-and-bonding/rubber-compounding",
+    "/solutions/compounding-and-bonding/rubber-to-metal-bonding"
+  ]
+}

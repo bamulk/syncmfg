@@ -1,0 +1,225 @@
+{
+  "id": "LEG-013",
+  "slug": "micro-injection-molding-design-considerations",
+  "title": "Micro Injection Molding: Design and Manufacturing Considerations for Small Plastic Parts",
+  "category": "processes",
+  "seoTitle": "Micro Injection Molding Design Guide | SYNC",
+  "metaDescription": "Learn how shot size, micro features, material flow, gates, ejection and inspection influence micro injection molding feasibility.",
+  "keywords": [
+    "micro injection molding",
+    "miniature plastic components",
+    "micro molding design",
+    "small shot size injection molding",
+    "micro features"
+  ],
+  "legacy": {
+    "url": "https://www.southwestplastics.com/2021-trends-in-micro-injection-molding"
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/micro-injection-molding-design-considerations.jpg",
+    "alt": "Collection of small gray molded components with ring and cap features.",
+    "width": 1670,
+    "height": 941
+  },
+  "summary": "As a plastic part becomes smaller, the manufacturing challenge does not necessarily become smaller with it. A gate that is insignificant on a conventional housing can dominate the weight of a miniature part. A small amount of flash can obstruct a micro-channel, and an ejection mark may occupy a substantial portion of a functional surface.",
+  "readingMinutes": 4,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "As a plastic part becomes smaller, the manufacturing challenge does not necessarily become smaller with it. A gate that is insignificant on a conventional housing can dominate the weight of a miniature part. A small amount of flash can obstruct a micro-channel, and an ejection mark may occupy a substantial portion of a functional surface."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Micro injection molding generally refers to molding very small plastic components or reproducing features at very small scales. There is no single universal size threshold that determines whether specialized equipment is needed. Shot volume, geometry, required feature resolution and tolerances all matter."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "distinguish-small-parts-from-micro-features",
+      "text": "Distinguish small parts from micro features"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A small molded connector can sometimes be made using conventional "
+        },
+        {
+          "text": "thermoplastic injection molding",
+          "href": "/solutions/molding/thermoplastic-injection-molding"
+        },
+        {
+          "text": " with a suitable tool and appropriately sized machine. A larger part containing a fine microfluidic channel or optical feature may present a more difficult replication problem than a smaller part with simple geometry."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Evaluate both the overall part volume and the smallest functional feature. Establish whether the feature needs precise depth, corner shape, surface texture or optical performance. Identify the measurement method at the same time, because a feature that cannot be measured reliably is difficult to qualify."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "control-shot-size-flow-and-material-condition",
+      "text": "Control shot size, flow and material condition"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Very small shots require accurate dosing and repeatable material delivery. A large barrel with a very small shot can create excessive residence time for a sensitive resin. Short flow lengths may help, but narrow passages and thin sections cool quickly and may resist filling. Gate location and venting are therefore critical."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Polyethylene is one candidate for some small parts, but acetal, polyamide, high-performance resins and other materials may be suitable depending on function. Select the specific grade based on flow, strength, environmental compatibility and required surface quality. Reinforcing fibers may alter flow and feature replication; drying and residence time must follow grade-specific guidance."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Engineering factor",
+        "Conventional small part",
+        "Micro-scale challenge"
+      ],
+      "rows": [
+        [
+          "Shot delivery",
+          "Suitable standard dosing",
+          "Very small metered volume"
+        ],
+        [
+          "Gate and vent",
+          "Normal feature proportions",
+          "Gate vestige and trapped air can dominate"
+        ],
+        [
+          "Tool features",
+          "Conventional core robustness",
+          "Fragile cores and fine replication"
+        ],
+        [
+          "Inspection",
+          "Standard gauges may suffice",
+          "Optical or specialized metrology may be needed"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "design-the-tool-for-filling-and-release",
+      "text": "Design the tool for filling and release"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Small cores and slender features can deflect or wear. Tool alignment, machining precision, cavity surface condition and vent geometry affect the finished part. A gate should support the required flow path without leaving a vestige on a critical interface. Trapped air can cause short shots or surface defects."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Plan for part release and handling before the tool is built. Very small parts may stick to the core, become difficult to separate from runners or suffer distortion during ejection. Review how the part will be collected, counted, inspected and packaged. The cost of handling can become significant even when resin consumption is minimal."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "qualify-the-measurement-system-and-production-plan",
+      "text": "Qualify the measurement system and production plan"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For "
+        },
+        {
+          "text": "medical manufacturing",
+          "href": "/markets/medical"
+        },
+        {
+          "text": " or other demanding applications, establish the required documentation and product-specific acceptance criteria. Depending on the feature, optical inspection, non-contact measurement or sectioning may be more suitable than ordinary contact gauges. Verify repeatability and measurement resolution relative to the tolerance."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A feasibility review should consider shot-to-barrel ratio, tool fabrication, cavity balance and process stability. Use the "
+        },
+        {
+          "text": "quality and compliance",
+          "href": "/about/quality"
+        },
+        {
+          "text": " review to agree on sample size, critical features and any functional tests. Specialized micro-molding equipment may be required; establish that capability for the specific project before committing to a production plan."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is every small plastic part a micro-molded part?",
+      "a": [
+        {
+          "text": "No. Geometry, shot size, smallest feature and required precision determine process needs."
+        }
+      ]
+    },
+    {
+      "q": "Is polyethylene the only resin used for micro molding?",
+      "a": [
+        {
+          "text": "No. Many resin families are candidates; select a grade that meets the application and processing needs."
+        }
+      ]
+    },
+    {
+      "q": "What is the minimum feature size that can be molded?",
+      "a": [
+        {
+          "text": "It depends on tool fabrication, resin flow, geometry, machine capability and measurement requirements. Confirm feasibility with trials for the specific design."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "If your design contains miniature features, tight interfaces or a very small molded volume, send the drawing and critical dimensions. SYNC can assess the molding requirements and determine whether the project fits available equipment and manufacturing capabilities."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/molding/thermoplastic-injection-molding"
+  ]
+}

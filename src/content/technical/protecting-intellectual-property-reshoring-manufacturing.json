@@ -1,0 +1,237 @@
+{
+  "id": "LEG-017",
+  "slug": "protecting-intellectual-property-reshoring-manufacturing",
+  "title": "Protecting Intellectual Property When Reshoring Molded Component Manufacturing",
+  "category": "tooling",
+  "seoTitle": "Protecting Manufacturing IP When Reshoring | SYNC",
+  "metaDescription": "A practical guide for OEMs transferring molded component production: document ownership, tooling access, confidentiality, secure data and change control.",
+  "keywords": [
+    "reshoring intellectual property protection",
+    "mold ownership",
+    "manufacturing trade secrets",
+    "tooling transfer",
+    "secure contract manufacturing"
+  ],
+  "legacy": {
+    "url": "https://www.southwestplastics.com/articles/a-commitment-to-protect-your-ip-bringing-home-manufacturing-to-the-u.s."
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/protecting-intellectual-property-reshoring-manufacturing.jpg",
+    "alt": "Industrial manufacturing cell enclosed by yellow and black safety guarding.",
+    "width": 1086,
+    "height": 1448
+  },
+  "summary": "When an OEM transfers molded component production to a new supplier, the physical mold may be only one part of the intellectual property involved. CAD files, drawings, process settings, material specifications, inspection fixtures and undocumented production knowledge may be equally important to maintaining control of the program.",
+  "readingMinutes": 4,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "When an OEM transfers molded component production to a new supplier, the physical mold may be only one part of the intellectual property involved. CAD files, drawings, process settings, material specifications, inspection fixtures and undocumented production knowledge may be equally important to maintaining control of the program."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Domestic manufacturing can simplify oversight, communication and access to tooling. However, geographic proximity does not by itself protect intellectual property. A successful reshoring project combines defined contractual rights with disciplined technical data management and a controlled production transfer."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "inventory-the-assets-before-the-transfer",
+      "text": "Inventory the assets before the transfer"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Begin with the current part revision, tool identification, mold drawings, CAD files, approved compound specifications, inspection plans, qualification reports and spare inserts. Confirm which assets are available, who owns them and which are licensed or supplier-developed. Physical possession of a mold is not necessarily proof of ownership of the underlying design or manufacturing know-how."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Use a written asset list and reconcile it against purchase orders, tooling agreements and drawings. Our "
+        },
+        {
+          "text": "reshoring tooling transfer guide",
+          "href": "/technical-center/reshoring-plastic-tooling-transfer-guide"
+        },
+        {
+          "text": " covers the physical mold and process evaluation; intellectual property planning should run in parallel."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Asset or issue",
+        "Questions to resolve"
+      ],
+      "rows": [
+        [
+          "Physical tooling",
+          "Who owns, maintains and can transfer it?"
+        ],
+        [
+          "Drawings and CAD",
+          "Which revision is approved, and who may use it?"
+        ],
+        [
+          "Compound and process data",
+          "What is customer-owned, licensed or supplier proprietary?"
+        ],
+        [
+          "Production records",
+          "What evidence is retained and accessible?"
+        ],
+        [
+          "Third-party access",
+          "Which subcontractors and systems are authorized?"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "agree-on-rights-and-confidentiality-early",
+      "text": "Agree on rights and confidentiality early"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A confidentiality agreement is useful, but it should be accompanied by clear program-specific expectations for information access, permitted use, disclosure to subcontractors, retention and disposition. Trade-secret protection generally depends on reasonable steps to maintain secrecy; a contract alone cannot replace operational controls."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Clarify ownership and access rights for new tooling, tool modifications, updated CAD models, manufacturing documentation and supplier background IP. Define how fixtures, records and tools are returned or transferred if production ends. Have qualified legal counsel review the agreement for the relevant jurisdictions and circumstances."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "use-controlled-technical-data-exchange",
+      "text": "Use controlled technical data exchange"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Create an authorized drawing and revision list. Transfer only the files required for the specific manufacturing activity through agreed channels and restrict access based on role and purpose. Avoid distributing sensitive information to uncontrolled email accounts, unmanaged storage or unapproved third-party systems."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For regulated defense or other controlled programs, identify export restrictions, contractual cybersecurity requirements and permitted recipients before exchanging technical data. Domestic sourcing alone does not establish compliance. Review applicable obligations and supplier capabilities as part of the "
+        },
+        {
+          "text": "quality and compliance",
+          "href": "/about/quality"
+        },
+        {
+          "text": " evaluation."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "preserve-manufacturing-knowledge-and-validate-the-new-source",
+      "text": "Preserve manufacturing knowledge and validate the new source"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A transferable package includes more than nominal dimensions. Document approved materials, critical features, process constraints, visual acceptance criteria, measurement methods and baseline production results. Where drawings are incomplete, use "
+        },
+        {
+          "text": "additional engineering solutions",
+          "href": "/solutions/additional"
+        },
+        {
+          "text": " such as authorized reverse engineering to reconstruct missing geometry and obtain OEM approval. Do not assume permission to reproduce third-party protected designs."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Establish first-article and qualification requirements, approved revisions and change-control procedures before moving into production. Agree on how deviations, engineering changes and inspection evidence are handled. A well-documented transfer reduces dependence on undocumented supplier knowledge and helps the OEM retain continuity when changes are needed."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "evaluate-the-total-risk-of-a-transfer",
+      "text": "Evaluate the total risk of a transfer"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Assess supplier capability, lead times, capacity, transition inventory and information governance together. Domestic production may make visits and coordination easier, but a successful transition depends on explicit ownership, data controls and documented qualification. Keep a rollback or bridge plan where feasible until the new source has demonstrated repeatable production."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does reshoring automatically protect IP?",
+      "a": [
+        {
+          "text": "No. It can simplify oversight, but legal rights, confidentiality and access controls still need to be established."
+        }
+      ]
+    },
+    {
+      "q": "Does paying for a mold establish ownership of the CAD files?",
+      "a": [
+        {
+          "text": "Not necessarily. Ownership and access depend on the applicable agreements and law."
+        }
+      ]
+    },
+    {
+      "q": "Can a supplier reproduce a component without drawings?",
+      "a": [
+        {
+          "text": "Only with appropriate authorization and technical validation. Reverse engineering does not override applicable rights or restrictions."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "If you are evaluating a domestic source for a molded component, contact SYNC to discuss tooling condition, manufacturing documentation and technical qualification. Arrange an appropriate information-sharing process before sending sensitive files."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/additional"
+  ]
+}

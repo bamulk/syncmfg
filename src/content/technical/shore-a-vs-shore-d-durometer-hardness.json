@@ -1,0 +1,226 @@
+{
+  "id": "NEW-016",
+  "slug": "shore-a-vs-shore-d-durometer-hardness",
+  "title": "Understanding Shore A and Shore D Hardness: What Durometer Means for Molded Components",
+  "category": "materials",
+  "seoTitle": "Shore A vs. Shore D Durometer Hardness | SYNC",
+  "metaDescription": "Learn how Shore A and Shore D hardness differ, how durometer is measured and why hardness alone cannot specify elastomer performance.",
+  "keywords": [
+    "Shore A vs Shore D",
+    "rubber durometer",
+    "ASTM D2240",
+    "elastomer hardness",
+    "molded rubber hardness specification"
+  ],
+  "legacy": {
+    "title": "New article — no legacy article URL; original content developed from SYNC capabilities and technical references."
+  },
+  "published": "2026-12-10",
+  "hero": {
+    "src": "/images/technical/shore-a-vs-shore-d-durometer-hardness.jpg",
+    "alt": "Assorted molded components, rings, seals and colored rectangular gaskets displayed on a white surface.",
+    "width": 1600,
+    "height": 1200
+  },
+  "summary": "A drawing that calls for 70 durometer rubber may appear to provide a complete material requirement. In reality, the number is incomplete unless it identifies the hardness scale and how the measurement is to be performed. Two compounds with the same Shore A hardness can behave very differently in a seal, roller or vibration isolation assembly.",
+  "readingMinutes": 4,
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A drawing that calls for 70 durometer rubber may appear to provide a complete material requirement. In reality, the number is incomplete unless it identifies the hardness scale and how the measurement is to be performed. Two compounds with the same Shore A hardness can behave very differently in a seal, roller or vibration isolation assembly."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Durometer hardness is a measure of resistance to indentation under specified conditions. Shore A and Shore D are two commonly used scales. Shore A is widely used for flexible elastomers; Shore D is used for harder elastomeric and plastic materials. They use different indenters and force systems, so the numbers are not directly interchangeable."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "what-a-durometer-measures",
+      "text": "What a durometer measures"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A durometer applies an indenter to a specimen using a defined spring force and geometry. The instrument indicates a hardness value between 0 and 100 on the selected scale. The result is influenced by the material response, specimen geometry, temperature and time after contact. Hardness is an empirical indentation measurement, not a direct measurement of tensile strength or modulus."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "ASTM D2240 describes durometer test methods for rubbers and related materials, including the commonly used A and D scales. Use the agreed method and current contractual revision rather than an informal conversion chart. A different scale may be more appropriate for very soft or unusually hard materials."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "why-equal-hardness-does-not-mean-equal-performance",
+      "text": "Why equal hardness does not mean equal performance"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A 70 Shore A EPDM compound and a 70 Shore A nitrile compound may differ significantly in fluid resistance, compression set, tensile behavior and weathering. The polymer, fillers, plasticizers and cure system all influence the material response. "
+        },
+        {
+          "text": "Custom rubber compounding",
+          "href": "/solutions/compounding-and-bonding/rubber-compounding"
+        },
+        {
+          "text": " provides a way to balance hardness against other application requirements."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For a seal, hardness affects deformation, installation force and contact stresses, but groove geometry and compression set also matter. For a roller, hardness contributes to the contact footprint and traction, but surface finish, dynamic modulus, temperature and wear can be equally important. A hardness target should follow the functional requirements rather than replace them."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Characteristic",
+        "Shore A",
+        "Shore D"
+      ],
+      "rows": [
+        [
+          "Typical use",
+          "Flexible elastomers",
+          "Harder elastomers and plastics"
+        ],
+        [
+          "Measurement",
+          "Scale-specific indenter and spring",
+          "Different indenter and spring system"
+        ],
+        [
+          "Interpretation",
+          "Indentation resistance on A scale",
+          "Indentation resistance on D scale"
+        ],
+        [
+          "Conversion",
+          "Approximate charts only",
+          "Not directly interchangeable"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "control-specimen-and-measurement-conditions",
+      "text": "Control specimen and measurement conditions"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A thin gasket measured directly on a hard table may show a different result from a standardized test slab because the support restricts deformation. Curved parts may not seat the instrument consistently. Testing near edges, ribs or grooves can likewise distort the result."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Agree whether acceptance is based on a molded test specimen or the actual part, along with the required specimen thickness, conditioning, dwell time, measurement location and instrument verification. A "
+        },
+        {
+          "text": "quality and compliance",
+          "href": "/about/quality"
+        },
+        {
+          "text": " review can align the drawing with a reproducible inspection method. If a small geometry cannot be measured reliably with a standard durometer, agree on an alternative before approving the drawing."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "specify-hardness-with-the-rest-of-the-material-requirements",
+      "text": "Specify hardness with the rest of the material requirements"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For "
+        },
+        {
+          "text": "custom rubber molding",
+          "href": "/solutions/molding/rubber-molding"
+        },
+        {
+          "text": ", include the scale, target, permitted tolerance and applicable test method. Specify any required compound standard, fluid compatibility, service temperature and critical mechanical properties separately. Do not assume a typical hardness tolerance applies to every formulation or geometry."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "If the customer needs a certain installation force or sealing response, test that function in a representative assembly. Hardness remains a useful production control, but it is not a substitute for component validation."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is 70 Shore A the same as 70 Shore D?",
+      "a": [
+        {
+          "text": "No. The scales differ in geometry and force, so the same number does not mean the same hardness."
+        }
+      ]
+    },
+    {
+      "q": "Does a higher durometer mean better wear resistance?",
+      "a": [
+        {
+          "text": "Not necessarily. Wear depends on compound, contact conditions, lubrication, temperature and geometry."
+        }
+      ]
+    },
+    {
+      "q": "Can hardness be measured directly on any molded part?",
+      "a": [
+        {
+          "text": "No. Thin, curved or small parts may require an agreed specimen or alternate method."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Discuss your application with SYNC Manufacturing",
+    "body": [
+      [
+        {
+          "text": "If your application requires a specific hardness or force-deflection response, share the drawing, service conditions and acceptance criteria. SYNC can help evaluate compound selection and an appropriate hardness verification plan."
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "Request a quote",
+        "href": "/contact#quote"
+      }
+    ]
+  },
+  "relatedCapabilities": [
+    "/solutions/compounding-and-bonding/rubber-compounding",
+    "/solutions/molding/rubber-molding"
+  ]
+}
