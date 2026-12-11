@@ -111,6 +111,9 @@ export default function Footer() {
             <Link href="/privacy" className="hover:text-white">
               Privacy Policy
             </Link>
+            <Link href="/supplier-terms" className="hover:text-white">
+              Supplier Terms
+            </Link>
           </div>
         </div>
       </Container>

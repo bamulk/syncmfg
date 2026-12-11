@@ -28,10 +28,11 @@ Adding a page: export `metadata = pageMetadata({ title, description, path })`.
 2. **Google Business Profile** for each plant, with the exact name, address and
    phone shown on `/locations`. This drives "rubber molding near me"-type
    results more than anything on the site.
-3. **Legacy domains** — if Sync still owns the Redco, Verona Rubber Works,
-   Southwest Plastics or MDI / Aptyx websites, redirect each one (301) to the
-   matching `syncmfg.com` page instead of letting them lapse; that carries their
-   search history over.
+3. **Legacy domains** — the 301 rules for southwestplastics.com, redco1.com
+   and veronarubberworks.com are built (README, "Legacy domain redirects");
+   they start working when each domain is added to the Vercel project and its
+   DNS points here. Keep the domains registered. MDI / Aptyx (formcousa.com)
+   is not covered: the client's tracker says it is already forwarded.
 4. **Analytics** — none installed. Vercel Web Analytics or GA4.
 5. **Placeholder copy** — the six market pages, the four 2023–2025 press
    releases (text and exact dates) and the Quality page are still DRAFT

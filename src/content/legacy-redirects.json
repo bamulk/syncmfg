@@ -1,0 +1,1799 @@
+{
+  "_generated": "by scripts/build-legacy-redirects.py from docs/legacy-redirects; do not edit by hand",
+  "catchAll": "https://syncmfg.com/",
+  "domains": [
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "host": "(?:www\\.)?southwestplastics\\.com"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "host": "(?:www\\.)?redco1\\.com"
+    },
+    {
+      "domain": "veronarubberworks.com",
+      "site": "Verona Rubber Works",
+      "host": "(?:www\\.)?veronarubberworks\\.com"
+    }
+  ],
+  "rules": [
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/",
+      "path": "/",
+      "source": "/",
+      "destination": "https://syncmfg.com/",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/our-capabilities",
+      "path": "/our-capabilities",
+      "source": "/our-capabilities{/}?",
+      "destination": "https://syncmfg.com/solutions",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/plastic-molding-services/thermoset-molding",
+      "path": "/plastic-molding-services/thermoset-molding",
+      "source": "/plastic-molding-services/thermoset-molding{/}?",
+      "destination": "https://syncmfg.com/solutions/molding/thermoset-molding",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/services/injection-molding-2/thermoplastic",
+      "path": "/services/injection-molding-2/thermoplastic",
+      "source": "/services/injection-molding-2/thermoplastic{/}?",
+      "destination": "https://syncmfg.com/solutions/molding/thermoplastic-injection-molding",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/transfer-molding",
+      "path": "/transfer-molding",
+      "source": "/transfer-molding{/}?",
+      "destination": "https://syncmfg.com/solutions/molding/transfer-molding",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/services/support-services/compression-molding",
+      "path": "/services/support-services/compression-molding",
+      "source": "/services/support-services/compression-molding{/}?",
+      "destination": "https://syncmfg.com/solutions/molding/compression-molding",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/services/support-services",
+      "path": "/services/support-services",
+      "source": "/services/support-services{/}?",
+      "destination": "https://syncmfg.com/solutions/molding/thermoplastic-injection-molding#engineering-and-tooling-support",
+      "match": "Fallback",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/services/support-services/cnc-machining",
+      "path": "/services/support-services/cnc-machining",
+      "source": "/services/support-services/cnc-machining{/}?",
+      "destination": "https://syncmfg.com/solutions/molding/thermoplastic-injection-molding#engineering-and-tooling-support",
+      "match": "Fallback",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/services/support-services/tooling",
+      "path": "/services/support-services/tooling",
+      "source": "/services/support-services/tooling{/}?",
+      "destination": "https://syncmfg.com/solutions/molding/thermoplastic-injection-molding#engineering-and-tooling-support",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/services/support-services/assembly",
+      "path": "/services/support-services/assembly",
+      "source": "/services/support-services/assembly{/}?",
+      "destination": "https://syncmfg.com/solutions/molding/thermoplastic-injection-molding#engineering-and-tooling-support",
+      "match": "Fallback",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/services/support-services/pad-printing",
+      "path": "/services/support-services/pad-printing",
+      "source": "/services/support-services/pad-printing{/}?",
+      "destination": "https://syncmfg.com/solutions/molding/thermoplastic-injection-molding#engineering-and-tooling-support",
+      "match": "Fallback",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/services/support-services/testing",
+      "path": "/services/support-services/testing",
+      "source": "/services/support-services/testing{/}?",
+      "destination": "https://syncmfg.com/about/quality",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/services/support-services/packaging",
+      "path": "/services/support-services/packaging",
+      "source": "/services/support-services/packaging{/}?",
+      "destination": "https://syncmfg.com/solutions/molding/thermoplastic-injection-molding#engineering-and-tooling-support",
+      "match": "Fallback",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/services/support-services/delivery",
+      "path": "/services/support-services/delivery",
+      "source": "/services/support-services/delivery{/}?",
+      "destination": "https://syncmfg.com/solutions/molding/thermoplastic-injection-molding#engineering-and-tooling-support",
+      "match": "Fallback",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/design-support-services",
+      "path": "/design-support-services",
+      "source": "/design-support-services{/}?",
+      "destination": "https://syncmfg.com/solutions/molding/thermoplastic-injection-molding#engineering-and-tooling-support",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/quality",
+      "path": "/quality",
+      "source": "/quality{/}?",
+      "destination": "https://syncmfg.com/about/quality",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/resources/faqs",
+      "path": "/resources/faqs",
+      "source": "/resources/faqs{/}?",
+      "destination": "https://syncmfg.com/about/quality",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/blog",
+      "path": "/blog",
+      "source": "/blog{/}?",
+      "destination": "https://syncmfg.com/technical-center",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/articles/guide-to-thermoset-plastic-injection-molding",
+      "path": "/articles/guide-to-thermoset-plastic-injection-molding",
+      "source": "/articles/guide-to-thermoset-plastic-injection-molding{/}?",
+      "destination": "https://syncmfg.com/technical-center/thermoset-injection-molding-guide",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/articles/abs-injection-molding",
+      "path": "/articles/abs-injection-molding",
+      "source": "/articles/abs-injection-molding{/}?",
+      "destination": "https://syncmfg.com/technical-center/abs-injection-molding",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/articles/molding-parts-with-delrin",
+      "path": "/articles/molding-parts-with-delrin",
+      "source": "/articles/molding-parts-with-delrin{/}?",
+      "destination": "https://syncmfg.com/technical-center/delrin-acetal-injection-molding",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/articles/plastic-injection-molding-dod-certified",
+      "path": "/articles/plastic-injection-molding-dod-certified",
+      "source": "/articles/plastic-injection-molding-dod-certified{/}?",
+      "destination": "https://syncmfg.com/technical-center/defense-plastic-molding-supplier-qualification",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/articles/plane-manufacturing",
+      "path": "/articles/plane-manufacturing",
+      "source": "/articles/plane-manufacturing{/}?",
+      "destination": "https://syncmfg.com/technical-center/engineered-rubber-plastic-components-aerospace",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/articles/design-considerations-in-complex-injection-molded-parts",
+      "path": "/articles/design-considerations-in-complex-injection-molded-parts",
+      "source": "/articles/design-considerations-in-complex-injection-molded-parts{/}?",
+      "destination": "https://syncmfg.com/technical-center/complex-injection-molded-part-design",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/articles/overseas-manufacturing-delays-raises-injection-molding-demand-in-the-u.s.",
+      "path": "/articles/overseas-manufacturing-delays-raises-injection-molding-demand-in-the-u.s.",
+      "source": "/articles/overseas-manufacturing-delays-raises-injection-molding-demand-in-the-u.s.{/}?",
+      "destination": "https://syncmfg.com/technical-center/domestic-manufacturing-supply-chain-resilience",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/articles/case-study-thermoset-plastics",
+      "path": "/articles/case-study-thermoset-plastics",
+      "source": "/articles/case-study-thermoset-plastics{/}?",
+      "destination": "https://syncmfg.com/technical-center/thermoset-plastics-engineering-case-study",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/articles/injection-molding-with-ryton",
+      "path": "/articles/injection-molding-with-ryton",
+      "source": "/articles/injection-molding-with-ryton{/}?",
+      "destination": "https://syncmfg.com/technical-center/ryton-pps-injection-molding",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/articles/discovery-channels-battlebots-sawblaze",
+      "path": "/articles/discovery-channels-battlebots-sawblaze",
+      "source": "/articles/discovery-channels-battlebots-sawblaze{/}?",
+      "destination": "https://syncmfg.com/technical-center/applications",
+      "match": "Fallback",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/articles/ultem-high-temperature-resin-for-plastic-injection-molding",
+      "path": "/articles/ultem-high-temperature-resin-for-plastic-injection-molding",
+      "source": "/articles/ultem-high-temperature-resin-for-plastic-injection-molding{/}?",
+      "destination": "https://syncmfg.com/technical-center/ultem-pei-injection-molding",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/articles/southwest-plastics-55-years-of-pride",
+      "path": "/articles/southwest-plastics-55-years-of-pride",
+      "source": "/articles/southwest-plastics-55-years-of-pride{/}?",
+      "destination": "https://syncmfg.com/about/history",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/articles/the-benefits-of-having-plastic-molds-engineered-and-manufactured-in-the-usa",
+      "path": "/articles/the-benefits-of-having-plastic-molds-engineered-and-manufactured-in-the-usa",
+      "source": "/articles/the-benefits-of-having-plastic-molds-engineered-and-manufactured-in-the-usa{/}?",
+      "destination": "https://syncmfg.com/technical-center/us-based-mold-design-tool-manufacturing",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/articles/medical-device-custom-molding-and-manufacturing",
+      "path": "/articles/medical-device-custom-molding-and-manufacturing",
+      "source": "/articles/medical-device-custom-molding-and-manufacturing{/}?",
+      "destination": "https://syncmfg.com/technical-center/medical-device-custom-molding-manufacturing",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/2021-trends-in-micro-injection-molding",
+      "path": "/2021-trends-in-micro-injection-molding",
+      "source": "/2021-trends-in-micro-injection-molding{/}?",
+      "destination": "https://syncmfg.com/technical-center/micro-injection-molding-design-considerations",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/articles/southwest-plastics-case-study",
+      "path": "/articles/southwest-plastics-case-study",
+      "source": "/articles/southwest-plastics-case-study{/}?",
+      "destination": "https://syncmfg.com/technical-center/injection-molding-case-study-existing-tool-material-selection",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/articles/reshoring-plastic-tooling-get-it-back-to-the-usa",
+      "path": "/articles/reshoring-plastic-tooling-get-it-back-to-the-usa",
+      "source": "/articles/reshoring-plastic-tooling-get-it-back-to-the-usa{/}?",
+      "destination": "https://syncmfg.com/technical-center/reshoring-plastic-tooling-transfer-guide",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/articles/plastic-injection-molding-guide-from-design-to-materials",
+      "path": "/articles/plastic-injection-molding-guide-from-design-to-materials",
+      "source": "/articles/plastic-injection-molding-guide-from-design-to-materials{/}?",
+      "destination": "https://syncmfg.com/technical-center/plastic-injection-molding-guide",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/articles/a-commitment-to-protect-your-ip-bringing-home-manufacturing-to-the-u.s.",
+      "path": "/articles/a-commitment-to-protect-your-ip-bringing-home-manufacturing-to-the-u.s.",
+      "source": "/articles/a-commitment-to-protect-your-ip-bringing-home-manufacturing-to-the-u.s.{/}?",
+      "destination": "https://syncmfg.com/technical-center/protecting-intellectual-property-reshoring-manufacturing",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/articles/a-primer-on-plastics-a-brief-history-of-plastic-injection-molding",
+      "path": "/articles/a-primer-on-plastics-a-brief-history-of-plastic-injection-molding",
+      "source": "/articles/a-primer-on-plastics-a-brief-history-of-plastic-injection-molding{/}?",
+      "destination": "https://syncmfg.com/technical-center/evolution-plastic-injection-molding-technology",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/articles/southwest-plastics-new-plastics-replace-metal",
+      "path": "/articles/southwest-plastics-new-plastics-replace-metal",
+      "source": "/articles/southwest-plastics-new-plastics-replace-metal{/}?",
+      "destination": "https://syncmfg.com/technical-center/replacing-metal-with-engineered-plastics",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/about/expertise-materials",
+      "path": "/about/expertise-materials",
+      "source": "/about/expertise-materials{/}?",
+      "destination": "https://syncmfg.com/about",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/about/equipment-list",
+      "path": "/about/equipment-list",
+      "source": "/about/equipment-list{/}?",
+      "destination": "https://syncmfg.com/locations#glendora",
+      "match": "Fallback",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/industries",
+      "path": "/industries",
+      "source": "/industries{/}?",
+      "destination": "https://syncmfg.com/markets",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/gallery",
+      "path": "/gallery",
+      "source": "/gallery{/}?",
+      "destination": "https://syncmfg.com/solutions/molding/thermoplastic-injection-molding",
+      "match": "Fallback",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/about",
+      "path": "/about",
+      "source": "/about{/}?",
+      "destination": "https://syncmfg.com/about",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/about/our-history",
+      "path": "/about/our-history",
+      "source": "/about/our-history{/}?",
+      "destination": "https://syncmfg.com/about/history",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/about/our-mission",
+      "path": "/about/our-mission",
+      "source": "/about/our-mission{/}?",
+      "destination": "https://syncmfg.com/about",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/about/leadership-team",
+      "path": "/about/leadership-team",
+      "source": "/about/leadership-team{/}?",
+      "destination": "https://syncmfg.com/about",
+      "match": "Fallback",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/about/plastic-manufacturing-glendora",
+      "path": "/about/plastic-manufacturing-glendora",
+      "source": "/about/plastic-manufacturing-glendora{/}?",
+      "destination": "https://syncmfg.com/locations#glendora",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/about/custom-rubber-manufacturing-carson-city",
+      "path": "/about/custom-rubber-manufacturing-carson-city",
+      "source": "/about/custom-rubber-manufacturing-carson-city{/}?",
+      "destination": "https://syncmfg.com/locations#carson-city",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/contact-us",
+      "path": "/contact-us",
+      "source": "/contact-us{/}?",
+      "destination": "https://syncmfg.com/contact",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/request-quote",
+      "path": "/request-quote",
+      "source": "/request-quote{/}?",
+      "destination": "https://syncmfg.com/contact#quote",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/search-results",
+      "path": "/search-results",
+      "source": "/search-results{/}?",
+      "destination": "https://syncmfg.com/",
+      "match": "Fallback",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/site-map",
+      "path": "/site-map",
+      "source": "/site-map{/}?",
+      "destination": "https://syncmfg.com/",
+      "match": "Fallback",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/success",
+      "path": "/success",
+      "source": "/success{/}?",
+      "destination": "https://syncmfg.com/contact",
+      "match": "Fallback",
+      "list": "sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/terms-of-use",
+      "path": "/terms-of-use",
+      "source": "/terms-of-use{/}?",
+      "destination": "https://syncmfg.com/supplier-terms",
+      "match": "Fallback",
+      "list": "sitemap",
+      "mapTarget": "https://syncmfg.com/privacy",
+      "override": "Client: supplier terms preserved on /supplier-terms (Southwest Plastics section)."
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/privacy-policy",
+      "path": "/privacy-policy",
+      "source": "/privacy-policy{/}?",
+      "destination": "https://syncmfg.com/privacy",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/",
+      "path": "/",
+      "source": "/",
+      "destination": "https://syncmfg.com/",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/reasons-for-redco/company-profile",
+      "path": "/reasons-for-redco/company-profile",
+      "source": "/reasons-for-redco/company-profile{/}?",
+      "destination": "https://syncmfg.com/about",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/reasons-for-redco/reviews-testimonials",
+      "path": "/reasons-for-redco/reviews-testimonials",
+      "source": "/reasons-for-redco/reviews-testimonials{/}?",
+      "destination": "https://syncmfg.com/about",
+      "match": "Fallback",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/reasons-for-redco/management",
+      "path": "/reasons-for-redco/management",
+      "source": "/reasons-for-redco/management{/}?",
+      "destination": "https://syncmfg.com/about",
+      "match": "Fallback",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/reasons-for-redco/history",
+      "path": "/reasons-for-redco/history",
+      "source": "/reasons-for-redco/history{/}?",
+      "destination": "https://syncmfg.com/about/history",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/reasons-for-redco/mission-statement",
+      "path": "/reasons-for-redco/mission-statement",
+      "source": "/reasons-for-redco/mission-statement{/}?",
+      "destination": "https://syncmfg.com/about",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/itar-certification",
+      "path": "/itar-certification",
+      "source": "/itar-certification{/}?",
+      "destination": "https://syncmfg.com/about/quality",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/as9100-certification",
+      "path": "/as9100-certification",
+      "source": "/as9100-certification{/}?",
+      "destination": "https://syncmfg.com/about/quality",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/services",
+      "path": "/services",
+      "source": "/services{/}?",
+      "destination": "https://syncmfg.com/solutions",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/services/custom-rubber-molding",
+      "path": "/services/custom-rubber-molding",
+      "source": "/services/custom-rubber-molding{/}?",
+      "destination": "https://syncmfg.com/solutions/molding/rubber-molding",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/services/compression-molding",
+      "path": "/services/compression-molding",
+      "source": "/services/compression-molding{/}?",
+      "destination": "https://syncmfg.com/solutions/molding/compression-molding",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/services/transfer-molding",
+      "path": "/services/transfer-molding",
+      "source": "/services/transfer-molding{/}?",
+      "destination": "https://syncmfg.com/solutions/molding/transfer-molding",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/custom-kiss-cutting",
+      "path": "/custom-kiss-cutting",
+      "source": "/custom-kiss-cutting{/}?",
+      "destination": "https://syncmfg.com/solutions/cutting#kiss-cutting",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/services/die-cutting-services",
+      "path": "/services/die-cutting-services",
+      "source": "/services/die-cutting-services{/}?",
+      "destination": "https://syncmfg.com/solutions/cutting#die-cutting",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/services/foam-die-cutting",
+      "path": "/services/foam-die-cutting",
+      "source": "/services/foam-die-cutting{/}?",
+      "destination": "https://syncmfg.com/solutions/cutting#die-cutting",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/services/foam-fabrication",
+      "path": "/services/foam-fabrication",
+      "source": "/services/foam-fabrication{/}?",
+      "destination": "https://syncmfg.com/solutions/cutting",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/services/rubber-contract-manufacturing",
+      "path": "/services/rubber-contract-manufacturing",
+      "source": "/services/rubber-contract-manufacturing{/}?",
+      "destination": "https://syncmfg.com/solutions/molding/rubber-molding",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/services/rubber-to-metal-bonding",
+      "path": "/services/rubber-to-metal-bonding",
+      "source": "/services/rubber-to-metal-bonding{/}?",
+      "destination": "https://syncmfg.com/solutions/compounding-and-bonding/rubber-to-metal-bonding",
+      "match": "Exact",
+      "list": "sitemap",
+      "mapTarget": "https://syncmfg.com/technical-center/rubber-to-metal-bonding-design-guidelines",
+      "override": "Client: send the service page to the service page, not the Technical Center article."
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/services/silicone-molding-die-cut",
+      "path": "/services/silicone-molding-die-cut",
+      "source": "/services/silicone-molding-die-cut{/}?",
+      "destination": "https://syncmfg.com/solutions/molding/silicone-compression-molding",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/refurbishing-rubber-rollers",
+      "path": "/refurbishing-rubber-rollers",
+      "source": "/refurbishing-rubber-rollers{/}?",
+      "destination": "https://syncmfg.com/solutions/compounding-and-bonding/refurbished-rubber-rollers",
+      "match": "Exact",
+      "list": "sitemap",
+      "mapTarget": "https://syncmfg.com/technical-center/rubber-roller-covering-and-refurbishment",
+      "override": "Client: send the service page to the service page, not the Technical Center article."
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/custom-rubber-parts",
+      "path": "/custom-rubber-parts",
+      "source": "/custom-rubber-parts{/}?",
+      "destination": "https://syncmfg.com/solutions/molding/rubber-molding",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/custom-die-cut-gaskets",
+      "path": "/custom-die-cut-gaskets",
+      "source": "/custom-die-cut-gaskets{/}?",
+      "destination": "https://syncmfg.com/solutions/cutting#die-cutting",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/custom-molded-rubber-rollers",
+      "path": "/custom-molded-rubber-rollers",
+      "source": "/custom-molded-rubber-rollers{/}?",
+      "destination": "https://syncmfg.com/solutions/compounding-and-bonding/custom-rubber-rollers",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/products/printing-graphic-arts-rollers",
+      "path": "/products/printing-graphic-arts-rollers",
+      "source": "/products/printing-graphic-arts-rollers{/}?",
+      "destination": "https://syncmfg.com/solutions/compounding-and-bonding/custom-rubber-rollers",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/products/precision-rubber-rollers",
+      "path": "/products/precision-rubber-rollers",
+      "source": "/products/precision-rubber-rollers{/}?",
+      "destination": "https://syncmfg.com/solutions/compounding-and-bonding/custom-rubber-rollers",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/products/industrial-rubber-rollers",
+      "path": "/products/industrial-rubber-rollers",
+      "source": "/products/industrial-rubber-rollers{/}?",
+      "destination": "https://syncmfg.com/solutions/compounding-and-bonding/custom-rubber-rollers",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/products/rubber-bumpers",
+      "path": "/products/rubber-bumpers",
+      "source": "/products/rubber-bumpers{/}?",
+      "destination": "https://syncmfg.com/solutions/molding/rubber-molding",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/products/rubber-roller-assemblies",
+      "path": "/products/rubber-roller-assemblies",
+      "source": "/products/rubber-roller-assemblies{/}?",
+      "destination": "https://syncmfg.com/solutions/compounding-and-bonding/custom-rubber-rollers",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/rubber-materials",
+      "path": "/rubber-materials",
+      "source": "/rubber-materials{/}?",
+      "destination": "https://syncmfg.com/technical-center/rubber-material-selection-guide",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/rubber-materials/acrylic-rubber",
+      "path": "/rubber-materials/acrylic-rubber",
+      "source": "/rubber-materials/acrylic-rubber{/}?",
+      "destination": "https://syncmfg.com/technical-center/rubber-material-selection-guide",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/rubber-materials/butyl-rubber",
+      "path": "/rubber-materials/butyl-rubber",
+      "source": "/rubber-materials/butyl-rubber{/}?",
+      "destination": "https://syncmfg.com/technical-center/rubber-material-selection-guide",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/rubber-materials/carboxilated-nitrile-rubber",
+      "path": "/rubber-materials/carboxilated-nitrile-rubber",
+      "source": "/rubber-materials/carboxilated-nitrile-rubber{/}?",
+      "destination": "https://syncmfg.com/technical-center/rubber-material-selection-guide",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/rubber-materials/epdm-rubber",
+      "path": "/rubber-materials/epdm-rubber",
+      "source": "/rubber-materials/epdm-rubber{/}?",
+      "destination": "https://syncmfg.com/technical-center/epdm-vs-silicone-vs-fkm-for-seals",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/rubber-materials/fluorocarbon-rubber",
+      "path": "/rubber-materials/fluorocarbon-rubber",
+      "source": "/rubber-materials/fluorocarbon-rubber{/}?",
+      "destination": "https://syncmfg.com/technical-center/epdm-vs-silicone-vs-fkm-for-seals",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/rubber-materials/natural-rubber",
+      "path": "/rubber-materials/natural-rubber",
+      "source": "/rubber-materials/natural-rubber{/}?",
+      "destination": "https://syncmfg.com/technical-center/rubber-material-selection-guide",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/rubber-materials/neoprene-rubber",
+      "path": "/rubber-materials/neoprene-rubber",
+      "source": "/rubber-materials/neoprene-rubber{/}?",
+      "destination": "https://syncmfg.com/technical-center/rubber-material-selection-guide",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/rubber-materials/nitrile-rubber",
+      "path": "/rubber-materials/nitrile-rubber",
+      "source": "/rubber-materials/nitrile-rubber{/}?",
+      "destination": "https://syncmfg.com/technical-center/rubber-material-selection-guide",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/rubber-materials/perfluorocarbon-rubber",
+      "path": "/rubber-materials/perfluorocarbon-rubber",
+      "source": "/rubber-materials/perfluorocarbon-rubber{/}?",
+      "destination": "https://syncmfg.com/technical-center/rubber-material-selection-guide",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/rubber-materials/polyisoprene-rubber",
+      "path": "/rubber-materials/polyisoprene-rubber",
+      "source": "/rubber-materials/polyisoprene-rubber{/}?",
+      "destination": "https://syncmfg.com/technical-center/rubber-material-selection-guide",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/rubber-materials/polyurethane-rubber",
+      "path": "/rubber-materials/polyurethane-rubber",
+      "source": "/rubber-materials/polyurethane-rubber{/}?",
+      "destination": "https://syncmfg.com/technical-center/rubber-material-selection-guide",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/rubber-materials/silicone-rubber",
+      "path": "/rubber-materials/silicone-rubber",
+      "source": "/rubber-materials/silicone-rubber{/}?",
+      "destination": "https://syncmfg.com/technical-center/epdm-vs-silicone-vs-fkm-for-seals",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/rubber-materials/sbr",
+      "path": "/rubber-materials/sbr",
+      "source": "/rubber-materials/sbr{/}?",
+      "destination": "https://syncmfg.com/technical-center/rubber-material-selection-guide",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/rubber-materials/viton-fluorocarbon-rubber",
+      "path": "/rubber-materials/viton-fluorocarbon-rubber",
+      "source": "/rubber-materials/viton-fluorocarbon-rubber{/}?",
+      "destination": "https://syncmfg.com/technical-center/epdm-vs-silicone-vs-fkm-for-seals",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/resources",
+      "path": "/resources",
+      "source": "/resources{/}?",
+      "destination": "https://syncmfg.com/technical-center",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/resources/faq",
+      "path": "/resources/faq",
+      "source": "/resources/faq{/}?",
+      "destination": "https://syncmfg.com/technical-center/properties-of-rubber-elastomer-selection",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/resources/news",
+      "path": "/resources/news",
+      "source": "/resources/news{/}?",
+      "destination": "https://syncmfg.com/technical-center",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/redco-press-release",
+      "path": "/redco-press-release",
+      "source": "/redco-press-release{/}?",
+      "destination": "https://syncmfg.com/about/press/santa-fe-rubber-acquisition",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/resources/news/cnc-milling-machine",
+      "path": "/resources/news/cnc-milling-machine",
+      "source": "/resources/news/cnc-milling-machine{/}?",
+      "destination": "https://syncmfg.com/locations#carson-city",
+      "match": "Fallback",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/resources/news/transfer-rubber-molding",
+      "path": "/resources/news/transfer-rubber-molding",
+      "source": "/resources/news/transfer-rubber-molding{/}?",
+      "destination": "https://syncmfg.com/technical-center/transfer-rubber-molding",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/resources/news/compression-molding",
+      "path": "/resources/news/compression-molding",
+      "source": "/resources/news/compression-molding{/}?",
+      "destination": "https://syncmfg.com/technical-center/rubber-compression-molding",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/resources/news/essential-uses-of-rubber-products",
+      "path": "/resources/news/essential-uses-of-rubber-products",
+      "source": "/resources/news/essential-uses-of-rubber-products{/}?",
+      "destination": "https://syncmfg.com/technical-center/applications",
+      "match": "Fallback",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/resources/news/rubber-products",
+      "path": "/resources/news/rubber-products",
+      "source": "/resources/news/rubber-products{/}?",
+      "destination": "https://syncmfg.com/solutions/molding/rubber-molding",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/resources/news/redco-video-demo",
+      "path": "/resources/news/redco-video-demo",
+      "source": "/resources/news/redco-video-demo{/}?",
+      "destination": "https://syncmfg.com/solutions/compounding-and-bonding/refurbished-rubber-rollers",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/resources/news/going-green",
+      "path": "/resources/news/going-green",
+      "source": "/resources/news/going-green{/}?",
+      "destination": "https://syncmfg.com/about",
+      "match": "Fallback",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/resources/news/cryogenic-deflashing-machine",
+      "path": "/resources/news/cryogenic-deflashing-machine",
+      "source": "/resources/news/cryogenic-deflashing-machine{/}?",
+      "destination": "https://syncmfg.com/technical-center/cryogenic-deflashing-molded-rubber-components",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/resources/dictionary",
+      "path": "/resources/dictionary",
+      "source": "/resources/dictionary{/}?",
+      "destination": "https://syncmfg.com/technical-center/properties-of-rubber-elastomer-selection",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/resources/properties",
+      "path": "/resources/properties",
+      "source": "/resources/properties{/}?",
+      "destination": "https://syncmfg.com/technical-center/properties-of-rubber-elastomer-selection",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/resources/custom-rubber-elastomer-compounding",
+      "path": "/resources/custom-rubber-elastomer-compounding",
+      "source": "/resources/custom-rubber-elastomer-compounding{/}?",
+      "destination": "https://syncmfg.com/technical-center/custom-rubber-elastomer-compounding",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/resources/custom-specs",
+      "path": "/resources/custom-specs",
+      "source": "/resources/custom-specs{/}?",
+      "destination": "https://syncmfg.com/solutions/compounding-and-bonding/rubber-compounding",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/industries",
+      "path": "/industries",
+      "source": "/industries{/}?",
+      "destination": "https://syncmfg.com/markets",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/industries/aerospace",
+      "path": "/industries/aerospace",
+      "source": "/industries/aerospace{/}?",
+      "destination": "https://syncmfg.com/markets/aerospace",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/industries/agriculture",
+      "path": "/industries/agriculture",
+      "source": "/industries/agriculture{/}?",
+      "destination": "https://syncmfg.com/markets/industrial",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/industries/construction",
+      "path": "/industries/construction",
+      "source": "/industries/construction{/}?",
+      "destination": "https://syncmfg.com/markets/industrial",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/industries/defense",
+      "path": "/industries/defense",
+      "source": "/industries/defense{/}?",
+      "destination": "https://syncmfg.com/markets/defense",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/industries/medical",
+      "path": "/industries/medical",
+      "source": "/industries/medical{/}?",
+      "destination": "https://syncmfg.com/markets/medical",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/industries/mining",
+      "path": "/industries/mining",
+      "source": "/industries/mining{/}?",
+      "destination": "https://syncmfg.com/markets/industrial",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/industries/oil-and-gas",
+      "path": "/industries/oil-and-gas",
+      "source": "/industries/oil-and-gas{/}?",
+      "destination": "https://syncmfg.com/markets/oil-and-gas",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/industries/packaging",
+      "path": "/industries/packaging",
+      "source": "/industries/packaging{/}?",
+      "destination": "https://syncmfg.com/markets/industrial",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/industries/printing",
+      "path": "/industries/printing",
+      "source": "/industries/printing{/}?",
+      "destination": "https://syncmfg.com/solutions/compounding-and-bonding/custom-rubber-rollers",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/reasons-for-redco",
+      "path": "/reasons-for-redco",
+      "source": "/reasons-for-redco{/}?",
+      "destination": "https://syncmfg.com/about",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/reasons-for-redco/rubber-parts-production",
+      "path": "/reasons-for-redco/rubber-parts-production",
+      "source": "/reasons-for-redco/rubber-parts-production{/}?",
+      "destination": "https://syncmfg.com/solutions/molding/rubber-molding",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/reasons-for-redco/quality",
+      "path": "/reasons-for-redco/quality",
+      "source": "/reasons-for-redco/quality{/}?",
+      "destination": "https://syncmfg.com/about/quality",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/uploads/redco_quality_policy2.pdf",
+      "path": "/uploads/redco_quality_policy2.pdf",
+      "source": "/uploads/redco_quality_policy2.pdf{/}?",
+      "destination": "https://syncmfg.com/documents/certificates/carson-city-redco-quality-policy.pdf",
+      "match": "Close",
+      "list": "sitemap",
+      "mapTarget": "https://syncmfg.com/about/quality",
+      "override": "Quality policy (dated 2024-03-01, no expiry): kept on /about/quality."
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/work-gallery",
+      "path": "/work-gallery",
+      "source": "/work-gallery{/}?",
+      "destination": "https://syncmfg.com/solutions",
+      "match": "Fallback",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/contact",
+      "path": "/contact",
+      "source": "/contact{/}?",
+      "destination": "https://syncmfg.com/contact",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/rfq",
+      "path": "/rfq",
+      "source": "/rfq{/}?",
+      "destination": "https://syncmfg.com/contact#quote",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/search-results",
+      "path": "/search-results",
+      "source": "/search-results{/}?",
+      "destination": "https://syncmfg.com/",
+      "match": "Fallback",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/sitemap",
+      "path": "/sitemap",
+      "source": "/sitemap{/}?",
+      "destination": "https://syncmfg.com/",
+      "match": "Fallback",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/success",
+      "path": "/success",
+      "source": "/success{/}?",
+      "destination": "https://syncmfg.com/contact",
+      "match": "Fallback",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/supplier-terms-and-conditions",
+      "path": "/supplier-terms-and-conditions",
+      "source": "/supplier-terms-and-conditions{/}?",
+      "destination": "https://syncmfg.com/supplier-terms",
+      "match": "Fallback",
+      "list": "sitemap",
+      "mapTarget": "https://syncmfg.com/privacy",
+      "override": "Client: supplier terms preserved on /supplier-terms (REDCO section)."
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/privacy-policy",
+      "path": "/privacy-policy",
+      "source": "/privacy-policy{/}?",
+      "destination": "https://syncmfg.com/privacy",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/gallery/Rubber_To_Metal/83",
+      "path": "/gallery/Rubber_To_Metal/83",
+      "source": "/gallery/Rubber_To_Metal/83{/}?",
+      "destination": "https://syncmfg.com/solutions/compounding-and-bonding/rubber-to-metal-bonding",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/gallery/Kiss_Cutting_Services/83",
+      "path": "/gallery/Kiss_Cutting_Services/83",
+      "source": "/gallery/Kiss_Cutting_Services/83{/}?",
+      "destination": "https://syncmfg.com/solutions/cutting#kiss-cutting",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/gallery/Precision_Rubber_Rollers/83",
+      "path": "/gallery/Precision_Rubber_Rollers/83",
+      "source": "/gallery/Precision_Rubber_Rollers/83{/}?",
+      "destination": "https://syncmfg.com/solutions/compounding-and-bonding/custom-rubber-rollers",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/gallery/Industrial_Rubber_Rollers/83",
+      "path": "/gallery/Industrial_Rubber_Rollers/83",
+      "source": "/gallery/Industrial_Rubber_Rollers/83{/}?",
+      "destination": "https://syncmfg.com/solutions/compounding-and-bonding/custom-rubber-rollers",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/gallery/Cryogenic_Deflashing_Machine/83",
+      "path": "/gallery/Cryogenic_Deflashing_Machine/83",
+      "source": "/gallery/Cryogenic_Deflashing_Machine/83{/}?",
+      "destination": "https://syncmfg.com/technical-center/cryogenic-deflashing-molded-rubber-components",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/gallery/Custom_Rubber_Roller_Assemblies/83",
+      "path": "/gallery/Custom_Rubber_Roller_Assemblies/83",
+      "source": "/gallery/Custom_Rubber_Roller_Assemblies/83{/}?",
+      "destination": "https://syncmfg.com/solutions/compounding-and-bonding/custom-rubber-rollers",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/gallery/Custom_Molded_Rubber_Seals/83",
+      "path": "/gallery/Custom_Molded_Rubber_Seals/83",
+      "source": "/gallery/Custom_Molded_Rubber_Seals/83{/}?",
+      "destination": "https://syncmfg.com/solutions/molding/rubber-molding",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/gallery/Custom_Rubber_Extrusions/83",
+      "path": "/gallery/Custom_Rubber_Extrusions/83",
+      "source": "/gallery/Custom_Rubber_Extrusions/83{/}?",
+      "destination": "https://syncmfg.com/solutions",
+      "match": "Fallback",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/gallery/Custom_Rubber_Molding/83",
+      "path": "/gallery/Custom_Rubber_Molding/83",
+      "source": "/gallery/Custom_Rubber_Molding/83{/}?",
+      "destination": "https://syncmfg.com/solutions/molding/rubber-molding",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/gallery/Die_Cut_Gaskets/83",
+      "path": "/gallery/Die_Cut_Gaskets/83",
+      "source": "/gallery/Die_Cut_Gaskets/83{/}?",
+      "destination": "https://syncmfg.com/solutions/cutting#die-cutting",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/gallery/Foam_Fabrication/83",
+      "path": "/gallery/Foam_Fabrication/83",
+      "source": "/gallery/Foam_Fabrication/83{/}?",
+      "destination": "https://syncmfg.com/solutions/cutting",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/gallery/Refurbishing_Rubber_Rollers/83",
+      "path": "/gallery/Refurbishing_Rubber_Rollers/83",
+      "source": "/gallery/Refurbishing_Rubber_Rollers/83{/}?",
+      "destination": "https://syncmfg.com/solutions/compounding-and-bonding/refurbished-rubber-rollers",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "veronarubberworks.com",
+      "site": "Verona Rubber Works",
+      "oldUrl": "https://veronarubberworks.com/",
+      "path": "/",
+      "source": "/",
+      "destination": "https://syncmfg.com/",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "veronarubberworks.com",
+      "site": "Verona Rubber Works",
+      "oldUrl": "https://veronarubberworks.com/about-us/",
+      "path": "/about-us/",
+      "source": "/about-us{/}?",
+      "destination": "https://syncmfg.com/about",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "veronarubberworks.com",
+      "site": "Verona Rubber Works",
+      "oldUrl": "https://veronarubberworks.com/capabilities/",
+      "path": "/capabilities/",
+      "source": "/capabilities{/}?",
+      "destination": "https://syncmfg.com/solutions",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "veronarubberworks.com",
+      "site": "Verona Rubber Works",
+      "oldUrl": "https://veronarubberworks.com/materials/",
+      "path": "/materials/",
+      "source": "/materials{/}?",
+      "destination": "https://syncmfg.com/technical-center/rubber-material-selection-guide",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "veronarubberworks.com",
+      "site": "Verona Rubber Works",
+      "oldUrl": "https://veronarubberworks.com/our-equipment/",
+      "path": "/our-equipment/",
+      "source": "/our-equipment{/}?",
+      "destination": "https://syncmfg.com/locations#blackstone",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "veronarubberworks.com",
+      "site": "Verona Rubber Works",
+      "oldUrl": "https://veronarubberworks.com/customer-services/",
+      "path": "/customer-services/",
+      "source": "/customer-services{/}?",
+      "destination": "https://syncmfg.com/about",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "veronarubberworks.com",
+      "site": "Verona Rubber Works",
+      "oldUrl": "https://veronarubberworks.com/products/",
+      "path": "/products/",
+      "source": "/products{/}?",
+      "destination": "https://syncmfg.com/solutions/molding/rubber-molding",
+      "match": "Close",
+      "list": "sitemap"
+    },
+    {
+      "domain": "veronarubberworks.com",
+      "site": "Verona Rubber Works",
+      "oldUrl": "https://veronarubberworks.com/contact-us/",
+      "path": "/contact-us/",
+      "source": "/contact-us{/}?",
+      "destination": "https://syncmfg.com/contact",
+      "match": "Exact",
+      "list": "sitemap"
+    },
+    {
+      "domain": "veronarubberworks.com",
+      "site": "Verona Rubber Works",
+      "oldUrl": "https://veronarubberworks.com/hello-world/",
+      "path": "/hello-world/",
+      "source": "/hello-world{/}?",
+      "destination": "https://syncmfg.com/",
+      "match": "Fallback",
+      "list": "sitemap"
+    },
+    {
+      "domain": "veronarubberworks.com",
+      "site": "Verona Rubber Works",
+      "oldUrl": "https://veronarubberworks.com/category/uncategorized/",
+      "path": "/category/uncategorized/",
+      "source": "/category/uncategorized{/}?",
+      "destination": "https://syncmfg.com/",
+      "match": "Fallback",
+      "list": "sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/services/rubber-extrusions",
+      "path": "/services/rubber-extrusions",
+      "source": "/services/rubber-extrusions{/}?",
+      "destination": "https://syncmfg.com/solutions",
+      "match": "Fallback",
+      "list": "not-in-sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/rubber-materials/custom-rubber-elastomer-compounding",
+      "path": "/rubber-materials/custom-rubber-elastomer-compounding",
+      "source": "/rubber-materials/custom-rubber-elastomer-compounding{/}?",
+      "destination": "https://syncmfg.com/technical-center/custom-rubber-elastomer-compounding",
+      "match": "Exact",
+      "list": "not-in-sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/gallery/83",
+      "path": "/gallery/83",
+      "source": "/gallery/83{/}?",
+      "destination": "https://syncmfg.com/solutions",
+      "match": "Fallback",
+      "list": "not-in-sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/gallery/Industrial-Rubber-Rollers/83",
+      "path": "/gallery/Industrial-Rubber-Rollers/83",
+      "source": "/gallery/Industrial-Rubber-Rollers/83{/}?",
+      "destination": "https://syncmfg.com/solutions/compounding-and-bonding/custom-rubber-rollers",
+      "match": "Close",
+      "list": "not-in-sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/uploads/propertiesOfRubber.pdf",
+      "path": "/uploads/propertiesOfRubber.pdf",
+      "source": "/uploads/propertiesOfRubber.pdf{/}?",
+      "destination": "https://syncmfg.com/technical-center/properties-of-rubber-elastomer-selection",
+      "match": "Close",
+      "list": "not-in-sitemap"
+    },
+    {
+      "domain": "redco1.com",
+      "site": "REDCO",
+      "oldUrl": "https://www.redco1.com/uploads/AS9100D%20Certification%20Download.pdf",
+      "path": "/uploads/AS9100D%20Certification%20Download.pdf",
+      "source": "/uploads/:legacyFile(AS9100D(?:%20| )Certification(?:%20| )Download\\.pdf){/}?",
+      "destination": "https://syncmfg.com/documents/certificates/carson-city-redco-as9100-iso-9001-certificate.pdf",
+      "match": "Close",
+      "list": "not-in-sitemap",
+      "mapTarget": "https://syncmfg.com/about/quality",
+      "override": "Current certificate (NQA 23463, valid until 2028-01-16): kept on /about/quality."
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/plastic-molding-services",
+      "path": "/plastic-molding-services",
+      "source": "/plastic-molding-services{/}?",
+      "destination": "https://syncmfg.com/solutions",
+      "match": "Close",
+      "list": "not-in-sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/plastic-molding-services/support-services",
+      "path": "/plastic-molding-services/support-services",
+      "source": "/plastic-molding-services/support-services{/}?",
+      "destination": "https://syncmfg.com/solutions/molding/thermoplastic-injection-molding#engineering-and-tooling-support",
+      "match": "Fallback",
+      "list": "not-in-sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/support-services",
+      "path": "/support-services",
+      "source": "/support-services{/}?",
+      "destination": "https://syncmfg.com/solutions/molding/thermoplastic-injection-molding#engineering-and-tooling-support",
+      "match": "Fallback",
+      "list": "not-in-sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/resources/articles-news",
+      "path": "/resources/articles-news",
+      "source": "/resources/articles-news{/}?",
+      "destination": "https://syncmfg.com/technical-center",
+      "match": "Close",
+      "list": "not-in-sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/sitemap",
+      "path": "/sitemap",
+      "source": "/sitemap{/}?",
+      "destination": "https://syncmfg.com/",
+      "match": "Fallback",
+      "list": "not-in-sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/supplier-terms-and-conditions",
+      "path": "/supplier-terms-and-conditions",
+      "source": "/supplier-terms-and-conditions{/}?",
+      "destination": "https://syncmfg.com/supplier-terms",
+      "match": "Fallback",
+      "list": "not-in-sitemap",
+      "mapTarget": "https://syncmfg.com/privacy",
+      "override": "Client: supplier terms preserved on /supplier-terms (old site 301'd this to /terms-of-use)."
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/uploads/NQA%20Cert.pdf",
+      "path": "/uploads/NQA%20Cert.pdf",
+      "source": "/uploads/:legacyFile(NQA(?:%20| )Cert\\.pdf){/}?",
+      "destination": "https://syncmfg.com/documents/certificates/glendora-southwest-plastics-as9100-iso-9001-certificate.pdf",
+      "match": "Close",
+      "list": "not-in-sitemap",
+      "mapTarget": "https://syncmfg.com/about/quality",
+      "override": "Current certificate (NQA 11725, valid until 2028-02-27): kept on /about/quality."
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/uploads/databased_forms_files/SWP_NQA-Cert.pdf",
+      "path": "/uploads/databased_forms_files/SWP_NQA-Cert.pdf",
+      "source": "/uploads/databased_forms_files/SWP_NQA-Cert.pdf{/}?",
+      "destination": "https://syncmfg.com/about/quality",
+      "match": "Close",
+      "list": "not-in-sitemap"
+    },
+    {
+      "domain": "southwestplastics.com",
+      "site": "Southwest Plastics",
+      "oldUrl": "https://www.southwestplastics.com/uploads/databased_forms_files/SWP_iso_cert_1-15-2021.pdf",
+      "path": "/uploads/databased_forms_files/SWP_iso_cert_1-15-2021.pdf",
+      "source": "/uploads/databased_forms_files/SWP_iso_cert_1-15-2021.pdf{/}?",
+      "destination": "https://syncmfg.com/about/quality",
+      "match": "Close",
+      "list": "not-in-sitemap"
+    },
+    {
+      "domain": "veronarubberworks.com",
+      "site": "Verona Rubber Works",
+      "oldUrl": "https://veronarubberworks.com/2022/01/21/",
+      "path": "/2022/01/21/",
+      "source": "/2022/01/21{/}?",
+      "destination": "https://syncmfg.com/",
+      "match": "Fallback",
+      "list": "not-in-sitemap"
+    },
+    {
+      "domain": "veronarubberworks.com",
+      "site": "Verona Rubber Works",
+      "oldUrl": "https://veronarubberworks.com/author/verona/",
+      "path": "/author/verona/",
+      "source": "/author/verona{/}?",
+      "destination": "https://syncmfg.com/",
+      "match": "Fallback",
+      "list": "not-in-sitemap"
+    }
+  ]
+}

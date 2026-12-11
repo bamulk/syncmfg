@@ -153,9 +153,9 @@ each package (README, "Technical Center"). Before launch:
    reuse site photos pending the client's own approved photography (the
    briefs ask for specific shots); the hub uses `about`, which is
    AI-generated (IMAGES.md).
-4. **Legacy redirects are not set up.** The old articles live on
-   southwestplastics.com and redco1.com, which are hosted elsewhere; each
-   article's JSON keeps its legacy URL so a redirect map can be generated.
+4. **Legacy redirects** are built from the client-approved map (README,
+   "Legacy domain redirects") and take effect when the old domains are pointed
+   at this Vercel project. Each article's JSON still keeps its legacy URL.
 5. ~~Applications & Industries and Quality & Technical Standards have no
    articles yet~~: batch 2 fills both (LEG-012, LEG-004), so they lost
    noindex and joined the sitemap when batch 2 went live (2026-12-10).
@@ -224,7 +224,8 @@ provenance in IMAGES.md).
    scripts/import-tech-articles.py), the day they were approved and launched.
 2. **Engineering sign-off is pending** for all 30 (each brief's Status line).
 3. **Legacy redirects.** Only the eight LEG articles have a real legacy URL
-   (all southwestplastics.com), the sources for a future redirect map:
+   (all southwestplastics.com); all are in the redirect map (README, "Legacy
+   domain redirects"):
    - LEG-005 → /articles/plane-manufacturing
    - LEG-007 → /articles/overseas-manufacturing-delays-raises-injection-molding-demand-in-the-u.s.
    - LEG-008 → /articles/case-study-thermoset-plastics

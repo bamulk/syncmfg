@@ -34,7 +34,7 @@ const certifications = [
       "Supplier qualification and incoming inspection",
     ],
     // TODO: confirm registrar, certificate number and scope statement
-    meta: "Certificate details available on request",
+    meta: "Current certificates are listed below",
   },
   {
     name: "ITAR Registered",
@@ -47,6 +47,36 @@ const certifications = [
       "Export compliance review on inquiry",
     ],
     meta: "Registration details available on request",
+  },
+];
+
+/* Certificate files from the legacy websites (December 2026), checked and
+   kept only while valid. The old certificate URLs redirect straight to these
+   files (scripts/build-legacy-redirects.py): keep the names in sync, and
+   replace or remove an entry when it expires. Expired ones that were not
+   kept: Southwest Plastics' 2021 ISO 9001 certificate and its 2022–2025
+   AS9100 certificate. */
+const certificates = [
+  {
+    title: "AS9100:2016 and ISO 9001:2015 certificate",
+    issuer: "NQA, certificate 11725",
+    site: "SYNC Glendora (Southwest Plastics Co.)",
+    validity: "Valid until February 27, 2028",
+    file: "/documents/certificates/glendora-southwest-plastics-as9100-iso-9001-certificate.pdf",
+  },
+  {
+    title: "AS9100:2016 and ISO 9001:2015 certificate",
+    issuer: "NQA, certificate 23463",
+    site: "SYNC Carson City (REDCO)",
+    validity: "Valid until January 16, 2028",
+    file: "/documents/certificates/carson-city-redco-as9100-iso-9001-certificate.pdf",
+  },
+  {
+    title: "Quality policy",
+    issuer: "Signed by the Vice President and Quality Manager",
+    site: "SYNC Carson City (REDCO)",
+    validity: "Dated March 1, 2024",
+    file: "/documents/certificates/carson-city-redco-quality-policy.pdf",
   },
 ];
 
@@ -122,6 +152,42 @@ export default function QualityPage() {
                 <p className="mt-6 text-sm text-gray-metal">{c.meta}</p>
               </div>
             ))}
+          </div>
+
+          <div
+            id="certificates"
+            className="mt-6 scroll-mt-28 rounded-xl border border-line p-8"
+          >
+            <h2 className="text-2xl font-bold text-navy">Certificates</h2>
+            <p className="mt-2 text-[15px] leading-relaxed text-muted">
+              Current registration certificates and quality policy, as PDF
+              downloads.
+            </p>
+            <ul className="mt-6 divide-y divide-line border-t border-line">
+              {certificates.map((c) => (
+                <li
+                  key={c.file}
+                  className="flex flex-col gap-1 py-4 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"
+                >
+                  <div>
+                    <a
+                      href={c.file}
+                      className="font-semibold text-blue hover:underline"
+                    >
+                      {c.title}
+                      <span className="ml-2 rounded border border-line px-1.5 py-0.5 align-middle text-[11px] font-semibold tracking-wide text-gray-metal">
+                        PDF
+                      </span>
+                    </a>
+                    <p className="mt-1 text-sm text-ink">{c.site}</p>
+                    <p className="text-sm text-muted">{c.issuer}</p>
+                  </div>
+                  <p className="shrink-0 text-sm font-medium text-steel sm:text-right">
+                    {c.validity}
+                  </p>
+                </li>
+              ))}
+            </ul>
           </div>
         </Container>
       </section>

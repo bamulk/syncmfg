@@ -23,7 +23,7 @@ src/
                                 (one page per capability that has a client document)
     about/                      overview, langdale, history, quality, press/[slug]
     technical-center/           hub + [slug] (the 5 category pages and the articles)
-    locations/  careers/  contact/  privacy/
+    locations/  careers/  contact/  privacy/  supplier-terms/
     api/contact/route.ts        RFQ handler
     sitemap.ts  robots.ts  not-found.tsx
   components/
@@ -45,6 +45,8 @@ scripts/
   deploy.py                     production deploy (see Deploying)
   import-landing-pages.py       Word documents → src/content/landing
   import-tech-articles.py       article packages → src/content/technical
+  build-legacy-redirects.py     redirect map → src/content/legacy-redirects.json
+  check-legacy-redirects.py     tests the legacy redirects on a running server
 ```
 
 **All copy lives in `src/lib/`.** Pages read from those files, so updating a
@@ -95,8 +97,8 @@ python3 -I scripts/import-tech-articles.py "<folder with the LEG-*.docx / NEW-*.
   last segment is the slug), the SEO title (used as the whole page title), the
   meta description, the search terms (keywords) and the "Legacy source". The
   legacy source is kept in the JSON (`legacy.title` and/or `legacy.url`, the
-  URL only when the brief gives an http(s) one) for a future redirect map; no
-  redirects are set up. It comes as a title with the URL on the next line, a
+  URL only when the brief gives an http(s) one) for reference; the redirects
+  themselves come from the client's map (see Legacy domain redirects). It comes as a title with the URL on the next line, a
   URL alone (batch 4 LEG-xxx), or prose with no URL (most NEW-xxx); a missing
   one never stops the import. NEW-xxx articles have no legacy article: a URL
   in their legacy source (NEW-002, NEW-009) is the REDCO service page the
@@ -199,6 +201,38 @@ No personal data or form contents are sent (no names, addresses, numbers or
 messages). Mark `generate_lead`, `email_click` and `phone_click` as key events
 in GA Admin. Don't also install the client's Google Tag Manager container
 (`GTM-N3R6CPGQ`) with a GA4 tag, or page views will be counted twice.
+
+## Legacy domain redirects
+
+southwestplastics.com, redco1.com and veronarubberworks.com (apex and www) are
+being retired: every old URL 301s, in one hop, to its page on
+https://syncmfg.com. The rules only fire when the request's Host is a legacy
+domain, so they **take effect only once that domain is added to the Vercel
+project and its DNS points here**; until then nothing changes.
+
+- **Data:** the client-approved map is kept in `docs/legacy-redirects/` (the
+  CSV of 159 sitemap URLs and the .xlsx whose "Not in sitemaps" sheet adds 17
+  more). `scripts/build-legacy-redirects.py` reads both, applies the approved
+  changes listed in its `OVERRIDES` (service pages, supplier terms →
+  `/supplier-terms`, current certificates → their PDFs) and writes
+  `src/content/legacy-redirects.json`. `src/lib/legacy-redirects.ts` turns
+  that into `redirects()` in `next.config.ts`, plus a catch-all per domain to
+  the homepage for any path without a row.
+- **Regenerate** after editing the map or the overrides (don't edit the JSON):
+  `python3 -I scripts/build-legacy-redirects.py`
+- **Check:** `npm run build && npx next start -p 4010`, then
+  `python3 -I scripts/check-legacy-redirects.py http://127.0.0.1:4010 --live`.
+  It requests every legacy URL with the legacy Host header (apex/www, with and
+  without trailing slash), expects a single 301 to the mapped URL, checks
+  unmapped paths, that syncmfg.com's own pages are untouched, and that every
+  target answers 200 locally and (with `--live`) on syncmfg.com.
+- Matching is case-insensitive, `%20` and a decoded space both match, and the
+  request's query string is passed on to the target. `next.config.ts` sets
+  `skipTrailingSlashRedirect` and re-adds Next's own trailing-slash rule after
+  the legacy rules, so `/about-us/` on a legacy domain doesn't take an extra
+  hop; syncmfg.com's `/about/` → `/about` (308) is unchanged.
+- The certificate PDFs are in `public/documents/certificates/` and listed on
+  /about/quality; replace or remove one when it expires (and its override).
 
 ## Deploying
 
